@@ -1,0 +1,1686 @@
+{
+ "prompts": [
+  {
+   "id": "d001",
+   "text": "Co zabiło atmosferę na stypie?"
+  },
+  {
+   "id": "d002",
+   "text": "Przez co ksiądz skrócił kolędę do czterech minut?"
+  },
+  {
+   "id": "d003",
+   "text": "Co babcia trzyma pod łóżkiem?"
+  },
+  {
+   "id": "d004",
+   "text": "Co tak naprawdę łączy Polaków?"
+  },
+  {
+   "id": "d005",
+   "text": "Czym pachnie mój były związek?"
+  },
+  {
+   "id": "d006",
+   "text": "Co mnie kręci, choć wstyd się przyznać?"
+  },
+  {
+   "id": "d007",
+   "text": "Co znalazł proktolog?"
+  },
+  {
+   "id": "d008",
+   "text": "Co najlepiej zagłusza płacz w toalecie?"
+  },
+  {
+   "id": "d009",
+   "text": "Dlaczego wszystko mnie boli?"
+  },
+  {
+   "id": "d010",
+   "text": "Co tata ukrywa w garażu?"
+  },
+  {
+   "id": "d011",
+   "text": "Co śmierdzi w tym pokoju?"
+  },
+  {
+   "id": "d012",
+   "text": "Co mi zostało po trzydziestce?"
+  },
+  {
+   "id": "d013",
+   "text": "Co sprawia, że wciąż jestem singlem?"
+  },
+  {
+   "id": "d014",
+   "text": "Co wybuchło w mikrofali?"
+  },
+  {
+   "id": "d015",
+   "text": "Co odbiera wiarę w ludzi?"
+  },
+  {
+   "id": "d016",
+   "text": "Co wujek przywiózł z sanatorium?"
+  },
+  {
+   "id": "d017",
+   "text": "Co wujek nazywa „starą, dobrą zabawą”?"
+  },
+  {
+   "id": "d018",
+   "text": "Co Bóg stworzył ósmego dnia, na kacu?"
+  },
+  {
+   "id": "d019",
+   "text": "Co zastało pogotowie po przyjeździe?"
+  },
+  {
+   "id": "d020",
+   "text": "Co kryje się pod sutanną?"
+  },
+  {
+   "id": "d021",
+   "text": "O czym myślę, kiedy szef mówi „mam prośbę”?"
+  },
+  {
+   "id": "d022",
+   "text": "Co ratuje każde małżeństwo?"
+  },
+  {
+   "id": "d023",
+   "text": "Co zrujnowało chrzciny?"
+  },
+  {
+   "id": "d024",
+   "text": "Przez co wyrzucili mnie z Ikei?"
+  },
+  {
+   "id": "d025",
+   "text": "Co czeka na mnie w piekle?"
+  },
+  {
+   "id": "d026",
+   "text": "Co króluje w polskim porno?"
+  },
+  {
+   "id": "d027",
+   "text": "Co tak naprawdę stoi za sukcesem prezesa?"
+  },
+  {
+   "id": "d028",
+   "text": "Co najgorzej smakuje rano?"
+  },
+  {
+   "id": "d029",
+   "text": "Co pomaga przetrwać wigilię z rodziną?"
+  },
+  {
+   "id": "d030",
+   "text": "Co znaleziono w bagażniku wujka na granicy?"
+  },
+  {
+   "id": "d031",
+   "text": "Co przerwało mszę?"
+  },
+  {
+   "id": "d032",
+   "text": "Czym przekupiono komisję lekarską?"
+  },
+  {
+   "id": "d033",
+   "text": "Co zatkało rurę w łazience?"
+  },
+  {
+   "id": "d034",
+   "text": "Co teściowa wypomina mi co niedzielę?"
+  },
+  {
+   "id": "d035",
+   "text": "Co trener personalny robi po godzinach?"
+  },
+  {
+   "id": "d036",
+   "text": "Co mnie czeka na emeryturze?"
+  },
+  {
+   "id": "d037",
+   "text": "Czym skończył się wyjazd integracyjny?"
+  },
+  {
+   "id": "d038",
+   "text": "Co nowego w Biedronce, między skarpetami a wiertarką?"
+  },
+  {
+   "id": "d039",
+   "text": "Jaki jest mój fetysz?"
+  },
+  {
+   "id": "d040",
+   "text": "Co wyszło na jaw przy podziale majątku?"
+  },
+  {
+   "id": "d041",
+   "text": "____. Sąsiedzi do dziś o tym mówią."
+  },
+  {
+   "id": "d042",
+   "text": "____: tego nie było w katalogu biura podróży."
+  },
+  {
+   "id": "d043",
+   "text": "____. I tak się poznali wasi rodzice."
+  },
+  {
+   "id": "d044",
+   "text": "____. Ojciec Mateusz już wie."
+  },
+  {
+   "id": "d045",
+   "text": "____: jedyny powód, dla którego wstaję z łóżka."
+  },
+  {
+   "id": "d046",
+   "text": "____. Dlatego mamy zakaz wstępu do aquaparku."
+  },
+  {
+   "id": "d047",
+   "text": "____. Zapłać kartą, odbierz pod kościołem."
+  },
+  {
+   "id": "d048",
+   "text": "____. Polecam, Janusz, 54 lata."
+  },
+  {
+   "id": "d049",
+   "text": "____: teraz także w wersji dla wegan."
+  },
+  {
+   "id": "d050",
+   "text": "____. Nie pytaj, po prostu zadzwoń po karetkę."
+  },
+  {
+   "id": "d051",
+   "text": "____: wstydliwy problem co trzeciego Polaka."
+  },
+  {
+   "id": "d052",
+   "text": "____. Po tym nie da się już patrzeć babci w oczy."
+  },
+  {
+   "id": "d053",
+   "text": "Panie doktorze, to nie to, co pan myśli. To tylko ____."
+  },
+  {
+   "id": "d054",
+   "text": "Nic tak nie zbliża jak ____."
+  },
+  {
+   "id": "d055",
+   "text": "Nic nie psuje seksu tak jak ____."
+  },
+  {
+   "id": "d056",
+   "text": "Pieniądze szczęścia nie dają. Szczęście daje ____."
+  },
+  {
+   "id": "d057",
+   "text": "Kocham cię, ale ____ to już przesada."
+  },
+  {
+   "id": "d058",
+   "text": "Najpierw kwiaty, potem kolacja, a na koniec ____."
+  },
+  {
+   "id": "d059",
+   "text": "W życiu pewne są trzy rzeczy: śmierć, podatki i ____."
+  },
+  {
+   "id": "d060",
+   "text": "Mój terapeuta ma nowy temat: ____."
+  },
+  {
+   "id": "d061",
+   "text": "Z pamiętnika sołtysa: „____, a potem dożynki”."
+  },
+  {
+   "id": "d062",
+   "text": "Nowy program w telewizji: „____ z gwiazdami”."
+  },
+  {
+   "id": "d063",
+   "text": "Wyborcza obietnica: ____ dla każdej rodziny!"
+  },
+  {
+   "id": "d064",
+   "text": "Nowy grzech ciężki według episkopatu: ____."
+  },
+  {
+   "id": "d065",
+   "text": "Nowość na OnlyFans: ____."
+  },
+  {
+   "id": "d066",
+   "text": "Nowe danie w barze mlecznym: ____ z buraczkami."
+  },
+  {
+   "id": "d067",
+   "text": "Najkrótszy żart świata: ____."
+  },
+  {
+   "id": "d068",
+   "text": "Testament dziadka: synowi dom, córce działka, a wnukom ____."
+  },
+  {
+   "id": "d069",
+   "text": "Horoskop na jutro. Miłość: ____. Praca: bez zmian."
+  },
+  {
+   "id": "d070",
+   "text": "Komunikat PKP: opóźnienie 240 minut, przyczyna: ____."
+  },
+  {
+   "id": "d071",
+   "text": "Nowy sport olimpijski: ____."
+  },
+  {
+   "id": "d072",
+   "text": "Wpis w aktach policyjnych: „narzędzie zbrodni: ____”."
+  },
+  {
+   "id": "d073",
+   "text": "Zdjęcie profilowe na Tinderze: ja, siłownia i ____."
+  },
+  {
+   "id": "d074",
+   "text": "Ostatnie słowa wujka: „Patrzcie na to!”. Przyczyna zgonu: ____."
+  },
+  {
+   "id": "d075",
+   "text": "Drogi Mikołaju, w tym roku proszę tylko o jedno: ____."
+  },
+  {
+   "id": "d076",
+   "text": "Napis na T-shircie z Władysławowa: „____ to moje drugie imię”."
+  },
+  {
+   "id": "d077",
+   "text": "Uwaga, reklama! ____: teraz bez recepty."
+  },
+  {
+   "id": "d078",
+   "text": "Powód spóźnienia do pracy: ____."
+  },
+  {
+   "id": "d079",
+   "text": "Polska specjalność eksportowa: ____."
+  },
+  {
+   "id": "d080",
+   "text": "Zaraz po porodzie położna powiedziała: „Gratulacje, to ____!”."
+  },
+  {
+   "id": "d081",
+   "text": "Ulotka leku: możliwe skutki uboczne to wysypka, senność i ____."
+  },
+  {
+   "id": "d082",
+   "text": "Pierwsza zasada naszego małżeństwa: ____, ale tylko w soboty."
+  },
+  {
+   "id": "d083",
+   "text": "Tajny składnik bigosu: ____."
+  },
+  {
+   "id": "d084",
+   "text": "Hasło na stronie parafii: „____ czyni cuda”."
+  },
+  {
+   "id": "d085",
+   "text": "Moje postanowienie noworoczne: mniej cukru, więcej snu i ____."
+  },
+  {
+   "id": "d086",
+   "text": "Prezent na rozwód: ____."
+  },
+  {
+   "id": "d087",
+   "text": "Ogłoszenie na OLX: ____, stan idealny, używane raz."
+  },
+  {
+   "id": "d088",
+   "text": "W następnym odcinku „Trudnych spraw”: ____."
+  },
+  {
+   "id": "d089",
+   "text": "Gra wstępna po dwudziestu latach małżeństwa: ____."
+  },
+  {
+   "id": "d090",
+   "text": "Szkolenie BHP, slajd pierwszy: ____."
+  }
+ ],
+ "cards": [
+  {
+   "id": "w001",
+   "text": "seks na zgodę z samym sobą"
+  },
+  {
+   "id": "w002",
+   "text": "seks oralny za karnet na siłownię"
+  },
+  {
+   "id": "w003",
+   "text": "orgazm, ale nie mój"
+  },
+  {
+   "id": "w004",
+   "text": "orgia w remizie"
+  },
+  {
+   "id": "w005",
+   "text": "szybki numerek w Żabce"
+  },
+  {
+   "id": "w006",
+   "text": "trójkąt z listonoszem"
+  },
+  {
+   "id": "w007",
+   "text": "anal w ramach przeprosin"
+  },
+  {
+   "id": "w008",
+   "text": "dildo na baterie z pilota"
+  },
+  {
+   "id": "w009",
+   "text": "wibrator teściowej"
+  },
+  {
+   "id": "w010",
+   "text": "przedwczesny wytrysk"
+  },
+  {
+   "id": "w011",
+   "text": "wytrysk prosto w firankę"
+  },
+  {
+   "id": "w012",
+   "text": "erekcja na pogrzebie"
+  },
+  {
+   "id": "w013",
+   "text": "kondom z dziurką na szczęście"
+  },
+  {
+   "id": "w014",
+   "text": "masturbacja na wstrzymanym oddechu"
+  },
+  {
+   "id": "w015",
+   "text": "porno z lektorem"
+  },
+  {
+   "id": "w016",
+   "text": "porno z dziadkiem w tle"
+  },
+  {
+   "id": "w017",
+   "text": "stosunek przerywany reklamami"
+  },
+  {
+   "id": "w018",
+   "text": "mokra plama na kanapie"
+  },
+  {
+   "id": "w019",
+   "text": "sutki teściowej"
+  },
+  {
+   "id": "w020",
+   "text": "jądra w drzwiach obrotowych"
+  },
+  {
+   "id": "w021",
+   "text": "jedno jądro, ale za to jakie"
+  },
+  {
+   "id": "w022",
+   "text": "wacek jak paluszek rybny"
+  },
+  {
+   "id": "w023",
+   "text": "cycki do pasa"
+  },
+  {
+   "id": "w024",
+   "text": "cipka z pięcioletnią gwarancją"
+  },
+  {
+   "id": "w025",
+   "text": "goła dupa na szybie"
+  },
+  {
+   "id": "w026",
+   "text": "wielki, owłosiony tyłek"
+  },
+  {
+   "id": "w027",
+   "text": "lewatywa z Red Bulla"
+  },
+  {
+   "id": "w028",
+   "text": "palec w dupie"
+  },
+  {
+   "id": "w029",
+   "text": "dwa palce, na Pana Boga"
+  },
+  {
+   "id": "w030",
+   "text": "pochwa pełna tajemnic"
+  },
+  {
+   "id": "w031",
+   "text": "penis na fakturę"
+  },
+  {
+   "id": "w032",
+   "text": "fistaszek zamiast penisa"
+  },
+  {
+   "id": "w033",
+   "text": "penis sołtysa"
+  },
+  {
+   "id": "w034",
+   "text": "zdjęcie kutasa wysłane na grupę rodzinną"
+  },
+  {
+   "id": "w035",
+   "text": "sexting z infolinią"
+  },
+  {
+   "id": "w036",
+   "text": "lateks, olej i pan Zbyszek"
+  },
+  {
+   "id": "w037",
+   "text": "kajdanki bez kluczyka"
+  },
+  {
+   "id": "w038",
+   "text": "pejcz z certyfikatem unijnym"
+  },
+  {
+   "id": "w039",
+   "text": "goły wujek w jacuzzi"
+  },
+  {
+   "id": "w040",
+   "text": "wujek, który wita się z języczkiem"
+  },
+  {
+   "id": "w041",
+   "text": "nudyści po siedemdziesiątce"
+  },
+  {
+   "id": "w042",
+   "text": "milf z Radomia"
+  },
+  {
+   "id": "w043",
+   "text": "burdel na kółkach"
+  },
+  {
+   "id": "w044",
+   "text": "dmuchana lala na raty"
+  },
+  {
+   "id": "w045",
+   "text": "fetysz stóp i pięta jak tarka"
+  },
+  {
+   "id": "w046",
+   "text": "łóżko, które wszystko pamięta"
+  },
+  {
+   "id": "w047",
+   "text": "chlamydia"
+  },
+  {
+   "id": "w048",
+   "text": "rzeżączka z Mielna"
+  },
+  {
+   "id": "w049",
+   "text": "wszy łonowe"
+  },
+  {
+   "id": "w050",
+   "text": "grzybica z basenu"
+  },
+  {
+   "id": "w051",
+   "text": "kłykciny jako pamiątka z wakacji"
+  },
+  {
+   "id": "w052",
+   "text": "hemoroid wielkości śliwki"
+  },
+  {
+   "id": "w053",
+   "text": "sraczka w windzie"
+  },
+  {
+   "id": "w054",
+   "text": "bąk z niespodzianką"
+  },
+  {
+   "id": "w055",
+   "text": "kupa, która nie chce spłynąć"
+  },
+  {
+   "id": "w056",
+   "text": "klocek na środku basenu"
+  },
+  {
+   "id": "w057",
+   "text": "brązowa smuga na majtkach"
+  },
+  {
+   "id": "w058",
+   "text": "obsrane białe spodnie"
+  },
+  {
+   "id": "w059",
+   "text": "puszczanie bąków pod kołdrą"
+  },
+  {
+   "id": "w060",
+   "text": "zatkany kibel u teściów"
+  },
+  {
+   "id": "w061",
+   "text": "mocz w butelce po tymbarku"
+  },
+  {
+   "id": "w062",
+   "text": "sikanie do umywalki"
+  },
+  {
+   "id": "w063",
+   "text": "wymioty na pannę młodą"
+  },
+  {
+   "id": "w064",
+   "text": "rzyganie do własnego kaptura"
+  },
+  {
+   "id": "w065",
+   "text": "glut"
+  },
+  {
+   "id": "w066",
+   "text": "włos w zupie, i to nie z głowy"
+  },
+  {
+   "id": "w067",
+   "text": "odcięty paznokieć na pilocie"
+  },
+  {
+   "id": "w068",
+   "text": "pachy w tramwaju w lipcu"
+  },
+  {
+   "id": "w069",
+   "text": "oddech, od którego więdną kwiaty"
+  },
+  {
+   "id": "w070",
+   "text": "ropień"
+  },
+  {
+   "id": "w071",
+   "text": "pępek, którego nikt nie czyścił"
+  },
+  {
+   "id": "w072",
+   "text": "martwy chomik w zamrażarce"
+  },
+  {
+   "id": "w073",
+   "text": "wypchana babcia"
+  },
+  {
+   "id": "w074",
+   "text": "prochy dziadka w puszce po kawie"
+  },
+  {
+   "id": "w075",
+   "text": "zwłoki w dywanie"
+  },
+  {
+   "id": "w076",
+   "text": "trumna z Allegro"
+  },
+  {
+   "id": "w077",
+   "text": "sekcja zwłok na żywo"
+  },
+  {
+   "id": "w078",
+   "text": "pogrzeb z karaoke"
+  },
+  {
+   "id": "w079",
+   "text": "stypa z didżejem"
+  },
+  {
+   "id": "w080",
+   "text": "wdowa w dobrym humorze"
+  },
+  {
+   "id": "w081",
+   "text": "dziadek podłączony do ładowarki"
+  },
+  {
+   "id": "w082",
+   "text": "eutanazja na życzenie rodziny"
+  },
+  {
+   "id": "w083",
+   "text": "nerka na sprzedaż"
+  },
+  {
+   "id": "w084",
+   "text": "amputacja na NFZ"
+  },
+  {
+   "id": "w085",
+   "text": "kolonoskopia bez znieczulenia"
+  },
+  {
+   "id": "w086",
+   "text": "kolonoskopia dla przyjemności"
+  },
+  {
+   "id": "w087",
+   "text": "proktolog o wielkich dłoniach"
+  },
+  {
+   "id": "w088",
+   "text": "ginekolog w rękawicach bokserskich"
+  },
+  {
+   "id": "w089",
+   "text": "czopek po kimś"
+  },
+  {
+   "id": "w090",
+   "text": "wizyta u wróżki zamiast u onkologa"
+  },
+  {
+   "id": "w091",
+   "text": "lobotomia"
+  },
+  {
+   "id": "w092",
+   "text": "śpiączka, wreszcie trochę spokoju"
+  },
+  {
+   "id": "w093",
+   "text": "depresja, ale z widokiem na morze"
+  },
+  {
+   "id": "w094",
+   "text": "atak paniki w Lidlu"
+  },
+  {
+   "id": "w095",
+   "text": "płacz pod prysznicem"
+  },
+  {
+   "id": "w096",
+   "text": "płacz podczas seksu"
+  },
+  {
+   "id": "w097",
+   "text": "samotna kolacja nad zlewem"
+  },
+  {
+   "id": "w098",
+   "text": "kryzys wieku średniego na motocyklu"
+  },
+  {
+   "id": "w099",
+   "text": "łysina na pożyczkę"
+  },
+  {
+   "id": "w100",
+   "text": "cicha nienawiść do własnej rodziny"
+  },
+  {
+   "id": "w101",
+   "text": "brat, o którym się nie mówi"
+  },
+  {
+   "id": "w102",
+   "text": "dziecko listonosza"
+  },
+  {
+   "id": "w103",
+   "text": "nieślubne dziecko księdza"
+  },
+  {
+   "id": "w104",
+   "text": "test na ojcostwo pod choinką"
+  },
+  {
+   "id": "w105",
+   "text": "rozwód przez SMS"
+  },
+  {
+   "id": "w106",
+   "text": "żona kolegi"
+  },
+  {
+   "id": "w107",
+   "text": "mąż koleżanki"
+  },
+  {
+   "id": "w108",
+   "text": "teściowa w stringach"
+  },
+  {
+   "id": "w109",
+   "text": "teściowa przykuta do kaloryfera"
+  },
+  {
+   "id": "w110",
+   "text": "teściowa"
+  },
+  {
+   "id": "w111",
+   "text": "kochanka na etacie"
+  },
+  {
+   "id": "w112",
+   "text": "alimenty"
+  },
+  {
+   "id": "w113",
+   "text": "kredyt na 35 lat"
+  },
+  {
+   "id": "w114",
+   "text": "komornik z poczuciem humoru"
+  },
+  {
+   "id": "w115",
+   "text": "Janusz w samych skarpetach"
+  },
+  {
+   "id": "w116",
+   "text": "Grażyna po trzech drinkach"
+  },
+  {
+   "id": "w117",
+   "text": "Seba w dresie na komunii"
+  },
+  {
+   "id": "w118",
+   "text": "Karyna z patelnią"
+  },
+  {
+   "id": "w119",
+   "text": "dzik w salonie"
+  },
+  {
+   "id": "w120",
+   "text": "madka z roszczeniami"
+  },
+  {
+   "id": "w121",
+   "text": "dziad z wąsem"
+  },
+  {
+   "id": "w122",
+   "text": "pijany święty Mikołaj"
+  },
+  {
+   "id": "w123",
+   "text": "święty Mikołaj bez spodni"
+  },
+  {
+   "id": "w124",
+   "text": "ksiądz na Tinderze"
+  },
+  {
+   "id": "w125",
+   "text": "ksiądz proboszcz w masce do nurkowania"
+  },
+  {
+   "id": "w126",
+   "text": "zakonnica na quadzie"
+  },
+  {
+   "id": "w127",
+   "text": "zakrystian o czerwonym nosie"
+  },
+  {
+   "id": "w128",
+   "text": "organista na kacu"
+  },
+  {
+   "id": "w129",
+   "text": "taca z terminalem"
+  },
+  {
+   "id": "w130",
+   "text": "spowiedź z efektami dźwiękowymi"
+  },
+  {
+   "id": "w131",
+   "text": "egzorcyzmy na Teamsach"
+  },
+  {
+   "id": "w132",
+   "text": "wino mszalne do oporu"
+  },
+  {
+   "id": "w133",
+   "text": "Jezus, ale rozczarowany"
+  },
+  {
+   "id": "w134",
+   "text": "Bóg, który patrzy, jak się kąpiesz"
+  },
+  {
+   "id": "w135",
+   "text": "opłatek z amfetaminą"
+  },
+  {
+   "id": "w136",
+   "text": "woda święcona z procentami"
+  },
+  {
+   "id": "w137",
+   "text": "różaniec analny"
+  },
+  {
+   "id": "w138",
+   "text": "pielgrzymka na kacu"
+  },
+  {
+   "id": "w139",
+   "text": "cud, ale z bimbrem"
+  },
+  {
+   "id": "w140",
+   "text": "papież na trampolinie"
+  },
+  {
+   "id": "w141",
+   "text": "rozgłośnia z Torunia jako budzik"
+  },
+  {
+   "id": "w142",
+   "text": "wódka"
+  },
+  {
+   "id": "w143",
+   "text": "druga wódka"
+  },
+  {
+   "id": "w144",
+   "text": "ciepła wódka z plastikowego kubka"
+  },
+  {
+   "id": "w145",
+   "text": "denaturat przez chleb"
+  },
+  {
+   "id": "w146",
+   "text": "bimber, po którym się ślepnie"
+  },
+  {
+   "id": "w147",
+   "text": "piwo o siódmej rano"
+  },
+  {
+   "id": "w148",
+   "text": "małpka przed pracą"
+  },
+  {
+   "id": "w149",
+   "text": "wóda, koks i Zenek"
+  },
+  {
+   "id": "w150",
+   "text": "kokaina w solniczce"
+  },
+  {
+   "id": "w151",
+   "text": "zioło wujka z Holandii"
+  },
+  {
+   "id": "w152",
+   "text": "dopalacze z kiosku"
+  },
+  {
+   "id": "w153",
+   "text": "grzybki, ale nie do zupy"
+  },
+  {
+   "id": "w154",
+   "text": "trzydniowy ciąg"
+  },
+  {
+   "id": "w155",
+   "text": "detoks zakończony barem"
+  },
+  {
+   "id": "w156",
+   "text": "zgon na wycieraczce"
+  },
+  {
+   "id": "w157",
+   "text": "pobudka w Czechach"
+  },
+  {
+   "id": "w158",
+   "text": "tatuaż z błędem ortograficznym"
+  },
+  {
+   "id": "w159",
+   "text": "tatuaż na tyłku z imieniem byłej"
+  },
+  {
+   "id": "w160",
+   "text": "zęby w szklance"
+  },
+  {
+   "id": "w161",
+   "text": "zęby na chodniku"
+  },
+  {
+   "id": "w162",
+   "text": "wpierdol pod remizą"
+  },
+  {
+   "id": "w163",
+   "text": "kosa pod żebro"
+  },
+  {
+   "id": "w164",
+   "text": "gaz pieprzowy zamiast perfum"
+  },
+  {
+   "id": "w165",
+   "text": "kibole w operze"
+  },
+  {
+   "id": "w166",
+   "text": "maczeta w parasolce"
+  },
+  {
+   "id": "w167",
+   "text": "pięść w kebabie"
+  },
+  {
+   "id": "w168",
+   "text": "policjant, który tylko chce się przytulić"
+  },
+  {
+   "id": "w169",
+   "text": "dzielnicowy w kabaretkach"
+  },
+  {
+   "id": "w170",
+   "text": "nielegalna walka kogutów"
+  },
+  {
+   "id": "w171",
+   "text": "nielegalna walka emerytek"
+  },
+  {
+   "id": "w172",
+   "text": "mordobicie o parking"
+  },
+  {
+   "id": "w173",
+   "text": "sąsiad z wiertarką"
+  },
+  {
+   "id": "w174",
+   "text": "sąsiadka z lornetką"
+  },
+  {
+   "id": "w175",
+   "text": "donos do skarbówki"
+  },
+  {
+   "id": "w176",
+   "text": "samo zło"
+  },
+  {
+   "id": "w177",
+   "text": "Polska"
+  },
+  {
+   "id": "w178",
+   "text": "Radom"
+  },
+  {
+   "id": "w179",
+   "text": "Sosnowiec"
+  },
+  {
+   "id": "w180",
+   "text": "Polska B"
+  },
+  {
+   "id": "w181",
+   "text": "Polska w ćwierćfinale"
+  },
+  {
+   "id": "w182",
+   "text": "husaria na hulajnogach"
+  },
+  {
+   "id": "w183",
+   "text": "żubr, i nie chodzi o piwo"
+  },
+  {
+   "id": "w184",
+   "text": "PKS donikąd"
+  },
+  {
+   "id": "w185",
+   "text": "paczkomat pełen wstydu"
+  },
+  {
+   "id": "w186",
+   "text": "dziki na placu zabaw"
+  },
+  {
+   "id": "w187",
+   "text": "agresywny łabędź"
+  },
+  {
+   "id": "w188",
+   "text": "bóbr, kurwa, jakie bydlę"
+  },
+  {
+   "id": "w189",
+   "text": "gołąb bez nogi"
+  },
+  {
+   "id": "w190",
+   "text": "kot, który widział wszystko"
+  },
+  {
+   "id": "w191",
+   "text": "pies liżący jajka"
+  },
+  {
+   "id": "w192",
+   "text": "pies liżący talerze przed gośćmi"
+  },
+  {
+   "id": "w193",
+   "text": "romantyczny spacer po wysypisku"
+  },
+  {
+   "id": "w194",
+   "text": "koń, z którym coś jest nie tak"
+  },
+  {
+   "id": "w195",
+   "text": "karp w wannie, drugi miesiąc"
+  },
+  {
+   "id": "w196",
+   "text": "kiełbasa wyborcza"
+  },
+  {
+   "id": "w197",
+   "text": "ciepła parówka w kieszeni"
+  },
+  {
+   "id": "w198",
+   "text": "pasztet niewiadomego pochodzenia"
+  },
+  {
+   "id": "w199",
+   "text": "kebab z podłogi"
+  },
+  {
+   "id": "w200",
+   "text": "kebab na pierwszej randce"
+  },
+  {
+   "id": "w201",
+   "text": "flaki z wczoraj"
+  },
+  {
+   "id": "w202",
+   "text": "kaszanka jako narzędzie miłości"
+  },
+  {
+   "id": "w203",
+   "text": "majonez, dużo majonezu"
+  },
+  {
+   "id": "w204",
+   "text": "majonez w miejscach intymnych"
+  },
+  {
+   "id": "w205",
+   "text": "jajko na twardo w kieszeni"
+  },
+  {
+   "id": "w206",
+   "text": "ogórek, o którym nie rozmawiamy"
+  },
+  {
+   "id": "w207",
+   "text": "śledź w staniku"
+  },
+  {
+   "id": "w208",
+   "text": "galareta, która się rusza"
+  },
+  {
+   "id": "w209",
+   "text": "bigos z wkładką"
+  },
+  {
+   "id": "w210",
+   "text": "schabowy wielkości kołdry"
+  },
+  {
+   "id": "w211",
+   "text": "ostatni pieróg"
+  },
+  {
+   "id": "w212",
+   "text": "sałatka jarzynowa z wiadra"
+  },
+  {
+   "id": "w213",
+   "text": "weganin na świniobiciu"
+  },
+  {
+   "id": "w214",
+   "text": "rosół z butelki"
+  },
+  {
+   "id": "w215",
+   "text": "budyń w skarpecie"
+  },
+  {
+   "id": "w216",
+   "text": "ser topiony na gołe ciało"
+  },
+  {
+   "id": "w217",
+   "text": "masło roślinne jako lubrykant"
+  },
+  {
+   "id": "w218",
+   "text": "smalec"
+  },
+  {
+   "id": "w219",
+   "text": "smalec w roli lubrykantu"
+  },
+  {
+   "id": "w220",
+   "text": "skarpeta po onanizmie"
+  },
+  {
+   "id": "w221",
+   "text": "skarpety do sandałów"
+  },
+  {
+   "id": "w222",
+   "text": "majtki na lewą stronę, drugi tydzień"
+  },
+  {
+   "id": "w223",
+   "text": "majtki babci na maszcie"
+  },
+  {
+   "id": "w224",
+   "text": "różowe stringi wujka"
+  },
+  {
+   "id": "w225",
+   "text": "sztuczna szczęka w nieswoich ustach"
+  },
+  {
+   "id": "w226",
+   "text": "peruka prezesa"
+  },
+  {
+   "id": "w227",
+   "text": "prezes bez spodni na Teamsach"
+  },
+  {
+   "id": "w228",
+   "text": "owocowe czwartki zamiast podwyżki"
+  },
+  {
+   "id": "w229",
+   "text": "HR-owa w trybie polowania"
+  },
+  {
+   "id": "w230",
+   "text": "open space pełen kaszlu"
+  },
+  {
+   "id": "w231",
+   "text": "zwolnienie dyscyplinarne za miłość"
+  },
+  {
+   "id": "w232",
+   "text": "seks na ksero"
+  },
+  {
+   "id": "w233",
+   "text": "praca"
+  },
+  {
+   "id": "w234",
+   "text": "L4 na życie"
+  },
+  {
+   "id": "w235",
+   "text": "psychopata z HR"
+  },
+  {
+   "id": "w236",
+   "text": "bezpłatny staż w piekle"
+  },
+  {
+   "id": "w237",
+   "text": "coach z wyrokiem"
+  },
+  {
+   "id": "w238",
+   "text": "piramida finansowa babci"
+  },
+  {
+   "id": "w239",
+   "text": "kryptowaluty wujka"
+  },
+  {
+   "id": "w240",
+   "text": "wnuczek, który wyłudza na wnuczka"
+  },
+  {
+   "id": "w241",
+   "text": "garnki za osiem tysięcy"
+  },
+  {
+   "id": "w242",
+   "text": "kołdra z wielbłąda"
+  },
+  {
+   "id": "w243",
+   "text": "ZUS"
+  },
+  {
+   "id": "w244",
+   "text": "urzędniczka na przerwie śniadaniowej"
+  },
+  {
+   "id": "w245",
+   "text": "rząd"
+  },
+  {
+   "id": "w246",
+   "text": "politycy w jednej wannie"
+  },
+  {
+   "id": "w247",
+   "text": "minister na golasa"
+  },
+  {
+   "id": "w248",
+   "text": "prezydent w śpioszkach"
+  },
+  {
+   "id": "w249",
+   "text": "poseł, który zasnął na mównicy"
+  },
+  {
+   "id": "w250",
+   "text": "obrady sejmu po grzybkach"
+  },
+  {
+   "id": "w251",
+   "text": "teczka z IPN-u"
+  },
+  {
+   "id": "w252",
+   "text": "lustracja teściowej"
+  },
+  {
+   "id": "w253",
+   "text": "teoria spiskowa o gołębiach"
+  },
+  {
+   "id": "w254",
+   "text": "płaska Ziemia"
+  },
+  {
+   "id": "w255",
+   "text": "kosmici z sondą analną"
+  },
+  {
+   "id": "w256",
+   "text": "reptilianin w radzie gminy"
+  },
+  {
+   "id": "w257",
+   "text": "czipy w kaszance"
+  },
+  {
+   "id": "w258",
+   "text": "Hitler, ale w wersji dla dzieci"
+  },
+  {
+   "id": "w259",
+   "text": "Stalin na wakacjach"
+  },
+  {
+   "id": "w260",
+   "text": "bomba atomowa z demobilu"
+  },
+  {
+   "id": "w261",
+   "text": "mała wojna domowa"
+  },
+  {
+   "id": "w262",
+   "text": "trzecia wojna światowa"
+  },
+  {
+   "id": "w263",
+   "text": "koniec świata, nareszcie"
+  },
+  {
+   "id": "w264",
+   "text": "zombie z ZUS-u"
+  },
+  {
+   "id": "w265",
+   "text": "klaun pod łóżkiem"
+  },
+  {
+   "id": "w266",
+   "text": "klaun z problemem alkoholowym"
+  },
+  {
+   "id": "w267",
+   "text": "nagi nieznajomy w szafie"
+  },
+  {
+   "id": "w268",
+   "text": "mim, który krzyczy"
+  },
+  {
+   "id": "w269",
+   "text": "wróżka zębuszka z obcęgami"
+  },
+  {
+   "id": "w270",
+   "text": "disco polo na trzeźwo"
+  },
+  {
+   "id": "w271",
+   "text": "Zenek o trzeciej nad ranem"
+  },
+  {
+   "id": "w272",
+   "text": "taniec na rurze kanalizacyjnej"
+  },
+  {
+   "id": "w273",
+   "text": "striptiz zakończony wypadkiem"
+  },
+  {
+   "id": "w274",
+   "text": "kaczuszki na pogrzebie"
+  },
+  {
+   "id": "w275",
+   "text": "playlista do płodzenia"
+  },
+  {
+   "id": "w276",
+   "text": "jęki zza ściany"
+  },
+  {
+   "id": "w277",
+   "text": "dubbing do własnego seksu"
+  },
+  {
+   "id": "w278",
+   "text": "lustro na suficie"
+  },
+  {
+   "id": "w279",
+   "text": "lustro, które się śmieje"
+  },
+  {
+   "id": "w280",
+   "text": "historia przeglądania"
+  },
+  {
+   "id": "w281",
+   "text": "tryb incognito"
+  },
+  {
+   "id": "w282",
+   "text": "nagranie z monitoringu"
+  },
+  {
+   "id": "w283",
+   "text": "kamerka, która była włączona"
+  },
+  {
+   "id": "w284",
+   "text": "nudesy z konta firmowego"
+  },
+  {
+   "id": "w285",
+   "text": "screeny tej rozmowy"
+  },
+  {
+   "id": "w286",
+   "text": "wiadomość wysłana nie tej osobie"
+  },
+  {
+   "id": "w287",
+   "text": "była, która zostawiła szczoteczkę"
+  },
+  {
+   "id": "w288",
+   "text": "były, który został barmanem"
+  },
+  {
+   "id": "w289",
+   "text": "pięć minut żenującej ciszy"
+  },
+  {
+   "id": "w290",
+   "text": "dwie minuty seksu i przeprosiny"
+  },
+  {
+   "id": "w291",
+   "text": "udawanie, że mnie nie ma"
+  },
+  {
+   "id": "w292",
+   "text": "kłamstwo, które wymknęło się spod kontroli"
+  },
+  {
+   "id": "w293",
+   "text": "godność, lekko używana"
+  },
+  {
+   "id": "w294",
+   "text": "wstyd, hańba i frytki"
+  },
+  {
+   "id": "w295",
+   "text": "chuj wie co"
+  },
+  {
+   "id": "w296",
+   "text": "absolutnie nic"
+  },
+  {
+   "id": "w297",
+   "text": "całkowity brak talentu"
+  },
+  {
+   "id": "w298",
+   "text": "moja osobowość"
+  },
+  {
+   "id": "w299",
+   "text": "moja matka"
+  },
+  {
+   "id": "w300",
+   "text": "twoja stara"
+  },
+  {
+   "id": "w301",
+   "text": "stara twojego starego"
+  },
+  {
+   "id": "w302",
+   "text": "stary, który wyszedł po papierosy"
+  },
+  {
+   "id": "w303",
+   "text": "ja, nago, z tortem"
+  },
+  {
+   "id": "w304",
+   "text": "wszyscy przy tym stole, nago"
+  },
+  {
+   "id": "w305",
+   "text": "osoba po mojej lewej"
+  },
+  {
+   "id": "w306",
+   "text": "osoba, która wybiera tę kartę"
+  },
+  {
+   "id": "w307",
+   "text": "gospodarz tej imprezy w łazience"
+  },
+  {
+   "id": "w308",
+   "text": "ten jeden kuzyn"
+  },
+  {
+   "id": "w309",
+   "text": "uścisk dłoni, który trwa za długo"
+  },
+  {
+   "id": "w310",
+   "text": "język w uchu"
+  },
+  {
+   "id": "w311",
+   "text": "lizanie klamek"
+  },
+  {
+   "id": "w312",
+   "text": "lizanie baterii"
+  },
+  {
+   "id": "w313",
+   "text": "drapanie się po jajach i wąchanie"
+  },
+  {
+   "id": "w314",
+   "text": "wąchanie cudzych rowerowych siodełek"
+  },
+  {
+   "id": "w315",
+   "text": "dłubanie w nosie na pierwszej randce"
+  },
+  {
+   "id": "w316",
+   "text": "depilacja taśmą klejącą"
+  },
+  {
+   "id": "w317",
+   "text": "wosk na jajach"
+  },
+  {
+   "id": "w318",
+   "text": "brazylijska depilacja u szwagra"
+  },
+  {
+   "id": "w319",
+   "text": "odkurzacz i chwila słabości"
+  },
+  {
+   "id": "w320",
+   "text": "szwagier"
+  },
+  {
+   "id": "w321",
+   "text": "szwagier z wiertarką i pomysłem"
+  },
+  {
+   "id": "w322",
+   "text": "hydraulik w za krótkiej koszulce"
+  },
+  {
+   "id": "w323",
+   "text": "rura"
+  },
+  {
+   "id": "w324",
+   "text": "goła klata i zero perspektyw"
+  },
+  {
+   "id": "w325",
+   "text": "tani samogon i droga obrona"
+  },
+  {
+   "id": "w326",
+   "text": "ręcznik, którego lepiej nie dotykać"
+  },
+  {
+   "id": "w327",
+   "text": "dywan na ścianie, a za nim drzwi"
+  },
+  {
+   "id": "w328",
+   "text": "szopa pełna manekinów"
+  },
+  {
+   "id": "w329",
+   "text": "cela dla dwojga"
+  },
+  {
+   "id": "w330",
+   "text": "mydło na podłodze pod prysznicem"
+  }
+ ]
+}

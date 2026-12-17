@@ -1,0 +1,4452 @@
+[
+ {
+  "id": "s001",
+  "prompt": "Narodowym zwierzęciem Szkocji jest ____.",
+  "answer": "jednorożec",
+  "aliases": [
+   "jednorożec szkocki"
+  ],
+  "decoys": [
+   "ruda wiewiórka",
+   "owca czarnogłowa",
+   "potwór z Loch Ness"
+  ]
+ },
+ {
+  "id": "s002",
+  "prompt": "W Szwajcarii nie wolno trzymać tylko jednej ____, bo czułaby się samotna.",
+  "answer": "świnki morskiej",
+  "aliases": [
+   "świnka morska",
+   "świnki"
+  ],
+  "decoys": [
+   "papugi",
+   "kozy",
+   "złotej rybki"
+  ]
+ },
+ {
+  "id": "s003",
+  "prompt": "Kupa wombata ma kształt ____.",
+  "answer": "sześcianu",
+  "aliases": [
+   "sześcian",
+   "kostki",
+   "kostka",
+   "kwadratu",
+   "kwadrat",
+   "kostek"
+  ],
+  "decoys": [
+   "gwiazdki",
+   "precla",
+   "idealnej kuli"
+  ]
+ },
+ {
+  "id": "s004",
+  "prompt": "W 1932 roku australijskie wojsko ruszyło z karabinami maszynowymi przeciwko ____.",
+  "answer": "strusiom emu",
+  "aliases": [
+   "emu",
+   "strusiom",
+   "strusie",
+   "ptakom emu"
+  ],
+  "decoys": [
+   "kangurom",
+   "rekinom",
+   "dzikim wielbłądom"
+  ]
+ },
+ {
+  "id": "s005",
+  "prompt": "Pierwszym produktem zeskanowanym w sklepie kodem kreskowym była w 1974 roku paczka ____.",
+  "answer": "gumy do żucia",
+  "aliases": [
+   "gumy",
+   "guma do żucia",
+   "gum do żucia"
+  ],
+  "decoys": [
+   "papierosów",
+   "płatków śniadaniowych",
+   "podpasek"
+  ]
+ },
+ {
+  "id": "s006",
+  "prompt": "Część prochów wynalazcy Freda Baura pochowano w jego słynnym wynalazku, czyli w ____.",
+  "answer": "puszce po chipsach",
+  "aliases": [
+   "puszce pringles",
+   "puszce po pringlesach",
+   "puszce na chipsy",
+   "tubie po chipsach",
+   "opakowaniu po chipsach"
+  ],
+  "decoys": [
+   "termosie",
+   "szybkowarze",
+   "pudełku śniadaniowym"
+  ]
+ },
+ {
+  "id": "s007",
+  "prompt": "Nazwa LEGO pochodzi od duńskich słów, które znaczą „____”.",
+  "answer": "baw się dobrze",
+  "aliases": [
+   "dobra zabawa",
+   "dobrej zabawy",
+   "graj dobrze"
+  ],
+  "decoys": [
+   "mały budowniczy",
+   "nie wchodź boso",
+   "klocek do klocka"
+  ]
+ },
+ {
+  "id": "s008",
+  "prompt": "Badania pokazały, że krowy mniej się stresują w towarzystwie ____.",
+  "answer": "najlepszej przyjaciółki",
+  "aliases": [
+   "przyjaciółki",
+   "swojej najlepszej przyjaciółki",
+   "przyjaciółek",
+   "innych krów",
+   "innej krowy"
+  ],
+  "decoys": [
+   "spokojnego psa",
+   "weterynarza",
+   "muzyki disco"
+  ]
+ },
+ {
+  "id": "s009",
+  "prompt": "Wydry morskie czasem śpią na wodzie, trzymając się za ____.",
+  "answer": "łapki",
+  "aliases": [
+   "łapy",
+   "ręce",
+   "łapkę",
+   "łapę"
+  ],
+  "decoys": [
+   "ogony",
+   "uszy",
+   "wąsy"
+  ]
+ },
+ {
+  "id": "s010",
+  "prompt": "W 1518 roku w Strasburgu wybuchła epidemia ____.",
+  "answer": "tańca",
+  "aliases": [
+   "taniec",
+   "tańczenia"
+  ],
+  "decoys": [
+   "śmiechu",
+   "czkawki",
+   "chrapania"
+  ]
+ },
+ {
+  "id": "s011",
+  "prompt": "W 1919 roku ulice Bostonu zalała wielka fala ____.",
+  "answer": "melasy",
+  "aliases": [
+   "melasa"
+  ],
+  "decoys": [
+   "mleka",
+   "kleju do tapet",
+   "zupy pomidorowej"
+  ]
+ },
+ {
+  "id": "s012",
+  "prompt": "Według słynnej anegdoty w 1807 roku Napoleon musiał uciekać przed stadem ____.",
+  "answer": "królików",
+  "aliases": [
+   "króliki",
+   "królika"
+  ],
+  "decoys": [
+   "gęsi",
+   "wściekłych kóz",
+   "indyków"
+  ]
+ },
+ {
+  "id": "s013",
+  "prompt": "W upalne lato wieża Eiffla ____ nawet o kilkanaście centymetrów.",
+  "answer": "rośnie",
+  "aliases": [
+   "wydłuża się",
+   "urośnie",
+   "się wydłuża",
+   "podnosi się"
+  ],
+  "decoys": [
+   "zapada się w ziemię",
+   "kurczy się",
+   "przesuwa się do Sekwany"
+  ]
+ },
+ {
+  "id": "s014",
+  "prompt": "Technologia Bluetooth wzięła nazwę od przydomka ____.",
+  "answer": "duńskiego króla",
+  "aliases": [
+   "króla",
+   "króla danii",
+   "króla wikingów",
+   "haralda sinozębego",
+   "króla haralda",
+   "wikinga"
+  ],
+  "decoys": [
+   "psa wynalazcy",
+   "szwedzkiego dentysty",
+   "pirata z Karaibów"
+  ]
+ },
+ {
+  "id": "s015",
+  "prompt": "Pierwsza kamera internetowa świata pokazywała w Cambridge ____.",
+  "answer": "dzbanek z kawą",
+  "aliases": [
+   "ekspres do kawy",
+   "kawę",
+   "dzbanek kawy",
+   "ekspres",
+   "dzbanek"
+  ],
+  "decoys": [
+   "chomika w kołowrotku",
+   "kolejkę do toalety",
+   "parking dla rowerów"
+  ]
+ },
+ {
+  "id": "s016",
+  "prompt": "Zanim wynaleziono gumkę do mazania, ołówek ścierano ____.",
+  "answer": "chlebem",
+  "aliases": [
+   "chleb",
+   "kawałkiem chleba",
+   "miękiszem chleba",
+   "skórką chleba"
+  ],
+  "decoys": [
+   "ogonem królika",
+   "surowym ziemniakiem",
+   "plastrem sera"
+  ]
+ },
+ {
+  "id": "s017",
+  "prompt": "W Japonii popularnym daniem na Boże Narodzenie jest ____.",
+  "answer": "kurczak z KFC",
+  "aliases": [
+   "kfc",
+   "kurczak",
+   "smażony kurczak",
+   "kubełek kfc"
+  ],
+  "decoys": [
+   "pizza hawajska",
+   "zupka chińska",
+   "karp w czekoladzie"
+  ]
+ },
+ {
+  "id": "s018",
+  "prompt": "W hiszpańskim miasteczku Buñol raz w roku tysiące ludzi obrzucają się ____.",
+  "answer": "pomidorami",
+  "aliases": [
+   "pomidory",
+   "pomidorem"
+  ],
+  "decoys": [
+   "skarpetkami",
+   "jajkami na twardo",
+   "oliwkami"
+  ]
+ },
+ {
+  "id": "s019",
+  "prompt": "W Finlandii odbywają się mistrzostwa świata w noszeniu ____.",
+  "answer": "żon",
+  "aliases": [
+   "żony",
+   "żonę",
+   "żona"
+  ],
+  "decoys": [
+   "teściowych",
+   "lodówek",
+   "reniferów"
+  ]
+ },
+ {
+  "id": "s020",
+  "prompt": "W angielskim Gloucestershire ludzie co roku zbiegają ze stromego wzgórza, goniąc ____.",
+  "answer": "ser",
+  "aliases": [
+   "krąg sera",
+   "toczący się ser",
+   "kółko sera",
+   "koło sera"
+  ],
+  "decoys": [
+   "beczkę piwa",
+   "wójta",
+   "nasmarowaną świnię"
+  ]
+ },
+ {
+  "id": "s021",
+  "prompt": "Honorowym burmistrzem miasteczka Talkeetna na Alasce przez lata był ____.",
+  "answer": "kot",
+  "aliases": [
+   "rudy kot",
+   "kocur",
+   "kot stubbs"
+  ],
+  "decoys": [
+   "łoś",
+   "bałwan",
+   "pies zaprzęgowy"
+  ]
+ },
+ {
+  "id": "s022",
+  "prompt": "Gwardia Królewska Norwegii nadała stopień wojskowy ____.",
+  "answer": "pingwinowi",
+  "aliases": [
+   "pingwin",
+   "pingwinom"
+  ],
+  "decoys": [
+   "reniferowi",
+   "łososiowi",
+   "czajnikowi"
+  ]
+ },
+ {
+  "id": "s023",
+  "prompt": "Miś Wojtek, żołnierz 2. Korpusu Polskiego, przepadał za zapasami, kąpielą i ____.",
+  "answer": "piwem",
+  "aliases": [
+   "piwo",
+   "papierosami",
+   "piwkiem",
+   "papierosy"
+  ],
+  "decoys": [
+   "grą w karty",
+   "jazdą na rowerze",
+   "śpiewem"
+  ]
+ },
+ {
+  "id": "s024",
+  "prompt": "Badacze odkryli, że delfiny butlonose wołają się po ____.",
+  "answer": "imieniu",
+  "aliases": [
+   "imionach",
+   "imię",
+   "imiona"
+  ],
+  "decoys": [
+   "nazwisku",
+   "kolorze",
+   "zapachu"
+  ]
+ },
+ {
+  "id": "s025",
+  "prompt": "Motyle sprawdzają smak jedzenia ____.",
+  "answer": "nogami",
+  "aliases": [
+   "stopami",
+   "odnóżami",
+   "nóżkami",
+   "łapkami",
+   "nogi"
+  ],
+  "decoys": [
+   "skrzydłami",
+   "odwłokiem",
+   "rzęsami"
+  ]
+ },
+ {
+  "id": "s026",
+  "prompt": "Leniwiec schodzi z drzewa mniej więcej raz w tygodniu, żeby ____.",
+  "answer": "zrobić kupę",
+  "aliases": [
+   "kupę",
+   "się wypróżnić",
+   "załatwić się",
+   "się załatwić",
+   "wypróżnić się",
+   "zrobić kupkę",
+   "kupa"
+  ],
+  "decoys": [
+   "pobiegać",
+   "poszukać żony",
+   "poopalać brzuch"
+  ]
+ },
+ {
+  "id": "s027",
+  "prompt": "Pingwin Adeli zaleca się do partnerki, przynosząc jej ____.",
+  "answer": "kamyk",
+  "aliases": [
+   "kamień",
+   "kamyki",
+   "kamyczek",
+   "kamienie",
+   "kamyczki"
+  ],
+  "decoys": [
+   "wodorosty",
+   "piórko rywala",
+   "kostkę lodu"
+  ]
+ },
+ {
+  "id": "s028",
+  "prompt": "W 1783 roku balonem braci Montgolfier polecieli pierwsi pasażerowie: owca, kaczka i ____.",
+  "answer": "kogut",
+  "aliases": [
+   "kura",
+   "kogucik"
+  ],
+  "decoys": [
+   "burmistrz",
+   "świnia",
+   "kot królowej"
+  ]
+ },
+ {
+  "id": "s029",
+  "prompt": "W 1965 roku astronauta John Young przemycił na pokład statku Gemini 3 ____.",
+  "answer": "kanapkę",
+  "aliases": [
+   "kanapkę z wołowiną",
+   "kanapka",
+   "kanapkę z mięsem"
+  ],
+  "decoys": [
+   "butelkę whisky",
+   "chomika",
+   "harmonijkę ustną"
+  ]
+ },
+ {
+  "id": "s030",
+  "prompt": "Astronauta Alan Shepard zagrał na Księżycu w ____.",
+  "answer": "golfa",
+  "aliases": [
+   "golf"
+  ],
+  "decoys": [
+   "szachy",
+   "kapsle",
+   "badmintona"
+  ]
+ },
+ {
+  "id": "s031",
+  "prompt": "Londyńska budzicielka Mary Smith budziła klientów, strzelając im w okna ____.",
+  "answer": "suszonym grochem",
+  "aliases": [
+   "grochem",
+   "groch",
+   "groszkiem",
+   "ziarnami grochu"
+  ],
+  "decoys": [
+   "korkami od wina",
+   "z procy",
+   "mokrym chlebem"
+  ]
+ },
+ {
+  "id": "s032",
+  "prompt": "W średniowiecznej Europie świnie i inne zwierzęta potrafiono postawić przed ____.",
+  "answer": "sądem",
+  "aliases": [
+   "sąd",
+   "sędzią"
+  ],
+  "decoys": [
+   "ołtarzem",
+   "lustrem",
+   "królem do tańca"
+  ]
+ },
+ {
+  "id": "s033",
+  "prompt": "W starożytnym Rzymie pralnie czyściły togi za pomocą ____.",
+  "answer": "moczu",
+  "aliases": [
+   "mocz",
+   "sików",
+   "siuśków",
+   "siki",
+   "uryny"
+  ],
+  "decoys": [
+   "czerwonego wina",
+   "oślego mleka",
+   "popiołu z Wezuwiusza"
+  ]
+ },
+ {
+  "id": "s034",
+  "prompt": "Według Herodota Egipcjanie po śmierci domowego kota golili sobie ____.",
+  "answer": "brwi",
+  "aliases": [
+   "brew"
+  ],
+  "decoys": [
+   "nogi",
+   "pół głowy",
+   "klatkę piersiową"
+  ]
+ },
+ {
+  "id": "s035",
+  "prompt": "Miś „teddy bear” zawdzięcza nazwę zdrobnieniu imienia ____.",
+  "answer": "prezydenta USA",
+  "aliases": [
+   "prezydenta",
+   "theodora roosevelta",
+   "roosevelta",
+   "prezydenta roosevelta",
+   "amerykańskiego prezydenta"
+  ],
+  "decoys": [
+   "syna fabrykanta",
+   "pewnego leśniczego",
+   "boksera wagi ciężkiej"
+  ]
+ },
+ {
+  "id": "s036",
+  "prompt": "Nazwa frisbee pochodzi od firmy, która sprzedawała ____.",
+  "answer": "ciasta",
+  "aliases": [
+   "placki",
+   "tarty",
+   "ciasto",
+   "ciastka",
+   "wypieki"
+  ],
+  "decoys": [
+   "kapelusze",
+   "talerze",
+   "pokrywki do garnków"
+  ]
+ },
+ {
+  "id": "s037",
+  "prompt": "Ciastolina Play-Doh powstała z masy do czyszczenia ____.",
+  "answer": "tapet",
+  "aliases": [
+   "tapety",
+   "tapeta"
+  ],
+  "decoys": [
+   "kominów",
+   "butów",
+   "sztucznych szczęk"
+  ]
+ },
+ {
+  "id": "s038",
+  "prompt": "W Arabii Saudyjskiej z konkursu piękności wykluczono za botoks ____.",
+  "answer": "wielbłądy",
+  "aliases": [
+   "wielbłąda",
+   "wielbłąd",
+   "wielbłądów",
+   "wielbłądzice"
+  ],
+  "decoys": [
+   "konie",
+   "kozy",
+   "sokoły"
+  ]
+ },
+ {
+  "id": "s039",
+  "prompt": "Nowozelandzkie miasto Christchurch przez lata płaciło oficjalnemu miejskiemu ____.",
+  "answer": "czarodziejowi",
+  "aliases": [
+   "czarodziej",
+   "magowi",
+   "czarownikowi",
+   "czarnoksiężnikowi"
+  ],
+  "decoys": [
+   "leniowi",
+   "piratowi",
+   "degustatorowi lodów"
+  ]
+ },
+ {
+  "id": "s040",
+  "prompt": "W 2007 roku szwajcarscy żołnierze zgubili się w nocy i przez pomyłkę weszli do ____.",
+  "answer": "Liechtensteinu",
+  "aliases": [
+   "liechtenstein",
+   "lichtensteinu",
+   "lichtenstein"
+  ],
+  "decoys": [
+   "fabryki czekolady",
+   "sypialni ambasadora",
+   "klasztoru"
+  ]
+ },
+ {
+  "id": "s041",
+  "prompt": "Na Islandii zdarza się zmieniać plany budowy dróg, żeby nie przeszkadzać ____.",
+  "answer": "elfom",
+  "aliases": [
+   "elfy",
+   "elfów",
+   "ukrytym ludziom"
+  ],
+  "decoys": [
+   "trollom",
+   "owcom",
+   "śpiącym wulkanom"
+  ]
+ },
+ {
+  "id": "s042",
+  "prompt": "Pierwsze uprawiane przez ludzi marchewki były żółte albo ____.",
+  "answer": "fioletowe",
+  "aliases": [
+   "fioletowa",
+   "fiolet",
+   "purpurowe"
+  ],
+  "decoys": [
+   "niebieskie",
+   "w paski",
+   "przezroczyste"
+  ]
+ },
+ {
+  "id": "s043",
+  "prompt": "Przez wielkie stopy i ogon kangur prawie nie umie ____.",
+  "answer": "chodzić tyłem",
+  "aliases": [
+   "chodzić do tyłu",
+   "cofać się",
+   "się cofać",
+   "skakać do tyłu",
+   "iść do tyłu",
+   "cofać",
+   "skakać tyłem"
+  ],
+  "decoys": [
+   "siedzieć",
+   "pływać",
+   "drapać się po plecach"
+  ]
+ },
+ {
+  "id": "s044",
+  "prompt": "Na początku XX wieku niemiecki aptekarz Julius Neubronner przyczepiał gołębiom ____.",
+  "answer": "aparaty fotograficzne",
+  "aliases": [
+   "aparat fotograficzny",
+   "aparaty",
+   "aparat",
+   "kamery",
+   "kamerę"
+  ],
+  "decoys": [
+   "dzwoneczki",
+   "małe spadochrony",
+   "syrop na kaszel"
+  ]
+ },
+ {
+  "id": "s045",
+  "prompt": "W latach 60. CIA próbowała zrobić tajnego agenta z ____.",
+  "answer": "kota",
+  "aliases": [
+   "kot",
+   "kotów"
+  ],
+  "decoys": [
+   "krzesła",
+   "wiewiórki",
+   "księdza"
+  ]
+ },
+ {
+  "id": "s046",
+  "prompt": "Salvador Dalí zaprojektował logo ____.",
+  "answer": "Chupa Chups",
+  "aliases": [
+   "lizaków",
+   "lizaków chupa chups",
+   "lizaka",
+   "lizaki"
+  ],
+  "decoys": [
+   "Realu Madryt",
+   "pasty do zębów",
+   "hiszpańskiej kolei"
+  ]
+ },
+ {
+  "id": "s047",
+  "prompt": "Mozart urządził uroczysty pogrzeb swojemu ____.",
+  "answer": "szpakowi",
+  "aliases": [
+   "szpak",
+   "ptakowi",
+   "ptaszkowi"
+  ],
+  "decoys": [
+   "fortepianowi",
+   "kotu",
+   "ulubionemu butowi"
+  ]
+ },
+ {
+  "id": "s048",
+  "prompt": "Po pojedynku astronom Tycho Brahe nosił metalową protezę ____.",
+  "answer": "nosa",
+  "aliases": [
+   "nos"
+  ],
+  "decoys": [
+   "ucha",
+   "kciuka",
+   "podbródka"
+  ]
+ },
+ {
+  "id": "s049",
+  "prompt": "Król Francji Karol VI bał się dotyku, bo wierzył, że jego ciało to ____.",
+  "answer": "szkło",
+  "aliases": [
+   "szklanka",
+   "jest szkło",
+   "szklane"
+  ],
+  "decoys": [
+   "masło",
+   "porcelana",
+   "wosk"
+  ]
+ },
+ {
+  "id": "s050",
+  "prompt": "Według Swetoniusza cesarz Kaligula chciał zrobić konsulem swojego ____.",
+  "answer": "konia",
+  "aliases": [
+   "koń",
+   "rumaka"
+  ],
+  "decoys": [
+   "fryzjera",
+   "kucharza",
+   "koguta"
+  ]
+ },
+ {
+  "id": "s051",
+  "prompt": "Kumpunofobia to lęk przed ____.",
+  "answer": "guzikami",
+  "aliases": [
+   "guziki",
+   "guzik"
+  ],
+  "decoys": [
+   "kompotem",
+   "windą",
+   "schodami ruchomymi"
+  ]
+ },
+ {
+  "id": "s052",
+  "prompt": "Arachibutyrofobia to lęk, że do podniebienia przyklei się ____.",
+  "answer": "masło orzechowe",
+  "aliases": [
+   "masła orzechowego"
+  ],
+  "decoys": [
+   "opłatek",
+   "pajęczyna",
+   "krówka"
+  ]
+ },
+ {
+  "id": "s053",
+  "prompt": "Pogonofobia to lęk przed ____.",
+  "answer": "brodami",
+  "aliases": [
+   "brodą",
+   "broda",
+   "brodaczami",
+   "brody",
+   "zarostem"
+  ],
+  "decoys": [
+   "pogonią",
+   "końmi",
+   "listonoszami"
+  ]
+ },
+ {
+  "id": "s054",
+  "prompt": "Ailurofobia to lęk przed ____.",
+  "answer": "kotami",
+  "aliases": [
+   "koty",
+   "kotem",
+   "kot"
+  ],
+  "decoys": [
+   "aluminium",
+   "tęczą",
+   "alarmem"
+  ]
+ },
+ {
+  "id": "s055",
+  "prompt": "Globofobia to lęk przed ____.",
+  "answer": "balonami",
+  "aliases": [
+   "balony",
+   "balonem",
+   "balon"
+  ],
+  "decoys": [
+   "podróżami",
+   "globusami",
+   "końcem świata"
+  ]
+ },
+ {
+  "id": "s056",
+  "prompt": "Nomofobia to lęk przed brakiem ____.",
+  "answer": "telefonu",
+  "aliases": [
+   "telefon",
+   "komórki",
+   "telefonu komórkowego",
+   "smartfona"
+  ],
+  "decoys": [
+   "imienia",
+   "pieniędzy",
+   "prądu"
+  ]
+ },
+ {
+  "id": "s057",
+  "prompt": "Turofobia to lęk przed ____.",
+  "answer": "serem",
+  "aliases": [
+   "ser",
+   "serami"
+  ],
+  "decoys": [
+   "turystami",
+   "bykami",
+   "wieżami"
+  ]
+ },
+ {
+  "id": "s058",
+  "prompt": "Ablutofobia to lęk przed ____.",
+  "answer": "myciem się",
+  "aliases": [
+   "mycie",
+   "myciem",
+   "kąpielą",
+   "kąpaniem"
+  ],
+  "decoys": [
+   "absolwentami",
+   "spowiedzią",
+   "ślubem"
+  ]
+ },
+ {
+  "id": "s059",
+  "prompt": "Alektorofobia to lęk przed ____.",
+  "answer": "kurami",
+  "aliases": [
+   "kury",
+   "kurczakami",
+   "kogutami",
+   "kurą",
+   "drobiem"
+  ],
+  "decoys": [
+   "prądem",
+   "wyborami",
+   "lekcjami"
+  ]
+ },
+ {
+  "id": "s060",
+  "prompt": "Lachanofobia to lęk przed ____.",
+  "answer": "warzywami",
+  "aliases": [
+   "warzywa",
+   "warzywo"
+  ],
+  "decoys": [
+   "śmiechem",
+   "dywanami",
+   "fryzjerem"
+  ]
+ },
+ {
+  "id": "s061",
+  "prompt": "Deipnofobia to lęk przed rozmowami ____.",
+  "answer": "przy kolacji",
+  "aliases": [
+   "przy stole",
+   "przy obiedzie",
+   "podczas posiłku",
+   "przy jedzeniu"
+  ],
+  "decoys": [
+   "o pogodzie",
+   "z teściową",
+   "przez telefon"
+  ]
+ },
+ {
+  "id": "s062",
+  "prompt": "Hipopotomonstroseskwipedaliofobia to lęk przed ____.",
+  "answer": "długimi słowami",
+  "aliases": [
+   "długie słowa",
+   "długich słów",
+   "długimi wyrazami"
+  ],
+  "decoys": [
+   "grubymi hipopotamami",
+   "jazdą na rowerze",
+   "potworami spod łóżka"
+  ]
+ },
+ {
+  "id": "s063",
+  "prompt": "Anglicy zamiast „bułka z masłem” mówią „kawałek ____”.",
+  "answer": "ciasta",
+  "aliases": [
+   "ciasto",
+   "tortu",
+   "placka"
+  ],
+  "decoys": [
+   "sera",
+   "chmury",
+   "krykieta"
+  ]
+ },
+ {
+  "id": "s064",
+  "prompt": "Gdy w Anglii leje jak z cebra, mówi się, że „pada ____”.",
+  "answer": "kotami i psami",
+  "aliases": [
+   "koty i psy",
+   "psami i kotami",
+   "psy i koty",
+   "kotami",
+   "psami"
+  ],
+  "decoys": [
+   "herbatą",
+   "parasolami",
+   "żabami i rybami"
+  ]
+ },
+ {
+  "id": "s065",
+  "prompt": "Anglicy zamiast „prędzej mi kaktus wyrośnie” mówią „gdy ____ będą latać”.",
+  "answer": "świnie",
+  "aliases": [
+   "świnia",
+   "świnki",
+   "prosiaki"
+  ],
+  "decoys": [
+   "krowy",
+   "czajniki",
+   "teściowe"
+  ]
+ },
+ {
+  "id": "s066",
+  "prompt": "Temat, którego nikt nie chce poruszyć, to po angielsku „____ w pokoju”.",
+  "answer": "słoń",
+  "aliases": [
+   "słonik"
+  ],
+  "decoys": [
+   "trup",
+   "duch",
+   "wujek"
+  ]
+ },
+ {
+  "id": "s067",
+  "prompt": "Kanapowego lenia Anglicy nazywają „kanapowym ____”.",
+  "answer": "ziemniakiem",
+  "aliases": [
+   "ziemniak",
+   "kartoflem",
+   "kartofel"
+  ],
+  "decoys": [
+   "królem",
+   "kotem",
+   "ślimakiem"
+  ]
+ },
+ {
+  "id": "s068",
+  "prompt": "Zupełnie spokojny Anglik jest „chłodny jak ____”.",
+  "answer": "ogórek",
+  "aliases": [],
+  "decoys": [
+   "lord",
+   "piwo",
+   "łosoś"
+  ]
+ },
+ {
+  "id": "s069",
+  "prompt": "Po angielsku „kopnąć w kalendarz” to dosłownie „kopnąć ____”.",
+  "answer": "wiadro",
+  "aliases": [
+   "kubeł",
+   "wiaderko"
+  ],
+  "decoys": [
+   "kamień",
+   "listonosza",
+   "bramę"
+  ]
+ },
+ {
+  "id": "s070",
+  "prompt": "W angielskim slangu coś wspaniałego to „kolana ____”.",
+  "answer": "pszczoły",
+  "aliases": [
+   "pszczół",
+   "pszczoła"
+  ],
+  "decoys": [
+   "królowej",
+   "bociana",
+   "żyrafy"
+  ]
+ },
+ {
+  "id": "s071",
+  "prompt": "Kto po angielsku wygadał sekret, ten też „rozsypał ____”.",
+  "answer": "fasolę",
+  "aliases": [
+   "fasola",
+   "fasolki"
+  ],
+  "decoys": [
+   "sól",
+   "guziki",
+   "popcorn"
+  ]
+ },
+ {
+  "id": "s072",
+  "prompt": "Angielskim aktorom życzy się przed premierą: „____!”.",
+  "answer": "złam nogę",
+  "aliases": [
+   "złamania nogi",
+   "połam nogę",
+   "połamania nóg",
+   "złamać nogę"
+  ],
+  "decoys": [
+   "spadnij ze sceny",
+   "zgub perukę",
+   "zjedz kurtynę"
+  ]
+ },
+ {
+  "id": "s073",
+  "prompt": "Brytyjczyk kończy prostą instrukcję słowami „i ____ jest twoim wujkiem”.",
+  "answer": "Bob",
+  "aliases": [],
+  "decoys": [
+   "król",
+   "hydraulik",
+   "Sherlock"
+  ]
+ },
+ {
+  "id": "s074",
+  "prompt": "Zdumiony Amerykanin powie: „niech mnie, jestem wujkiem ____!”.",
+  "answer": "małpy",
+  "aliases": [
+   "małpa"
+  ],
+  "decoys": [
+   "Boba",
+   "prezydenta",
+   "kaktusa"
+  ]
+ },
+ {
+  "id": "s075",
+  "prompt": "Kiełbaski owinięte boczkiem Brytyjczycy nazywają „świnkami w ____”.",
+  "answer": "kocykach",
+  "aliases": [
+   "kocach",
+   "kocyku",
+   "kocu",
+   "kocyk",
+   "koc"
+  ],
+  "decoys": [
+   "szlafrokach",
+   "śpiworach",
+   "smokingach"
+  ]
+ },
+ {
+  "id": "s076",
+  "prompt": "Francuz, który nie przyszedł na randkę, „postawił komuś ____”.",
+  "answer": "królika",
+  "aliases": [
+   "królik"
+  ],
+  "decoys": [
+   "krzyżyk",
+   "pusty kieliszek",
+   "wieżę"
+  ]
+ },
+ {
+  "id": "s077",
+  "prompt": "Francuz w dołku psychicznym mówi, że ma ____.",
+  "answer": "karalucha",
+  "aliases": [
+   "karaluch",
+   "karaczana",
+   "karaluchy"
+  ],
+  "decoys": [
+   "pustą bagietkę",
+   "deszcz w butach",
+   "smutnego ślimaka"
+  ]
+ },
+ {
+  "id": "s078",
+  "prompt": "Francuskie „nigdy” to „gdy kury będą miały ____”.",
+  "answer": "zęby",
+  "aliases": [
+   "ząb"
+  ],
+  "decoys": [
+   "wąsy",
+   "prawo jazdy",
+   "buty"
+  ]
+ },
+ {
+  "id": "s079",
+  "prompt": "Francuz, który zemdlał, „upadł w ____”.",
+  "answer": "jabłka",
+  "aliases": [
+   "jabłko"
+  ],
+  "decoys": [
+   "ser",
+   "maliny",
+   "sen królowej"
+  ]
+ },
+ {
+  "id": "s080",
+  "prompt": "Francuz zamiast „pilnuj swojego nosa” powie „zajmij się swoimi ____”.",
+  "answer": "cebulami",
+  "aliases": [
+   "cebula",
+   "cebulą",
+   "cebulkami"
+  ],
+  "decoys": [
+   "ślimakami",
+   "skarpetkami",
+   "garnkami"
+  ]
+ },
+ {
+  "id": "s081",
+  "prompt": "Francuz, który opowiada bajki, „opowiada ____”.",
+  "answer": "sałatki",
+  "aliases": [
+   "sałatkę",
+   "sałaty",
+   "sałatę"
+  ],
+  "decoys": [
+   "sery",
+   "chmury",
+   "księżyce"
+  ]
+ },
+ {
+  "id": "s082",
+  "prompt": "Francuz, który marnuje czas, „czesze ____”.",
+  "answer": "żyrafę",
+  "aliases": [
+   "żyrafa"
+  ],
+  "decoys": [
+   "łysego",
+   "dywan",
+   "ślimaka"
+  ]
+ },
+ {
+  "id": "s083",
+  "prompt": "Niemiec, który nic nie rozumie, mówi: „rozumiem tylko ____”.",
+  "answer": "dworzec",
+  "aliases": [
+   "dworzec kolejowy",
+   "stacja",
+   "stację"
+  ],
+  "decoys": [
+   "bawarski",
+   "kapustę",
+   "rachunek"
+  ]
+ },
+ {
+  "id": "s084",
+  "prompt": "Niemiec, który nie widzi oczywistości, „ma na oczach ____”.",
+  "answer": "pomidory",
+  "aliases": [
+   "pomidor"
+  ],
+  "decoys": [
+   "parówki",
+   "firankę",
+   "pianę z piwa"
+  ]
+ },
+ {
+  "id": "s085",
+  "prompt": "Niemiec, któremu dopisało szczęście, mówi, że miał ____.",
+  "answer": "świnię",
+  "aliases": [
+   "świnia",
+   "świnkę"
+  ],
+  "decoys": [
+   "kominiarza",
+   "precla",
+   "pełny kufel"
+  ]
+ },
+ {
+  "id": "s086",
+  "prompt": "Niemiec, któremu wszystko jedno, mówi: „to mi ____”.",
+  "answer": "kiełbasa",
+  "aliases": [
+   "kiełbasę",
+   "kiełbasą"
+  ],
+  "decoys": [
+   "piwo",
+   "ziemniak",
+   "poniedziałek"
+  ]
+ },
+ {
+  "id": "s087",
+  "prompt": "Obrażalskiego Niemcy nazywają „obrażoną ____”.",
+  "answer": "wątrobianką",
+  "aliases": [
+   "wątrobianka",
+   "pasztetową",
+   "pasztetówką",
+   "kiełbasą",
+   "kiełbasa"
+  ],
+  "decoys": [
+   "księżniczką",
+   "gęsią",
+   "kapustą"
+  ]
+ },
+ {
+  "id": "s088",
+  "prompt": "Żółw po niemiecku to dosłownie „____ z tarczą”.",
+  "answer": "ropucha",
+  "aliases": [
+   "żaba"
+  ],
+  "decoys": [
+   "rycerz",
+   "kamień",
+   "dziadek"
+  ]
+ },
+ {
+  "id": "s089",
+  "prompt": "Niemiecki „Kummerspeck”, czyli kilogramy z zajadania smutków, to dosłownie „____ ze zmartwień”.",
+  "answer": "boczek",
+  "aliases": [
+   "słonina",
+   "bekon",
+   "słoninka"
+  ],
+  "decoys": [
+   "balon",
+   "sweter",
+   "ciasto"
+  ]
+ },
+ {
+  "id": "s090",
+  "prompt": "Prezent na przeprosiny dla żony Niemcy nazywają „karmą dla ____”.",
+  "answer": "smoka",
+  "aliases": [
+   "smok",
+   "smoków"
+  ],
+  "decoys": [
+   "sumienia",
+   "lwicy",
+   "teściowej"
+  ]
+ },
+ {
+  "id": "s091",
+  "prompt": "Zwariowany Hiszpan jest „jak ____”.",
+  "answer": "koza",
+  "aliases": [
+   "kozioł"
+  ],
+  "decoys": [
+   "byk bez rogów",
+   "wiatrak",
+   "wujek z Sewilli"
+  ]
+ },
+ {
+  "id": "s092",
+  "prompt": "Swoją drugą połówkę Hiszpanie nazywają „połówką ____”.",
+  "answer": "pomarańczy",
+  "aliases": [
+   "pomarańcza"
+  ],
+  "decoys": [
+   "cebuli",
+   "arbuza",
+   "gitary"
+  ]
+ },
+ {
+  "id": "s093",
+  "prompt": "Hiszpanka, która daje komuś kosza, „daje mu ____”.",
+  "answer": "dynie",
+  "aliases": [
+   "dynię",
+   "dynia"
+  ],
+  "decoys": [
+   "czosnek",
+   "puste wiadro",
+   "oślą czapkę"
+  ]
+ },
+ {
+  "id": "s094",
+  "prompt": "Włosi życzą powodzenia słowami „w paszczę ____”.",
+  "answer": "wilka",
+  "aliases": [
+   "wilk",
+   "wilkowi"
+  ],
+  "decoys": [
+   "lwa",
+   "wulkanu",
+   "teściowej"
+  ]
+ },
+ {
+  "id": "s095",
+  "prompt": "Włoch prosi o dyskrecję słowami: „____ w usta”.",
+  "answer": "woda",
+  "aliases": [
+   "wodę",
+   "wody"
+  ],
+  "decoys": [
+   "makaron",
+   "klucz",
+   "palec"
+  ]
+ },
+ {
+  "id": "s096",
+  "prompt": "O czymś pysznym Holender powie: „jakby ____ nasikał mi na język”.",
+  "answer": "aniołek",
+  "aliases": [
+   "anioł"
+  ],
+  "decoys": [
+   "król",
+   "jednorożec",
+   "motyl"
+  ]
+ },
+ {
+  "id": "s097",
+  "prompt": "Gdy szydło wychodzi z worka, Holender mówi, że z rękawa wychodzi ____.",
+  "answer": "małpa",
+  "aliases": [
+   "małpka"
+  ],
+  "decoys": [
+   "tulipan",
+   "as",
+   "śledź"
+  ]
+ },
+ {
+  "id": "s098",
+  "prompt": "Portugalczyk zamiast „spadaj” powie „idź czesać ____”.",
+  "answer": "małpy",
+  "aliases": [
+   "małpa",
+   "małpę",
+   "małpki"
+  ],
+  "decoys": [
+   "dorsza",
+   "ocean",
+   "teściową"
+  ]
+ },
+ {
+  "id": "s099",
+  "prompt": "Szwed, któremu wszystko przyszło łatwo, „wjechał na kanapce z ____”.",
+  "answer": "krewetkami",
+  "aliases": [
+   "krewetką",
+   "krewetki"
+  ],
+  "decoys": [
+   "łososiem",
+   "złotem",
+   "klopsikami"
+  ]
+ },
+ {
+  "id": "s100",
+  "prompt": "Szwed zamiast „nie ma pośpiechu” powie „nie ma ____ na lodzie”.",
+  "answer": "krowy",
+  "aliases": [
+   "krowa",
+   "krów"
+  ],
+  "decoys": [
+   "łosia",
+   "wikinga",
+   "szwagra"
+  ]
+ },
+ {
+  "id": "s101",
+  "prompt": "Szwed, który coś podejrzewa, „przeczuwa ____ na bagnach”.",
+  "answer": "sowy",
+  "aliases": [
+   "sowę",
+   "sowa"
+  ],
+  "decoys": [
+   "trolle",
+   "komary",
+   "Duńczyka"
+  ]
+ },
+ {
+  "id": "s102",
+  "prompt": "O kimś niezbyt bystrym Norweg powie, że urodził się za brązowym ____.",
+  "answer": "serem",
+  "aliases": [
+   "ser"
+  ],
+  "decoys": [
+   "niedźwiedziem",
+   "fiordem",
+   "płotem"
+  ]
+ },
+ {
+  "id": "s103",
+  "prompt": "Gdy panuje kompletny chaos, Norweg powie, że jest „zupełny ____”.",
+  "answer": "Teksas",
+  "aliases": [
+   "texas"
+  ],
+  "decoys": [
+   "Meksyk",
+   "cyrk",
+   "Sztokholm"
+  ]
+ },
+ {
+  "id": "s104",
+  "prompt": "Skacowany Fin czuje się jak ____ postrzelony w tyłek.",
+  "answer": "niedźwiedź",
+  "aliases": [
+   "miś"
+  ],
+  "decoys": [
+   "renifer",
+   "łoś",
+   "Szwed"
+  ]
+ },
+ {
+  "id": "s105",
+  "prompt": "Fińskie słowo „kalsarikännit” oznacza picie w domu w samych ____.",
+  "answer": "gaciach",
+  "aliases": [
+   "majtkach",
+   "bieliźnie",
+   "gacie",
+   "majtki",
+   "kalesonach",
+   "slipach"
+  ],
+  "decoys": [
+   "skarpetkach",
+   "szlafrokach",
+   "kaloszach"
+  ]
+ },
+ {
+  "id": "s106",
+  "prompt": "Czech, który ma coś na sumieniu, „ma na głowie ____”.",
+  "answer": "masło",
+  "aliases": [
+   "masła"
+  ],
+  "decoys": [
+   "knedla",
+   "gołębia",
+   "kufel"
+  ]
+ },
+ {
+  "id": "s107",
+  "prompt": "Coś niezrozumiałego to dla Czecha „hiszpańska ____”.",
+  "answer": "wioska",
+  "aliases": [
+   "wieś"
+  ],
+  "decoys": [
+   "inkwizycja",
+   "zupa",
+   "gitara"
+  ]
+ },
+ {
+  "id": "s108",
+  "prompt": "Rosjanin, który wciska kit, „wiesza komuś na uszach ____”.",
+  "answer": "makaron",
+  "aliases": [
+   "kluski",
+   "makaronu"
+  ],
+  "decoys": [
+   "pranie",
+   "samowar",
+   "kolczyki"
+  ]
+ },
+ {
+  "id": "s109",
+  "prompt": "Rosyjskie „nigdy” to „gdy ____ zagwiżdże na górze”.",
+  "answer": "rak",
+  "aliases": [],
+  "decoys": [
+   "niedźwiedź",
+   "babcia",
+   "samowar"
+  ]
+ },
+ {
+  "id": "s110",
+  "prompt": "Bardzo mały ogródek Japończyk porówna do czoła ____.",
+  "answer": "kota",
+  "aliases": [
+   "kot"
+  ],
+  "decoys": [
+   "mrówki",
+   "cesarza",
+   "sumity"
+  ]
+ },
+ {
+  "id": "s111",
+  "prompt": "Japończycy mówią, że każdemu zdarza się błąd, bo „nawet ____ spadają z drzew”.",
+  "answer": "małpy",
+  "aliases": [
+   "małpa"
+  ],
+  "decoys": [
+   "koty",
+   "wiśnie",
+   "ninja"
+  ]
+ },
+ {
+  "id": "s112",
+  "prompt": "Tureckie „nigdy” to „gdy ____ wejdzie na topolę”.",
+  "answer": "ryba",
+  "aliases": [
+   "ryby"
+  ],
+  "decoys": [
+   "sułtan",
+   "wielbłąd",
+   "dywan"
+  ]
+ },
+ {
+  "id": "s113",
+  "prompt": "Wata cukrowa to po francusku dosłownie „____ taty”.",
+  "answer": "broda",
+  "aliases": [],
+  "decoys": [
+   "łupież",
+   "peruka",
+   "poduszka"
+  ]
+ },
+ {
+  "id": "s114",
+  "prompt": "Nietoperz to po francusku dosłownie „łysa ____”.",
+  "answer": "mysz",
+  "aliases": [
+   "myszka",
+   "myszą"
+  ],
+  "decoys": [
+   "jaskółka",
+   "wiewiórka",
+   "ciotka"
+  ]
+ },
+ {
+  "id": "s115",
+  "prompt": "Sowa to po chińsku dosłownie „jastrząb z głową ____”.",
+  "answer": "kota",
+  "aliases": [
+   "kot"
+  ],
+  "decoys": [
+   "babci",
+   "małpy",
+   "Księżyca"
+  ]
+ },
+ {
+  "id": "s116",
+  "prompt": "Indyk nazywa się po portugalsku tak samo jak państwo ____.",
+  "answer": "Peru",
+  "aliases": [],
+  "decoys": [
+   "Chile",
+   "Kuba",
+   "Togo"
+  ]
+ },
+ {
+  "id": "s117",
+  "prompt": "Ogolony tygrys nadal miałby ____.",
+  "answer": "paski",
+  "aliases": [
+   "pasy",
+   "prążki"
+  ],
+  "decoys": [
+   "dobry humor",
+   "wąsy dziadka",
+   "futro pod skórą"
+  ]
+ },
+ {
+  "id": "s118",
+  "prompt": "Pod białym futrem niedźwiedź polarny ma skórę koloru ____.",
+  "answer": "czarnego",
+  "aliases": [
+   "czarny",
+   "czarną",
+   "czarna"
+  ],
+  "decoys": [
+   "różowego",
+   "niebieskiego",
+   "zielonego"
+  ]
+ },
+ {
+  "id": "s119",
+  "prompt": "Struś ma oko większe niż własny ____.",
+  "answer": "mózg",
+  "aliases": [],
+  "decoys": [
+   "dziób",
+   "żołądek",
+   "rozum i godność"
+  ]
+ },
+ {
+  "id": "s120",
+  "prompt": "U koników morskich w ciążę zachodzi ____.",
+  "answer": "samiec",
+  "aliases": [
+   "tata",
+   "ojciec",
+   "facet",
+   "mężczyzna",
+   "on"
+  ],
+  "decoys": [
+   "babcia",
+   "najstarsza samica",
+   "całe stado"
+  ]
+ },
+ {
+  "id": "s121",
+  "prompt": "Koty nie potrafią wyczuć smaku ____.",
+  "answer": "słodkiego",
+  "aliases": [
+   "słodki",
+   "słodyczy",
+   "cukru",
+   "słodkości"
+  ],
+  "decoys": [
+   "ryby",
+   "kurczaka",
+   "porażki"
+  ]
+ },
+ {
+  "id": "s122",
+  "prompt": "Psa można rozpoznać po niepowtarzalnym odcisku ____.",
+  "answer": "nosa",
+  "aliases": [
+   "nos"
+  ],
+  "decoys": [
+   "ogona",
+   "ucha",
+   "zębów na kapciu"
+  ]
+ },
+ {
+  "id": "s123",
+  "prompt": "W Kenii słonie odstrasza się od pól uprawnych za pomocą ____.",
+  "answer": "pszczół",
+  "aliases": [
+   "pszczoły",
+   "uli",
+   "ule",
+   "ula"
+  ],
+  "decoys": [
+   "myszy",
+   "muzyki disco",
+   "strachów na słonie"
+  ]
+ },
+ {
+  "id": "s124",
+  "prompt": "Szczury wydają odgłosy przypominające śmiech, gdy się je ____.",
+  "answer": "łaskocze",
+  "aliases": [
+   "łaskota",
+   "połaskocze",
+   "łaskotać"
+  ],
+  "decoys": [
+   "kąpie",
+   "karmi serem",
+   "straszy kotem"
+  ]
+ },
+ {
+  "id": "s125",
+  "prompt": "Naukowcy nauczyli trzmiele uproszczonej wersji ____.",
+  "answer": "piłki nożnej",
+  "aliases": [
+   "piłka nożna",
+   "piłkę nożną",
+   "futbolu",
+   "futbol",
+   "piłki"
+  ],
+  "decoys": [
+   "szachów",
+   "tańca ludowego",
+   "tabliczki mnożenia"
+  ]
+ },
+ {
+  "id": "s126",
+  "prompt": "Naukowcy nauczyli szczury prowadzić ____.",
+  "answer": "samochodziki",
+  "aliases": [
+   "samochód",
+   "samochody",
+   "auta",
+   "auto",
+   "autka",
+   "autko",
+   "samochodzik"
+  ],
+  "decoys": [
+   "księgowość",
+   "negocjacje",
+   "tramwaj"
+  ]
+ },
+ {
+  "id": "s127",
+  "prompt": "Naukowcy nauczyli gołębie odróżniać obrazy Moneta od obrazów ____.",
+  "answer": "Picassa",
+  "aliases": [
+   "Picasso",
+   "Pabla Picassa"
+  ],
+  "decoys": [
+   "Matejki",
+   "swoich dzieci",
+   "Rembrandta"
+  ]
+ },
+ {
+  "id": "s128",
+  "prompt": "W latach 40. w USA kurczak Mike przeżył półtora roku bez ____.",
+  "answer": "głowy",
+  "aliases": [
+   "głowa"
+  ],
+  "decoys": [
+   "piór",
+   "wody",
+   "nóg"
+  ]
+ },
+ {
+  "id": "s129",
+  "prompt": "Gepard nie potrafi ryczeć, za to potrafi ____.",
+  "answer": "mruczeć",
+  "aliases": [
+   "miauczeć",
+   "ćwierkać",
+   "mruczy",
+   "miauczy"
+  ],
+  "decoys": [
+   "gwizdać",
+   "szczekać",
+   "się jąkać"
+  ]
+ },
+ {
+  "id": "s130",
+  "prompt": "Przestraszony zaskroniec udaje ____.",
+  "answer": "martwego",
+  "aliases": [
+   "trupa",
+   "nieżywego",
+   "martwy",
+   "że nie żyje",
+   "śmierć"
+  ],
+  "decoys": [
+   "kobrę w okularach",
+   "sznurówkę",
+   "patyk"
+  ]
+ },
+ {
+  "id": "s131",
+  "prompt": "Jaszczurka zwana frynosomą broni się, strzelając krwią z ____.",
+  "answer": "oczu",
+  "aliases": [
+   "oczy",
+   "oka"
+  ],
+  "decoys": [
+   "nosa",
+   "ogona",
+   "łokci"
+  ]
+ },
+ {
+  "id": "s132",
+  "prompt": "Przestraszona strzykwa wyrzuca z siebie własne ____.",
+  "answer": "wnętrzności",
+  "aliases": [
+   "jelita",
+   "flaki",
+   "organy"
+  ],
+  "decoys": [
+   "dzieci",
+   "oszczędności",
+   "zęby"
+  ]
+ },
+ {
+  "id": "s133",
+  "prompt": "Niektóre ćmy nocą piją ____ śpiących ptaków.",
+  "answer": "łzy",
+  "aliases": [
+   "łza",
+   "łez"
+  ],
+  "decoys": [
+   "ślinę",
+   "mleko",
+   "pot"
+  ]
+ },
+ {
+  "id": "s134",
+  "prompt": "Homary sikają otworami, które mają na ____.",
+  "answer": "głowie",
+  "aliases": [
+   "twarzy",
+   "pysku",
+   "głowa"
+  ],
+  "decoys": [
+   "szczypcach",
+   "ogonie",
+   "plecach"
+  ]
+ },
+ {
+  "id": "s135",
+  "prompt": "Australijski żółw z rzeki Fitzroy potrafi oddychać ____.",
+  "answer": "tyłkiem",
+  "aliases": [
+   "odbytem",
+   "pupą",
+   "kloaką",
+   "zadkiem",
+   "dupą",
+   "tyłem",
+   "zadem"
+  ],
+  "decoys": [
+   "skorupą",
+   "uszami",
+   "piętami"
+  ]
+ },
+ {
+  "id": "s136",
+  "prompt": "Wydzielina, którą bobry znaczą teren, pachnie ____.",
+  "answer": "wanilią",
+  "aliases": [
+   "wanilia"
+  ],
+  "decoys": [
+   "mokrym psem",
+   "benzyną",
+   "fiołkami"
+  ]
+ },
+ {
+  "id": "s137",
+  "prompt": "Binturong, ssak z Azji, pachnie jak ____.",
+  "answer": "popcorn",
+  "aliases": [
+   "prażona kukurydza",
+   "popcornem"
+  ],
+  "decoys": [
+   "stary rower",
+   "nowy samochód",
+   "mydło"
+  ]
+ },
+ {
+  "id": "s138",
+  "prompt": "Słynną kawę kopi luwak robi się z ziaren wyjętych z ____.",
+  "answer": "odchodów",
+  "aliases": [
+   "kupy",
+   "kup",
+   "kupa",
+   "odchodów cywety",
+   "odchodów zwierzęcia",
+   "gówna"
+  ],
+  "decoys": [
+   "gniazd papug",
+   "egipskich grobów",
+   "żołądka rekina"
+  ]
+ },
+ {
+  "id": "s139",
+  "prompt": "Biały piasek wielu tropikalnych plaż to w dużej części odchody ____.",
+  "answer": "ryb",
+  "aliases": [
+   "papugoryb",
+   "ryby",
+   "rybie"
+  ],
+  "decoys": [
+   "mew",
+   "krabów",
+   "turystów"
+  ]
+ },
+ {
+  "id": "s140",
+  "prompt": "Pierwszymi zwierzętami w kosmosie były w 1947 roku ____.",
+  "answer": "muszki owocowe",
+  "aliases": [
+   "muchy",
+   "muszki",
+   "owocówki",
+   "muszka owocowa"
+  ],
+  "decoys": [
+   "żaby",
+   "dwa jeże",
+   "świnki morskie"
+  ]
+ },
+ {
+  "id": "s141",
+  "prompt": "W 1963 roku Francja wysłała w kosmos ____.",
+  "answer": "kotkę",
+  "aliases": [
+   "kota",
+   "kot",
+   "kotka"
+  ],
+  "decoys": [
+   "ślimaka",
+   "koguta",
+   "kelnera"
+  ]
+ },
+ {
+  "id": "s142",
+  "prompt": "W 1968 roku radziecka sonda zabrała w podróż wokół Księżyca ____.",
+  "answer": "żółwie",
+  "aliases": [
+   "żółwia",
+   "żółw",
+   "dwa żółwie"
+  ],
+  "decoys": [
+   "kawior",
+   "papugę",
+   "jeża"
+  ]
+ },
+ {
+  "id": "s143",
+  "prompt": "Kot z Downing Street ma oficjalny tytuł Głównego ____.",
+  "answer": "Łowcy Myszy",
+  "aliases": [
+   "myszołapa",
+   "łowcy",
+   "myszołap",
+   "łowca myszy",
+   "łapacza myszy"
+  ],
+  "decoys": [
+   "Doradcy Premiera",
+   "Degustatora Mleka",
+   "Strażnika Kanapy"
+  ]
+ },
+ {
+  "id": "s144",
+  "prompt": "Legenda mówi, że królestwo upadnie, gdy z londyńskiej Tower odlecą ____.",
+  "answer": "kruki",
+  "aliases": [
+   "kruk"
+  ],
+  "decoys": [
+   "gołębie",
+   "smoki",
+   "dachówki"
+  ]
+ },
+ {
+  "id": "s145",
+  "prompt": "W Anglii król ma prawo do nieoznakowanych ____ na otwartych wodach.",
+  "answer": "łabędzi",
+  "aliases": [
+   "łabędzie",
+   "łabędź"
+  ],
+  "decoys": [
+   "kajaków",
+   "kaczek",
+   "parasoli"
+  ]
+ },
+ {
+  "id": "s146",
+  "prompt": "Altannik lśniący uwodzi samice, zbierając przedmioty w kolorze ____.",
+  "answer": "niebieskim",
+  "aliases": [
+   "niebieski",
+   "granatowym"
+  ],
+  "decoys": [
+   "złotym",
+   "różowym",
+   "zgniłej zieleni"
+  ]
+ },
+ {
+  "id": "s147",
+  "prompt": "Jerzyki potrafią spać ____.",
+  "answer": "w locie",
+  "aliases": [
+   "lecąc",
+   "w powietrzu",
+   "latając",
+   "podczas lotu"
+  ],
+  "decoys": [
+   "pod wodą",
+   "do góry nogami",
+   "parami w dziuplach"
+  ]
+ },
+ {
+  "id": "s148",
+  "prompt": "Samiec pandy potrafi znakować drzewo, sikając ____.",
+  "answer": "stojąc na rękach",
+  "aliases": [
+   "na rękach",
+   "na stojąco na rękach",
+   "stojąc na łapach",
+   "w staniu na rękach"
+  ],
+  "decoys": [
+   "przez sen",
+   "tańcząc wokół pnia",
+   "z sąsiedniego drzewa"
+  ]
+ },
+ {
+  "id": "s149",
+  "prompt": "Kapucynki w eksperymencie nauczyły się posługiwać ____.",
+  "answer": "pieniędzmi",
+  "aliases": [
+   "pieniądze",
+   "monetami",
+   "żetonami",
+   "pieniądzem"
+  ],
+  "decoys": [
+   "nożem i widelcem",
+   "telefonem",
+   "sarkazmem"
+  ]
+ },
+ {
+  "id": "s150",
+  "prompt": "Samce lemurów katta toczą bitwy na ____.",
+  "answer": "smród",
+  "aliases": [
+   "smrody",
+   "zapachy",
+   "zapach",
+   "smrodzenie"
+  ],
+  "decoys": [
+   "banany",
+   "miny",
+   "gapienie się"
+  ]
+ },
+ {
+  "id": "s151",
+  "prompt": "Pierwsza receptura Coca-Coli zawierała śladowe ilości ____.",
+  "answer": "kokainy",
+  "aliases": [
+   "kokaina",
+   "kokainę",
+   "koki"
+  ],
+  "decoys": [
+   "piwa",
+   "miodu pitnego",
+   "soku z cebuli"
+  ]
+ },
+ {
+  "id": "s152",
+  "prompt": "Pod koniec XIX wieku firma Bayer sprzedawała na kaszel ____.",
+  "answer": "heroinę",
+  "aliases": [
+   "heroina",
+   "heroiny"
+  ],
+  "decoys": [
+   "tran z wieloryba",
+   "pastę do butów",
+   "szampana"
+  ]
+ },
+ {
+  "id": "s153",
+  "prompt": "Pierwotny przepis napoju 7UP zawierał ____.",
+  "answer": "lit",
+  "aliases": [
+   "cytrynian litu"
+  ],
+  "decoys": [
+   "rum",
+   "lukrecję",
+   "wodę morską"
+  ]
+ },
+ {
+  "id": "s154",
+  "prompt": "Firma Nintendo zaczynała w 1889 roku od produkcji ____.",
+  "answer": "kart do gry",
+  "aliases": [
+   "karty",
+   "kart",
+   "karty do gry"
+  ],
+  "decoys": [
+   "parasoli",
+   "mieczy",
+   "pałeczek do ryżu"
+  ]
+ },
+ {
+  "id": "s155",
+  "prompt": "Samsung zaczynał w 1938 roku między innymi od handlu ____.",
+  "answer": "suszonymi rybami",
+  "aliases": [
+   "rybami",
+   "ryby",
+   "suszone ryby",
+   "makaronem",
+   "warzywami"
+  ],
+  "decoys": [
+   "fortepianami",
+   "rowerami",
+   "perukami"
+  ]
+ },
+ {
+  "id": "s156",
+  "prompt": "Zanim Lamborghini robiło auta sportowe, produkowało ____.",
+  "answer": "traktory",
+  "aliases": [
+   "ciągniki",
+   "traktor"
+  ],
+  "decoys": [
+   "maszyny do lodów",
+   "akordeony",
+   "kosiarki do trawników"
+  ]
+ },
+ {
+  "id": "s157",
+  "prompt": "Zanim Peugeot robił samochody, produkował ____.",
+  "answer": "młynki do kawy",
+  "aliases": [
+   "młynki",
+   "młynki do pieprzu",
+   "młynek",
+   "młynki do mielenia",
+   "piły",
+   "rowery"
+  ],
+  "decoys": [
+   "gorsety",
+   "bagietki",
+   "zegary z kukułką"
+  ]
+ },
+ {
+  "id": "s158",
+  "prompt": "Nokia zaczynała w 1865 roku od produkcji ____.",
+  "answer": "papieru",
+  "aliases": [
+   "papier",
+   "masy papierniczej",
+   "celulozy"
+  ],
+  "decoys": [
+   "nart",
+   "saun",
+   "konserw z renifera"
+  ]
+ },
+ {
+  "id": "s159",
+  "prompt": "Toyota wyrosła z firmy, która produkowała ____.",
+  "answer": "krosna",
+  "aliases": [
+   "maszyny tkackie",
+   "krosna tkackie",
+   "krosno"
+  ],
+  "decoys": [
+   "ryż",
+   "wachlarze",
+   "porcelanę"
+  ]
+ },
+ {
+  "id": "s160",
+  "prompt": "Pierwszy przewodnik Michelin wydano, żeby kierowcy zużywali więcej ____.",
+  "answer": "opon",
+  "aliases": [
+   "opony"
+  ],
+  "decoys": [
+   "benzyny",
+   "sera",
+   "map"
+  ]
+ },
+ {
+  "id": "s161",
+  "prompt": "Księga rekordów Guinnessa zaczęła się od sporu o najszybszego ____.",
+  "answer": "ptaka",
+  "aliases": [
+   "ptak",
+   "ptaka łownego"
+  ],
+  "decoys": [
+   "kelnera",
+   "konia",
+   "pijącego piwo"
+  ]
+ },
+ {
+  "id": "s162",
+  "prompt": "Mikrofalówkę wynaleziono, gdy inżynierowi w kieszeni roztopił się ____.",
+  "answer": "batonik",
+  "aliases": [
+   "baton",
+   "czekoladowy baton",
+   "czekolada",
+   "batonik czekoladowy"
+  ],
+  "decoys": [
+   "portfel",
+   "długopis",
+   "plasterek sera"
+  ]
+ },
+ {
+  "id": "s163",
+  "prompt": "Zapięcie na rzep wymyślono po spacerze z ____.",
+  "answer": "psem",
+  "aliases": [
+   "pies"
+  ],
+  "decoys": [
+   "teściową",
+   "kaktusem",
+   "owcą"
+  ]
+ },
+ {
+  "id": "s164",
+  "prompt": "Karteczki Post-it zawdzięczamy nieudanemu ____.",
+  "answer": "klejowi",
+  "aliases": [
+   "klej",
+   "superklejowi"
+  ],
+  "decoys": [
+   "małżeństwu",
+   "plakatowi",
+   "papierowi toaletowemu"
+  ]
+ },
+ {
+  "id": "s165",
+  "prompt": "Viagrę opracowywano początkowo jako lek na ____.",
+  "answer": "serce",
+  "aliases": [
+   "dusznicę",
+   "nadciśnienie",
+   "ciśnienie",
+   "choroby serca",
+   "chorobę serca",
+   "dusznicę bolesną"
+  ],
+  "decoys": [
+   "łysienie",
+   "chrapanie",
+   "nieśmiałość"
+  ]
+ },
+ {
+  "id": "s166",
+  "prompt": "Frank Epperson miał 11 lat, gdy przypadkiem wynalazł ____.",
+  "answer": "lody na patyku",
+  "aliases": [
+   "lody",
+   "loda na patyku",
+   "lód na patyku"
+  ],
+  "decoys": [
+   "procę",
+   "gumę balonową",
+   "wagary"
+  ]
+ },
+ {
+  "id": "s167",
+  "prompt": "Chester Greenwood jako nastolatek wynalazł ____.",
+  "answer": "nauszniki",
+  "aliases": [
+   "ochraniacze na uszy",
+   "nausznik"
+  ],
+  "decoys": [
+   "ściągę",
+   "plecak",
+   "szalik z kieszenią"
+  ]
+ },
+ {
+  "id": "s168",
+  "prompt": "Maszynę do waty cukrowej współtworzył ____.",
+  "answer": "dentysta",
+  "aliases": [
+   "stomatolog"
+  ],
+  "decoys": [
+   "fryzjer",
+   "ksiądz",
+   "hodowca owiec"
+  ]
+ },
+ {
+  "id": "s169",
+  "prompt": "Ostatnia egzekucja gilotyną we Francji odbyła się w roku premiery filmu „____”.",
+  "answer": "Gwiezdne wojny",
+  "aliases": [
+   "star wars",
+   "nowa nadzieja"
+  ],
+  "decoys": [
+   "Titanic",
+   "Casablanca",
+   "Król Lew"
+  ]
+ },
+ {
+  "id": "s170",
+  "prompt": "Kleopatra żyła bliżej naszych czasów niż czasów budowy ____.",
+  "answer": "piramid",
+  "aliases": [
+   "piramidy",
+   "wielkiej piramidy",
+   "piramidy cheopsa"
+  ],
+  "decoys": [
+   "Koloseum",
+   "Wawelu",
+   "Luwru"
+  ]
+ },
+ {
+  "id": "s171",
+  "prompt": "Uniwersytet w Oksfordzie jest starszy niż imperium ____.",
+  "answer": "Azteków",
+  "aliases": [
+   "aztekowie",
+   "azteckie"
+  ],
+  "decoys": [
+   "Rzymskie",
+   "Persów",
+   "Faraonów"
+  ]
+ },
+ {
+  "id": "s172",
+  "prompt": "Gdy budowano piramidy w Gizie, na jednej z wysp żyły jeszcze ____.",
+  "answer": "mamuty",
+  "aliases": [
+   "mamut"
+  ],
+  "decoys": [
+   "dinozaury",
+   "jednorożce",
+   "neandertalki"
+  ]
+ },
+ {
+  "id": "s173",
+  "prompt": "Wojna między Wielką Brytanią a Zanzibarem w 1896 roku trwała około ____.",
+  "answer": "40 minut",
+  "aliases": [
+   "38 minut",
+   "45 minut",
+   "30 minut",
+   "pół godziny",
+   "godziny",
+   "czterdzieści minut"
+  ],
+  "decoys": [
+   "stu lat",
+   "trzech dni",
+   "jednej herbaty"
+  ]
+ },
+ {
+  "id": "s174",
+  "prompt": "W 1859 roku USA i Wielka Brytania o mało nie zaczęły wojny o zastrzeloną ____.",
+  "answer": "świnię",
+  "aliases": [
+   "świnia",
+   "świnkę"
+  ],
+  "decoys": [
+   "krowę",
+   "gęś",
+   "wiewiórkę"
+  ]
+ },
+ {
+  "id": "s175",
+  "prompt": "W XVIII wieku Wielka Brytania i Hiszpania stoczyły wojnę o ____ kapitana Jenkinsa.",
+  "answer": "ucho",
+  "aliases": [],
+  "decoys": [
+   "żonę",
+   "kapelusz",
+   "papugę"
+  ]
+ },
+ {
+  "id": "s176",
+  "prompt": "W 1325 roku Modena i Bolonia stoczyły wojnę o ____.",
+  "answer": "wiadro",
+  "aliases": [
+   "kubeł",
+   "wiaderko"
+  ],
+  "decoys": [
+   "przepis na sos",
+   "dzwon",
+   "krzywą wieżę"
+  ]
+ },
+ {
+  "id": "s177",
+  "prompt": "Urzędnicy wyrzuceni przez okno w Pradze w 1618 roku mieli przeżyć dzięki stercie ____.",
+  "answer": "gnoju",
+  "aliases": [
+   "obornika",
+   "łajna",
+   "odchodów",
+   "nawozu",
+   "gnój"
+  ],
+  "decoys": [
+   "knedli",
+   "pierzyn",
+   "siana z browaru"
+  ]
+ },
+ {
+  "id": "s178",
+  "prompt": "W 1712 roku Szwecja miała w kalendarzu datę ____.",
+  "answer": "30 lutego",
+  "aliases": [
+   "trzydziesty lutego",
+   "30 luty"
+  ],
+  "decoys": [
+   "32 grudnia",
+   "0 stycznia",
+   "31 czerwca"
+  ]
+ },
+ {
+  "id": "s179",
+  "prompt": "Król Szwecji Adolf Fryderyk zmarł po uczcie zakończonej 14 porcjami ____.",
+  "answer": "deseru",
+  "aliases": [
+   "semli",
+   "bułeczek",
+   "bułek",
+   "ciastek",
+   "bułeczek z kremem",
+   "ciasta"
+  ],
+  "decoys": [
+   "śledzia",
+   "kapusty",
+   "łosia"
+  ]
+ },
+ {
+  "id": "s180",
+  "prompt": "Car Piotr Wielki wprowadził podatek od ____.",
+  "answer": "brody",
+  "aliases": [
+   "bród",
+   "zarostu",
+   "broda"
+  ],
+  "decoys": [
+   "wódki na śniadanie",
+   "niedźwiedzi",
+   "śniegu"
+  ]
+ },
+ {
+  "id": "s181",
+  "prompt": "W dawnej Anglii bogaci zamurowywali okna, bo obowiązywał podatek od ____.",
+  "answer": "okien",
+  "aliases": [
+   "okna",
+   "okno",
+   "liczby okien"
+  ],
+  "decoys": [
+   "widoku",
+   "przeciągów",
+   "firanek"
+  ]
+ },
+ {
+  "id": "s182",
+  "prompt": "Prezydent Abraham Lincoln był w młodości znakomitym ____.",
+  "answer": "zapaśnikiem",
+  "aliases": [
+   "zapaśnik",
+   "wrestlerem"
+  ],
+  "decoys": [
+   "tancerzem",
+   "iluzjonistą",
+   "fryzjerem"
+  ]
+ },
+ {
+  "id": "s183",
+  "prompt": "Prezydent Andrew Jackson poczęstował tłum w Białym Domu ponad 600-kilogramowym ____.",
+  "answer": "serem",
+  "aliases": [
+   "ser",
+   "krążkiem sera"
+  ],
+  "decoys": [
+   "arbuzem",
+   "tortem",
+   "indykiem"
+  ]
+ },
+ {
+  "id": "s184",
+  "prompt": "Z pogrzebu prezydenta Andrew Jacksona usunięto papugę, bo ____.",
+  "answer": "przeklinała",
+  "aliases": [
+   "klęła",
+   "przeklina",
+   "bluźniła",
+   "przeklinala",
+   "rzucała przekleństwami"
+  ],
+  "decoys": [
+   "śpiewała hymn",
+   "piła wino",
+   "podrywała wdowę"
+  ]
+ },
+ {
+  "id": "s185",
+  "prompt": "Prezydent USA Calvin Coolidge trzymał w Białym Domu ____.",
+  "answer": "szopa pracza",
+  "aliases": [
+   "szopa",
+   "szop",
+   "szop pracz"
+  ],
+  "decoys": [
+   "krowę w windzie",
+   "pingwina",
+   "stado kaczek"
+  ]
+ },
+ {
+  "id": "s186",
+  "prompt": "Lordowi Byronowi na studiach zabroniono psa, więc przyprowadził ____.",
+  "answer": "niedźwiedzia",
+  "aliases": [
+   "niedźwiedź",
+   "misia"
+  ],
+  "decoys": [
+   "kozę",
+   "wilka",
+   "orkiestrę"
+  ]
+ },
+ {
+  "id": "s187",
+  "prompt": "Poeta Gérard de Nerval miał spacerować po Paryżu, prowadząc na wstążce ____.",
+  "answer": "homara",
+  "aliases": [
+   "homar"
+  ],
+  "decoys": [
+   "gęś",
+   "kalafior",
+   "żółwia"
+  ]
+ },
+ {
+  "id": "s188",
+  "prompt": "Salvador Dalí wyszedł w Paryżu z metra, prowadząc na smyczy ____.",
+  "answer": "mrówkojada",
+  "aliases": [
+   "mrówkojad"
+  ],
+  "decoys": [
+   "zegar",
+   "krokodyla",
+   "teściową"
+  ]
+ },
+ {
+  "id": "s189",
+  "prompt": "Nikola Tesla twierdził, że kocha pewną ____.",
+  "answer": "gołębicę",
+  "aliases": [
+   "gołąb",
+   "gołębia",
+   "gołębica"
+  ],
+  "decoys": [
+   "żarówkę",
+   "hrabinę z Marsa",
+   "elektrownię"
+  ]
+ },
+ {
+  "id": "s190",
+  "prompt": "Friedrich Schiller trzymał w biurku dla natchnienia gnijące ____.",
+  "answer": "jabłka",
+  "aliases": [
+   "jabłko"
+  ],
+  "decoys": [
+   "śledzie",
+   "róże",
+   "ziemniaki"
+  ]
+ },
+ {
+  "id": "s191",
+  "prompt": "Pitagoras miał zakazywać uczniom jedzenia ____.",
+  "answer": "fasoli",
+  "aliases": [
+   "bobu",
+   "fasola",
+   "bób"
+  ],
+  "decoys": [
+   "trójkątów",
+   "cebuli",
+   "pizzy"
+  ]
+ },
+ {
+  "id": "s192",
+  "prompt": "Według legendy Ajschylos zginął, gdy orzeł upuścił mu na głowę ____.",
+  "answer": "żółwia",
+  "aliases": [
+   "żółw"
+  ],
+  "decoys": [
+   "dzbanek",
+   "kozę",
+   "maskę teatralną"
+  ]
+ },
+ {
+  "id": "s193",
+  "prompt": "Król Persów Kserkses po zniszczeniu mostów kazał wychłostać ____.",
+  "answer": "morze",
+  "aliases": [
+   "wodę",
+   "morza",
+   "cieśninę"
+  ],
+  "decoys": [
+   "wiatr",
+   "swoje buty",
+   "własny cień"
+  ]
+ },
+ {
+  "id": "s194",
+  "prompt": "Starożytni Rzymianie zamiast papieru toaletowego używali ____.",
+  "answer": "gąbki na kiju",
+  "aliases": [
+   "gąbka",
+   "gąbki",
+   "gąbka na kiju",
+   "gąbki na patyku",
+   "gąbka na patyku"
+  ],
+  "decoys": [
+   "liści laurowych",
+   "kotów",
+   "starych tog"
+  ]
+ },
+ {
+  "id": "s195",
+  "prompt": "Budowniczowie piramid dostawali część zapłaty w ____.",
+  "answer": "piwie",
+  "aliases": [
+   "piwo",
+   "chlebie",
+   "chleb i piwo"
+  ],
+  "decoys": [
+   "piasku",
+   "kotach",
+   "biżuterii"
+  ]
+ },
+ {
+  "id": "s196",
+  "prompt": "Aztekowie używali jako pieniędzy ziaren ____.",
+  "answer": "kakao",
+  "aliases": [
+   "kakaowca",
+   "kakaowych",
+   "kakaowiec"
+  ],
+  "decoys": [
+   "kukurydzy",
+   "piasku",
+   "pieprzu"
+  ]
+ },
+ {
+  "id": "s197",
+  "prompt": "W XVIII wieku brytyjscy bogacze wypożyczali na przyjęcia ____, żeby zrobić wrażenie.",
+  "answer": "ananasa",
+  "aliases": [
+   "ananas",
+   "ananasy"
+  ],
+  "decoys": [
+   "przystojnych wujków",
+   "pawia",
+   "lód"
+  ]
+ },
+ {
+  "id": "s198",
+  "prompt": "Do 1948 roku na igrzyskach olimpijskich rozdawano medale także w ____.",
+  "answer": "sztuce",
+  "aliases": [
+   "sztuka",
+   "malarstwie",
+   "poezji",
+   "rzeźbie",
+   "architekturze",
+   "literaturze",
+   "muzyce"
+  ],
+  "decoys": [
+   "piciu piwa",
+   "rzucie wąsem",
+   "wróżeniu"
+  ]
+ },
+ {
+  "id": "s199",
+  "prompt": "Na igrzyskach w Paryżu w 1900 roku strzelano do żywych ____.",
+  "answer": "gołębi",
+  "aliases": [
+   "gołębie",
+   "ptaków"
+  ],
+  "decoys": [
+   "kur",
+   "dzików",
+   "kelnerów"
+  ]
+ },
+ {
+  "id": "s200",
+  "prompt": "Starożytni greccy olimpijczycy startowali ____.",
+  "answer": "nago",
+  "aliases": [
+   "nadzy",
+   "goli",
+   "na golasa",
+   "bez ubrań"
+  ],
+  "decoys": [
+   "po pijanemu",
+   "w pelerynach",
+   "tyłem"
+  ]
+ },
+ {
+  "id": "s201",
+  "prompt": "W maratonie olimpijskim w 1904 roku Fred Lorz pokonał część trasy ____.",
+  "answer": "samochodem",
+  "aliases": [
+   "autem",
+   "samochód",
+   "w samochodzie"
+  ],
+  "decoys": [
+   "na krowie",
+   "tanecznym krokiem",
+   "tramwajem wodnym"
+  ]
+ },
+ {
+  "id": "s202",
+  "prompt": "Skradziony w 1966 roku puchar mistrzostw świata odnalazł ____.",
+  "answer": "pies",
+  "aliases": [
+   "piesek",
+   "pies pickles"
+  ],
+  "decoys": [
+   "ksiądz",
+   "nurek",
+   "złodziej po kacu"
+  ]
+ },
+ {
+  "id": "s203",
+  "prompt": "W 1911 roku o udział w kradzieży „Mona Lisy” podejrzewano ____.",
+  "answer": "Picassa",
+  "aliases": [
+   "Picasso",
+   "Pabla Picassa",
+   "Apollinaire’a"
+  ],
+  "decoys": [
+   "Chaplina",
+   "włoskiego króla",
+   "sprzątaczkę z Wenecji"
+  ]
+ },
+ {
+  "id": "s204",
+  "prompt": "W 1961 roku obraz Matisse’a wisiał w nowojorskim muzeum 47 dni ____.",
+  "answer": "do góry nogami",
+  "aliases": [
+   "odwrócony",
+   "na odwrót",
+   "odwrotnie"
+  ],
+  "decoys": [
+   "w szatni",
+   "bez ramy w toalecie",
+   "przodem do ściany"
+  ]
+ },
+ {
+  "id": "s205",
+  "prompt": "W 2019 roku za 120 tysięcy dolarów sprzedano przyklejony taśmą do ściany ____.",
+  "answer": "banan",
+  "aliases": [
+   "banana"
+  ],
+  "decoys": [
+   "but artysty",
+   "ogórek",
+   "paragon"
+  ]
+ },
+ {
+  "id": "s206",
+  "prompt": "Buzz Aldrin jako pierwszy człowiek na Księżycu ____.",
+  "answer": "nasikał",
+  "aliases": [
+   "się wysikał",
+   "zrobił siku",
+   "sikał",
+   "siusiał",
+   "oddał mocz",
+   "wysikał się"
+  ],
+  "decoys": [
+   "kichnął",
+   "zgubił klucze",
+   "zatańczył walca"
+  ]
+ },
+ {
+  "id": "s207",
+  "prompt": "Załoga Apollo 11 po powrocie z Księżyca musiała wypełnić deklarację ____.",
+  "answer": "celną",
+  "aliases": [
+   "celna"
+  ],
+  "decoys": [
+   "podatkową",
+   "miłości",
+   "szczepień"
+  ]
+ },
+ {
+  "id": "s208",
+  "prompt": "W 2001 roku rakieta dostarczyła na Międzynarodową Stację Kosmiczną ____.",
+  "answer": "pizzę",
+  "aliases": [
+   "pizza",
+   "pizze"
+  ],
+  "decoys": [
+   "choinkę",
+   "fotel bujany",
+   "kebab"
+  ]
+ },
+ {
+  "id": "s209",
+  "prompt": "Na Wenus doba trwa dłużej niż ____.",
+  "answer": "rok",
+  "aliases": [
+   "roku",
+   "wenusjański rok"
+  ],
+  "decoys": [
+   "miesiąc miodowy na Marsie",
+   "wiek",
+   "polski film"
+  ]
+ },
+ {
+  "id": "s210",
+  "prompt": "Zachód słońca na Marsie ma kolor ____.",
+  "answer": "niebieski",
+  "aliases": [
+   "błękitny",
+   "niebieskawy"
+  ],
+  "decoys": [
+   "zielony",
+   "czarny",
+   "fioletowy"
+  ]
+ },
+ {
+  "id": "s211",
+  "prompt": "Saturn ma tak małą gęstość, że w ogromnej wannie by ____.",
+  "answer": "pływał",
+  "aliases": [
+   "nie utonął",
+   "nie zatonął",
+   "unosił się",
+   "pływał na wodzie",
+   "się unosił"
+  ],
+  "decoys": [
+   "się rozpuścił",
+   "zardzewiał",
+   "zatkał odpływ"
+  ]
+ },
+ {
+  "id": "s212",
+  "prompt": "Z punktu widzenia botaniki banan to ____.",
+  "answer": "jagoda",
+  "aliases": [
+   "jagodą"
+  ],
+  "decoys": [
+   "trawa",
+   "orzech",
+   "warzywo korzeniowe"
+  ]
+ },
+ {
+  "id": "s213",
+  "prompt": "Banany są naturalnie, choć w znikomym stopniu, ____.",
+  "answer": "radioaktywne",
+  "aliases": [
+   "promieniotwórcze",
+   "napromieniowane"
+  ],
+  "decoys": [
+   "magnetyczne",
+   "alkoholowe",
+   "wybuchowe"
+  ]
+ },
+ {
+  "id": "s214",
+  "prompt": "Pizzę hawajską wymyślono w ____.",
+  "answer": "Kanadzie",
+  "aliases": [
+   "kanada"
+  ],
+  "decoys": [
+   "Norwegii",
+   "Neapolu",
+   "Polsce"
+  ]
+ },
+ {
+  "id": "s215",
+  "prompt": "Słowo „ketchup” pochodzi prawdopodobnie od azjatyckiego sosu z ____.",
+  "answer": "ryb",
+  "aliases": [
+   "ryby",
+   "rybnego",
+   "sfermentowanych ryb"
+  ],
+  "decoys": [
+   "buraków",
+   "wiśni",
+   "małych papryczek"
+  ]
+ },
+ {
+  "id": "s216",
+  "prompt": "Sardyński ser casu marzu zawiera żywe ____.",
+  "answer": "larwy",
+  "aliases": [
+   "robaki",
+   "larwy much",
+   "czerwie"
+  ],
+  "decoys": [
+   "ślimaki",
+   "drożdżowe grzybki",
+   "mrówki"
+  ]
+ },
+ {
+  "id": "s217",
+  "prompt": "Islandzki przysmak hákarl to sfermentowane mięso ____.",
+  "answer": "rekina",
+  "aliases": [
+   "rekin"
+  ],
+  "decoys": [
+   "renifera",
+   "foki",
+   "maskonura"
+  ]
+ },
+ {
+  "id": "s218",
+  "prompt": "Filipiński przysmak balut to gotowane jajo z ____ w środku.",
+  "answer": "zarodkiem",
+  "aliases": [
+   "kaczątkiem",
+   "pisklęciem",
+   "kaczką",
+   "zarodkiem kaczki",
+   "kurczakiem",
+   "płodem"
+  ],
+  "decoys": [
+   "kokosem",
+   "monetą na szczęście",
+   "krewetką"
+  ]
+ },
+ {
+  "id": "s219",
+  "prompt": "Czerwony barwnik spożywczy E120 robi się z ____.",
+  "answer": "owadów",
+  "aliases": [
+   "robaków",
+   "owady",
+   "pluskwiaków",
+   "czerwców",
+   "robaki",
+   "insektów"
+  ],
+  "decoys": [
+   "cegieł",
+   "kogucich grzebieni",
+   "krwi buraka"
+  ]
+ },
+ {
+  "id": "s220",
+  "prompt": "McDonald’s testował dla dzieci brokuły o smaku ____.",
+  "answer": "gumy balonowej",
+  "aliases": [
+   "guma balonowa",
+   "gumy"
+  ],
+  "decoys": [
+   "frytek",
+   "czekolady",
+   "truskawek"
+  ]
+ },
+ {
+  "id": "s221",
+  "prompt": "Według legendy działanie kawy odkryto, obserwując pobudzone ____.",
+  "answer": "kozy",
+  "aliases": [
+   "koza",
+   "kozę"
+  ],
+  "decoys": [
+   "zakonnice",
+   "wielbłądy",
+   "dzieci"
+  ]
+ },
+ {
+  "id": "s222",
+  "prompt": "Słowo „muskuł” pochodzi od łacińskiego słowa, które znaczy „mała ____”.",
+  "answer": "mysz",
+  "aliases": [
+   "myszka"
+  ],
+  "decoys": [
+   "góra",
+   "ryba",
+   "bułka"
+  ]
+ },
+ {
+  "id": "s223",
+  "prompt": "Nazwa „orchidea” pochodzi od greckiego słowa oznaczającego ____.",
+  "answer": "jądro",
+  "aliases": [
+   "jądra",
+   "jaja",
+   "jądra męskie"
+  ],
+  "decoys": [
+   "zazdrość",
+   "motyla",
+   "nos"
+  ]
+ },
+ {
+  "id": "s224",
+  "prompt": "W słowie „sabotaż” kryje się francuska nazwa ____.",
+  "answer": "chodaka",
+  "aliases": [
+   "drewniaka",
+   "buta",
+   "chodak",
+   "drewnianego buta",
+   "drewniaków",
+   "chodaków",
+   "butów"
+  ],
+  "decoys": [
+   "szczura",
+   "młotka",
+   "strajkującego kucharza"
+  ]
+ },
+ {
+  "id": "s225",
+  "prompt": "Wyspy Kanaryjskie zawdzięczają nazwę najpewniej ____.",
+  "answer": "psom",
+  "aliases": [
+   "psy",
+   "psów",
+   "pies"
+  ],
+  "decoys": [
+   "kanarkom",
+   "trzcinie",
+   "pijanym żeglarzom"
+  ]
+ },
+ {
+  "id": "s226",
+  "prompt": "Słowo „orangutan” znaczy po malajsku „____”.",
+  "answer": "człowiek lasu",
+  "aliases": [
+   "leśny człowiek",
+   "człowiek z lasu",
+   "leśny ludek"
+  ],
+  "decoys": [
+   "rudy wujek",
+   "pomarańczowa małpa",
+   "król bananów"
+  ]
+ },
+ {
+  "id": "s227",
+  "prompt": "Japońskie słowo „karaoke” znaczy dosłownie „pusta ____”.",
+  "answer": "orkiestra",
+  "aliases": [],
+  "decoys": [
+   "butelka",
+   "głowa",
+   "sala"
+  ]
+ },
+ {
+  "id": "s228",
+  "prompt": "Japońskie słowo „tsunami” znaczy dosłownie „fala w ____”.",
+  "answer": "porcie",
+  "aliases": [
+   "port",
+   "portowa",
+   "przystani"
+  ],
+  "decoys": [
+   "gniewie",
+   "nocy",
+   "szklance"
+  ]
+ },
+ {
+  "id": "s229",
+  "prompt": "Włoskie słowo „spaghetti” znaczy dosłownie „____”.",
+  "answer": "sznurki",
+  "aliases": [
+   "sznureczki",
+   "sznurowadła",
+   "sznurówki",
+   "nitki",
+   "sznurek"
+  ],
+  "decoys": [
+   "włosy anioła",
+   "długie i smaczne",
+   "węże"
+  ]
+ },
+ {
+  "id": "s230",
+  "prompt": "Nazwa makaronu vermicelli znaczy po włosku „____”.",
+  "answer": "robaczki",
+  "aliases": [
+   "robaki",
+   "małe robaki",
+   "robaczek"
+  ],
+  "decoys": [
+   "warkoczyki",
+   "wąsy",
+   "zawijaski"
+  ]
+ },
+ {
+  "id": "s231",
+  "prompt": "Nazwa deseru tiramisu znaczy po włosku mniej więcej „____”.",
+  "answer": "podnieś mnie",
+  "aliases": [
+   "poderwij mnie",
+   "podciągnij mnie",
+   "wciągnij mnie",
+   "pociągnij mnie"
+  ],
+  "decoys": [
+   "zjedz mnie",
+   "słodka Teresa",
+   "kawowa chmurka"
+  ]
+ },
+ {
+  "id": "s232",
+  "prompt": "Cappuccino zawdzięcza nazwę ____.",
+  "answer": "kapucynom",
+  "aliases": [
+   "zakonnikom",
+   "mnichom",
+   "kapucyni",
+   "habitowi",
+   "habitom",
+   "mnisi"
+  ],
+  "decoys": [
+   "małpkom",
+   "kapeluszom",
+   "kapitanowi statku"
+  ]
+ },
+ {
+  "id": "s233",
+  "prompt": "Nazwa stroju bikini pochodzi od atolu, na którym testowano ____.",
+  "answer": "bomby atomowe",
+  "aliases": [
+   "bombę atomową",
+   "broń jądrową",
+   "broń atomową",
+   "atomówki",
+   "bomby"
+  ],
+  "decoys": [
+   "kremy do opalania",
+   "łodzie podwodne",
+   "spadochrony"
+  ]
+ },
+ {
+  "id": "s234",
+  "prompt": "Nazwa Kamerunu pochodzi od portugalskiego słowa oznaczającego ____.",
+  "answer": "krewetki",
+  "aliases": [
+   "krewetka",
+   "krewetkę"
+  ],
+  "decoys": [
+   "kameleona",
+   "karnawał",
+   "upał"
+  ]
+ },
+ {
+  "id": "s235",
+  "prompt": "Nazwa Kanady pochodzi od irokeskiego słowa oznaczającego ____.",
+  "answer": "wioskę",
+  "aliases": [
+   "wieś",
+   "osadę",
+   "wioska",
+   "osada"
+  ],
+  "decoys": [
+   "klon",
+   "zimno",
+   "nic tu nie ma"
+  ]
+ },
+ {
+  "id": "s236",
+  "prompt": "Nazwa Las Vegas znaczy po hiszpańsku „____”.",
+  "answer": "łąki",
+  "aliases": [
+   "łąka",
+   "pastwiska"
+  ],
+  "decoys": [
+   "światła",
+   "grzechy",
+   "puste portfele"
+  ]
+ },
+ {
+  "id": "s237",
+  "prompt": "Na fladze Mozambiku widnieje ____.",
+  "answer": "karabin",
+  "aliases": [
+   "kałasznikow",
+   "ak47",
+   "karabin ak47",
+   "ak 47",
+   "kałach",
+   "broń"
+  ],
+  "decoys": [
+   "ananas",
+   "parasol",
+   "hipopotam"
+  ]
+ },
+ {
+  "id": "s238",
+  "prompt": "Bhutan oblicza narodowe ____ brutto.",
+  "answer": "szczęście",
+  "aliases": [
+   "szczęścia"
+  ],
+  "decoys": [
+   "zmęczenie",
+   "pranie",
+   "pogłowie jaków"
+  ]
+ },
+ {
+  "id": "s239",
+  "prompt": "W Danii jest więcej ____ niż ludzi.",
+  "answer": "świń",
+  "aliases": [
+   "świnie",
+   "rowerów",
+   "rowery"
+  ],
+  "decoys": [
+   "wiatraków",
+   "syrenek",
+   "klocków pod kanapami"
+  ]
+ },
+ {
+  "id": "s240",
+  "prompt": "W Finlandii na 5,5 miliona ludzi przypada około 3 milionów ____.",
+  "answer": "saun",
+  "aliases": [
+   "sauny",
+   "sauna"
+  ],
+  "decoys": [
+   "łosi",
+   "introwertyków",
+   "domków dla elfów"
+  ]
+ },
+ {
+  "id": "s241",
+  "prompt": "W fińskim Oulu odbywają się mistrzostwa świata w grze na ____.",
+  "answer": "niewidzialnej gitarze",
+  "aliases": [
+   "powietrznej gitarze",
+   "gitarze",
+   "udawanej gitarze",
+   "gitarze powietrznej"
+  ],
+  "decoys": [
+   "garnkach",
+   "zwłokę",
+   "ogórkach"
+  ]
+ },
+ {
+  "id": "s242",
+  "prompt": "W Finlandii rozgrywa się mistrzostwa w rzucie ____.",
+  "answer": "telefonem",
+  "aliases": [
+   "komórką",
+   "telefonem komórkowym",
+   "nokią",
+   "telefon",
+   "telefonami"
+  ],
+  "decoys": [
+   "śledziem",
+   "szwagrem",
+   "drzwiami od sauny"
+  ]
+ },
+ {
+  "id": "s243",
+  "prompt": "W walijskim Llanwrtyd Wells odbywają się mistrzostwa w nurkowaniu w ____.",
+  "answer": "bagnie",
+  "aliases": [
+   "błocie",
+   "torfowisku",
+   "bagno"
+  ],
+  "decoys": [
+   "piwie",
+   "zbożu",
+   "sosie miętowym"
+  ]
+ },
+ {
+  "id": "s244",
+  "prompt": "W Walii co roku biegacze ścigają się z ____.",
+  "answer": "końmi",
+  "aliases": [
+   "koniem",
+   "konie",
+   "koń"
+  ],
+  "decoys": [
+   "owcami",
+   "pociągiem-widmem",
+   "listonoszem"
+  ]
+ },
+ {
+  "id": "s245",
+  "prompt": "W angielskich Cotswolds rozgrywa się zawody w kopaniu po ____.",
+  "answer": "goleniach",
+  "aliases": [
+   "piszczelach",
+   "łydkach",
+   "golenie",
+   "golenia",
+   "nogach",
+   "kostkach"
+  ],
+  "decoys": [
+   "tyłku",
+   "krzakach",
+   "wiadrach z mlekiem"
+  ]
+ },
+ {
+  "id": "s246",
+  "prompt": "W angielskim Egremont odbywają się mistrzostwa świata w robieniu ____.",
+  "answer": "głupich min",
+  "aliases": [
+   "min",
+   "miny",
+   "głupie miny",
+   "strasznych min"
+  ],
+  "decoys": [
+   "kanapek",
+   "hałasu",
+   "dziur w ziemi"
+  ]
+ },
+ {
+  "id": "s247",
+  "prompt": "W angielskim Willaston rozgrywa się mistrzostwa w wywabianiu z ziemi ____.",
+  "answer": "dżdżownic",
+  "aliases": [
+   "robaków",
+   "dżdżownice",
+   "robali"
+  ],
+  "decoys": [
+   "kretów",
+   "skarbów",
+   "duchów"
+  ]
+ },
+ {
+  "id": "s248",
+  "prompt": "W angielskim Congham odbywają się mistrzostwa świata w wyścigach ____.",
+  "answer": "ślimaków",
+  "aliases": [
+   "ślimaki",
+   "ślimak"
+  ],
+  "decoys": [
+   "wanien",
+   "teściowych",
+   "kur na sznurku"
+  ]
+ },
+ {
+  "id": "s249",
+  "prompt": "W angielskim Derbyshire wymyślono zawody w siłowaniu się na ____.",
+  "answer": "palce u nóg",
+  "aliases": [
+   "palce stóp",
+   "palce u stóp",
+   "duże palce",
+   "stopy",
+   "palce"
+  ],
+  "decoys": [
+   "nosy",
+   "brzuchy",
+   "spojrzenia"
+  ]
+ },
+ {
+  "id": "s250",
+  "prompt": "W hiszpańskim Castrillo de Murcia człowiek w stroju diabła skacze co roku nad ____.",
+  "answer": "niemowlętami",
+  "aliases": [
+   "dziećmi",
+   "niemowlaki",
+   "niemowlęta",
+   "bobasami",
+   "niemowlakami"
+  ],
+  "decoys": [
+   "bykami",
+   "ogniskiem z mebli",
+   "burmistrzem"
+  ]
+ },
+ {
+  "id": "s251",
+  "prompt": "We włoskiej Ivrei co roku odbywa się wielka bitwa na ____.",
+  "answer": "pomarańcze",
+  "aliases": [
+   "pomarańczami",
+   "pomarańcza"
+  ],
+  "decoys": [
+   "spaghetti",
+   "kapelusze",
+   "poduszki"
+  ]
+ },
+ {
+  "id": "s252",
+  "prompt": "W tajlandzkim Lopburi co roku urządza się ucztę dla ____.",
+  "answer": "małp",
+  "aliases": [
+   "małpy",
+   "małpek"
+  ],
+  "decoys": [
+   "duchów",
+   "teściowych",
+   "kotów z ulicy"
+  ]
+ },
+ {
+  "id": "s253",
+  "prompt": "Hiszpanie o północy w sylwestra zjadają 12 ____.",
+  "answer": "winogron",
+  "aliases": [
+   "winogrona",
+   "winogronek"
+  ],
+  "decoys": [
+   "oliwek",
+   "krewetek",
+   "ząbków czosnku"
+  ]
+ },
+ {
+  "id": "s254",
+  "prompt": "Duńczycy w Nowy Rok na szczęście rozbijają o drzwi przyjaciół ____.",
+  "answer": "talerze",
+  "aliases": [
+   "naczynia",
+   "talerz",
+   "zastawę"
+  ],
+  "decoys": [
+   "jajka",
+   "butelki piwa",
+   "choinkę"
+  ]
+ },
+ {
+  "id": "s255",
+  "prompt": "Duński singiel w 25. urodziny zostaje obsypany ____.",
+  "answer": "cynamonem",
+  "aliases": [
+   "cynamon"
+  ],
+  "decoys": [
+   "konfetti z listów",
+   "mąką",
+   "solą z Bałtyku"
+  ]
+ },
+ {
+  "id": "s256",
+  "prompt": "Włosi na szczęście zakładają w sylwestra czerwone ____.",
+  "answer": "majtki",
+  "aliases": [
+   "bieliznę",
+   "gacie",
+   "bielizna",
+   "slipki"
+  ],
+  "decoys": [
+   "nosy klauna",
+   "kalosze",
+   "skarpety na ręce"
+  ]
+ },
+ {
+  "id": "s257",
+  "prompt": "Mieszkańcy Caracas jeżdżą rano na świąteczne msze na ____.",
+  "answer": "rolkach",
+  "aliases": [
+   "wrotkach",
+   "rolki",
+   "wrotki",
+   "łyżworolkach"
+  ],
+  "decoys": [
+   "osłach",
+   "hulajnogach",
+   "dachach autobusów"
+  ]
+ },
+ {
+  "id": "s258",
+  "prompt": "Na Ukrainie na choince wiesza się na szczęście ozdobną ____.",
+  "answer": "pajęczynę",
+  "aliases": [
+   "pajęczyna",
+   "sieć pajęczą"
+  ],
+  "decoys": [
+   "cebulę",
+   "podkowę",
+   "łyżkę"
+  ]
+ },
+ {
+  "id": "s259",
+  "prompt": "W katalońskiej szopce stoi figurka pastuszka, który ____.",
+  "answer": "robi kupę",
+  "aliases": [
+   "sra",
+   "wypróżnia się",
+   "się wypróżnia",
+   "załatwia się",
+   "kuca",
+   "się załatwia",
+   "kupka",
+   "robi klocka"
+  ],
+  "decoys": [
+   "śpi na ośle",
+   "kradnie złoto",
+   "gra w piłkę"
+  ]
+ },
+ {
+  "id": "s260",
+  "prompt": "Norwegowie według tradycji chowają w Wigilię ____.",
+  "answer": "miotły",
+  "aliases": [
+   "miotłę",
+   "miotła",
+   "miotły i mopy"
+  ],
+  "decoys": [
+   "narty",
+   "teściową",
+   "ostatni kawałek ryby"
+  ]
+ },
+ {
+  "id": "s261",
+  "prompt": "Na Islandii tego, kto na święta nie dostał nowych ubrań, pożre ogromny ____.",
+  "answer": "kot",
+  "aliases": [
+   "kocur"
+  ],
+  "decoys": [
+   "łosoś",
+   "mewi król",
+   "wulkan"
+  ]
+ },
+ {
+  "id": "s262",
+  "prompt": "We Włoszech na początku stycznia prezenty roznosi ____.",
+  "answer": "wiedźma",
+  "aliases": [
+   "czarownica",
+   "befana",
+   "wiedźma befana",
+   "baba jaga"
+  ],
+  "decoys": [
+   "gondolier",
+   "pizzerman",
+   "papież na ośle"
+  ]
+ },
+ {
+  "id": "s263",
+  "prompt": "W szwedzkim Gävle ktoś niemal co roku podpala olbrzymią słomianą ____.",
+  "answer": "kozę",
+  "aliases": [
+   "koza",
+   "kozła",
+   "kozioł"
+  ],
+  "decoys": [
+   "chatę",
+   "kanapę",
+   "syrenę"
+  ]
+ },
+ {
+  "id": "s264",
+  "prompt": "Szwedzi tradycyjnie spędzają Wigilię przed telewizorem z ____.",
+  "answer": "Kaczorem Donaldem",
+  "aliases": [
+   "kaczor donald",
+   "donaldem",
+   "kaczorem"
+  ],
+  "decoys": [
+   "Pippi",
+   "królem w szlafroku",
+   "relacją z sauny"
+  ]
+ },
+ {
+  "id": "s265",
+  "prompt": "W japońskim Kawasaki co roku odbywa się festiwal żelaznego ____.",
+  "answer": "penisa",
+  "aliases": [
+   "fallusa",
+   "członka",
+   "penis",
+   "siusiaka",
+   "fallus",
+   "prącia"
+  ],
+  "decoys": [
+   "motocykla",
+   "tosta",
+   "samuraja"
+  ]
+ },
+ {
+  "id": "s266",
+  "prompt": "W Nowym Delhi można zwiedzić muzeum ____.",
+  "answer": "toalet",
+  "aliases": [
+   "toalety",
+   "ubikacji",
+   "kibli",
+   "sedesów"
+  ],
+  "decoys": [
+   "wąsów",
+   "korków ulicznych",
+   "curry"
+  ]
+ },
+ {
+  "id": "s267",
+  "prompt": "Pod Bostonem powstało Muzeum ____ Sztuki.",
+  "answer": "Złej",
+  "aliases": [
+   "brzydkiej",
+   "kiepskiej",
+   "słabej"
+  ],
+  "decoys": [
+   "Jadalnej",
+   "Skradzionej",
+   "Niewidzialnej"
+  ]
+ },
+ {
+  "id": "s268",
+  "prompt": "W Zagrzebiu działa Muzeum Zerwanych ____.",
+  "answer": "Związków",
+  "aliases": [
+   "związki",
+   "relacji"
+  ],
+  "decoys": [
+   "Guzików",
+   "Negocjacji",
+   "Strun"
+  ]
+ },
+ {
+  "id": "s269",
+  "prompt": "W PRL-u upolowany papier toaletowy noszono nawleczony na sznurek na ____.",
+  "answer": "szyi",
+  "aliases": [
+   "szyja",
+   "szyję"
+  ],
+  "decoys": [
+   "głowie",
+   "pasku od spodni",
+   "smyczy"
+  ]
+ },
+ {
+  "id": "s270",
+  "prompt": "Jan Czochralski dokonał odkrycia, gdy zamiast w atramencie zanurzył pióro w ____.",
+  "answer": "roztopionej cynie",
+  "aliases": [
+   "cynie",
+   "cyna",
+   "stopionej cynie",
+   "ciekłej cynie",
+   "płynnej cynie"
+  ],
+  "decoys": [
+   "barszczu",
+   "herbacie żony",
+   "wódce"
+  ]
+ },
+ {
+  "id": "s271",
+  "prompt": "Konstruktor komputerów Jacek Karpiński w PRL-u zajął się hodowlą ____.",
+  "answer": "świń",
+  "aliases": [
+   "świnie",
+   "trzody",
+   "kur",
+   "krów"
+  ],
+  "decoys": [
+   "nutrii",
+   "pieczarek",
+   "kanarków"
+  ]
+ },
+ {
+  "id": "s272",
+  "prompt": "Do początku XXI wieku pod ziemią w kopalni w Wieliczce mieszkały ____.",
+  "answer": "konie",
+  "aliases": [
+   "koń",
+   "koniki"
+  ],
+  "decoys": [
+   "krowy",
+   "krasnale na etacie",
+   "nietoperze wampiry"
+  ]
+ },
+ {
+  "id": "s273",
+  "prompt": "We Francji można za zgodą prezydenta wziąć ślub z osobą ____.",
+  "answer": "zmarłą",
+  "aliases": [
+   "martwą",
+   "nieżyjącą",
+   "zmarła",
+   "martwa"
+  ],
+  "decoys": [
+   "nieobecną duchem",
+   "nieznaną",
+   "spokrewnioną z koniem"
+  ]
+ },
+ {
+  "id": "s274",
+  "prompt": "W 2009 roku rząd Malediwów odbył posiedzenie ____.",
+  "answer": "pod wodą",
+  "aliases": [
+   "pod powierzchnią wody",
+   "na dnie morza",
+   "w morzu",
+   "na dnie"
+  ],
+  "decoys": [
+   "na hamakach",
+   "w kolejce do lodziarni",
+   "na palmie"
+  ]
+ },
+ {
+  "id": "s275",
+  "prompt": "W Longyearbyen na Svalbardzie nie wolno trzymać ____.",
+  "answer": "kotów",
+  "aliases": [
+   "koty",
+   "kota",
+   "kot"
+  ],
+  "decoys": [
+   "lodówek",
+   "bałwanów",
+   "zegarków"
+  ]
+ },
+ {
+  "id": "s276",
+  "prompt": "Zimą norweskie miasto Rjukan rozświetlają ustawione na górze wielkie ____.",
+  "answer": "lustra",
+  "aliases": [
+   "lustro",
+   "zwierciadła"
+  ],
+  "decoys": [
+   "lampy naftowe",
+   "ogniska",
+   "kryształy"
+  ]
+ },
+ {
+  "id": "s277",
+  "prompt": "Kostaryka od 1948 roku nie ma ____.",
+  "answer": "wojska",
+  "aliases": [
+   "armii",
+   "armia",
+   "wojsko",
+   "sił zbrojnych"
+  ],
+  "decoys": [
+   "zimy",
+   "prezydenta",
+   "poniedziałków"
+  ]
+ },
+ {
+  "id": "s278",
+  "prompt": "Brytyjskie czołgi mają na wyposażeniu urządzenie do parzenia ____.",
+  "answer": "herbaty",
+  "aliases": [
+   "herbata",
+   "herbatki"
+  ],
+  "decoys": [
+   "się w język",
+   "owsianki",
+   "ziół na kaca"
+  ]
+ },
+ {
+  "id": "s279",
+  "prompt": "Zegar na budynku parlamentu w La Paz w Boliwii chodzi ____.",
+  "answer": "do tyłu",
+  "aliases": [
+   "wstecz",
+   "w lewo",
+   "odwrotnie",
+   "w drugą stronę",
+   "na odwrót"
+  ],
+  "decoys": [
+   "tylko nocą",
+   "godzinę za późno",
+   "na baterie słoneczne"
+  ]
+ },
+ {
+  "id": "s280",
+  "prompt": "Oficjalny hymn Hiszpanii nie ma ____.",
+  "answer": "słów",
+  "aliases": [
+   "tekstu",
+   "słowa",
+   "tekst"
+  ],
+  "decoys": [
+   "melodii",
+   "końca",
+   "refrenu o Portugalii"
+  ]
+ },
+ {
+  "id": "s281",
+  "prompt": "Zanim Harrison Ford zagrał Hana Solo, zarabiał jako ____.",
+  "answer": "stolarz",
+  "aliases": [
+   "cieśla",
+   "stolarzem"
+  ],
+  "decoys": [
+   "pilot",
+   "kelner w Krakowie",
+   "treser psów"
+  ]
+ },
+ {
+  "id": "s282",
+  "prompt": "Aktor Christopher Walken pracował jako nastolatek w cyrku z ____.",
+  "answer": "lwami",
+  "aliases": [
+   "lwem",
+   "lwy",
+   "lwicą",
+   "lwica",
+   "lew"
+  ],
+  "decoys": [
+   "pchłami",
+   "pingwinami",
+   "kobietą z brodą"
+  ]
+ },
+ {
+  "id": "s283",
+  "prompt": "Odgłosy welociraptorów w „Parku Jurajskim” to między innymi parzące się ____.",
+  "answer": "żółwie",
+  "aliases": [
+   "żółw"
+  ],
+  "decoys": [
+   "kaczki",
+   "osły",
+   "walizki"
+  ]
+ },
+ {
+  "id": "s284",
+  "prompt": "Krew w słynnej scenie pod prysznicem w „Psychozie” to ____.",
+  "answer": "syrop czekoladowy",
+  "aliases": [
+   "czekolada",
+   "czekoladowy syrop",
+   "sos czekoladowy"
+  ],
+  "decoys": [
+   "barszcz",
+   "ketchup z octem",
+   "sok z wiśni"
+  ]
+ },
+ {
+  "id": "s285",
+  "prompt": "Zielony kod w „Matriksie” powstał z japońskich przepisów na ____.",
+  "answer": "sushi",
+  "aliases": [],
+  "decoys": [
+   "grzeczność",
+   "drogach",
+   "zupę z rekina"
+  ]
+ },
+ {
+  "id": "s286",
+  "prompt": "Jako James Bond Sean Connery zawsze nosił ____.",
+  "answer": "tupecik",
+  "aliases": [
+   "perukę",
+   "peruka",
+   "tupet",
+   "tupecika",
+   "tupeciki"
+  ],
+  "decoys": [
+   "kalesony",
+   "damskie perfumy",
+   "dwa zegarki"
+  ]
+ },
+ {
+  "id": "s287",
+  "prompt": "Myszka Miki miała początkowo nazywać się ____.",
+  "answer": "Mortimer",
+  "aliases": [
+   "mortimer mouse"
+  ],
+  "decoys": [
+   "Stefan",
+   "Squeaky",
+   "Walter"
+  ]
+ },
+ {
+  "id": "s288",
+  "prompt": "Lalka Barbie ma na nazwisko ____.",
+  "answer": "Roberts",
+  "aliases": [],
+  "decoys": [
+   "Doll",
+   "Smith",
+   "Plastic"
+  ]
+ },
+ {
+  "id": "s289",
+  "prompt": "Zanim Mario z gry Nintendo został hydraulikiem, był ____.",
+  "answer": "stolarzem",
+  "aliases": [
+   "cieślą",
+   "stolarz",
+   "cieśla"
+  ],
+  "decoys": [
+   "kucharzem",
+   "listonoszem",
+   "grzybiarzem"
+  ]
+ },
+ {
+  "id": "s290",
+  "prompt": "Kształt Pac-Mana miała podsunąć twórcy ____.",
+  "answer": "pizza",
+  "aliases": [
+   "pizza bez kawałka",
+   "pizzy"
+  ],
+  "decoys": [
+   "żaba",
+   "teściowa",
+   "pełnia Księżyca"
+  ]
+ },
+ {
+  "id": "s291",
+  "prompt": "W 1977 roku do farby w komiksie o zespole Kiss dodano ____ muzyków.",
+  "answer": "krew",
+  "aliases": [
+   "krwi"
+  ],
+  "decoys": [
+   "łzy",
+   "szminkę",
+   "pot"
+  ]
+ },
+ {
+  "id": "s292",
+  "prompt": "Roboczy tekst „Yesterday” Beatlesów mówił o ____.",
+  "answer": "jajecznicy",
+  "aliases": [
+   "jajecznica",
+   "jajkach"
+  ],
+  "decoys": [
+   "spóźnionym autobusie",
+   "kacu",
+   "psie sąsiada"
+  ]
+ },
+ {
+  "id": "s293",
+  "prompt": "Firma Google wynajmowała do przycinania trawy ____.",
+  "answer": "kozy",
+  "aliases": [
+   "koza",
+   "stado kóz",
+   "kóz"
+  ],
+  "decoys": [
+   "emerytów",
+   "byłych hakerów",
+   "króliki"
+  ]
+ },
+ {
+  "id": "s294",
+  "prompt": "Pierwszą rzeczą sprzedaną na eBayu był zepsuty ____.",
+  "answer": "wskaźnik laserowy",
+  "aliases": [
+   "laser",
+   "wskaźnik"
+  ],
+  "decoys": [
+   "toster",
+   "budzik",
+   "rower"
+  ]
+ },
+ {
+  "id": "s295",
+  "prompt": "Pierwszy film na YouTube nakręcono w ____.",
+  "answer": "zoo",
+  "aliases": [
+   "ogrodzie zoologicznym"
+  ],
+  "decoys": [
+   "windzie",
+   "łazience",
+   "McDonaldzie"
+  ]
+ },
+ {
+  "id": "s296",
+  "prompt": "Obudowa pierwszej myszki komputerowej była z ____.",
+  "answer": "drewna",
+  "aliases": [
+   "drewno",
+   "drewniana"
+  ],
+  "decoys": [
+   "puszki po sardynkach",
+   "porcelany",
+   "sera"
+  ]
+ },
+ {
+  "id": "s297",
+  "prompt": "W 1947 roku w komputerze Harvard Mark II znaleziono prawdziwą ____.",
+  "answer": "ćmę",
+  "aliases": [
+   "ćma"
+  ],
+  "decoys": [
+   "mysz",
+   "kanapkę",
+   "bombę"
+  ]
+ },
+ {
+  "id": "s298",
+  "prompt": "Pierwszy SMS w historii miał treść „____”.",
+  "answer": "Wesołych Świąt",
+  "aliases": [
+   "wesołych świąt bożego narodzenia",
+   "merry christmas"
+  ],
+  "decoys": [
+   "Gdzie jesteś?",
+   "Kup mleko",
+   "Test, test"
+  ]
+ },
+ {
+  "id": "s299",
+  "prompt": "W 2010 roku ktoś zapłacił 10 000 bitcoinów za dwie ____.",
+  "answer": "pizze",
+  "aliases": [
+   "pizza",
+   "pizzy",
+   "duże pizze"
+  ],
+  "decoys": [
+   "czapki",
+   "kawy",
+   "gumy do żucia"
+  ]
+ },
+ {
+  "id": "s300",
+  "prompt": "Wynalazca telefonu Alexander Bell chciał, żeby odbierać go słowem „____”.",
+  "answer": "ahoj",
+  "aliases": [
+   "ahoy"
+  ],
+  "decoys": [
+   "dzyń",
+   "obecny",
+   "czego"
+  ]
+ }
+]

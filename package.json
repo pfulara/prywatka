@@ -1,0 +1,28 @@
+{
+  "name": "imprezownia",
+  "private": true,
+  "type": "module",
+  "packageManager": "pnpm@12.4.1",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "dev": "pnpm --parallel --filter \"./apps/*\" dev",
+    "build:server": "pnpm --filter @imprezownia/server build",
+    "start:server": "pnpm --filter @imprezownia/server start",
+    "build:web": "pnpm --filter @imprezownia/web build",
+    "test": "vitest run",
+    "typecheck": "pnpm -r typecheck",
+    "e2e": "playwright test"
+  },
+  "devDependencies": {
+    "@imprezownia/shared": "workspace:*",
+    "@playwright/test": "^1.66.0",
+    "@types/node": "^24.19.5",
+    "esbuild": "^0.28.2",
+    "socket.io-client": "^4.8.4",
+    "tsx": "^4.23.16",
+    "typescript": "~5.9.3",
+    "vitest": "^5.1.2"
+  }
+}

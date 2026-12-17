@@ -1,0 +1,662 @@
+{
+ "generic": [
+  "Jak często tu bywasz?",
+  "Co tu najczęściej słychać?",
+  "Jak tu pachnie?",
+  "W co najlepiej się tu ubrać?",
+  "Z kim najchętniej przychodzisz w takie miejsce?",
+  "Co tu zwykle robi się z rękami?",
+  "Ile czasu da się tu wytrzymać?",
+  "Co najbardziej tu denerwuje?",
+  "Za co trzeba tu zapłacić?",
+  "Czego absolutnie nie wypada tu robić?",
+  "Jaka pora dnia jest tu najlepsza?",
+  "Co warto mieć tu przy sobie?",
+  "Jaki kolor najbardziej pasuje do tego miejsca?",
+  "Czy zabierzesz tu dziecko? Dlaczego?",
+  "Co można tu zjeść albo wypić?",
+  "Kogo na pewno tu spotkasz?",
+  "Jak najłatwiej tu dotrzeć?",
+  "Co może tu pójść nie tak?",
+  "Jaka muzyka tu pasuje?",
+  "Jak wygląda tu podłoga?",
+  "Czy to dobre miejsce na pierwszą randkę?",
+  "Jaka jest tu temperatura?",
+  "Opisz to miejsce jednym słowem.",
+  "Z czym stąd wychodzisz?",
+  "Gdzie się tu siada?"
+ ],
+ "places": [
+  {
+   "id": "m001",
+   "name": "Szpital",
+   "aliases": [
+    "szpitalu",
+    "klinika",
+    "izba przyjęć",
+    "SOR"
+   ],
+   "questions": [
+    "Po czym poznajesz, kto tu pracuje?",
+    "Dlaczego ludzie tu trafiają?",
+    "Jak śpi się tu w nocy?",
+    "Co przynosi się komuś w odwiedziny?",
+    "Co cieszy najbardziej przy wyjściu?"
+   ]
+  },
+  {
+   "id": "m002",
+   "name": "Szkoła",
+   "aliases": [
+    "podstawówka",
+    "liceum",
+    "klasa"
+   ],
+   "questions": [
+    "Na co wszyscy tu czekają?",
+    "Kto tu rządzi?",
+    "Za co można tu dostać burę?",
+    "Co nosi się w plecaku?",
+    "Co pamięta się stąd po latach?"
+   ]
+  },
+  {
+   "id": "m003",
+   "name": "Plaża",
+   "aliases": [
+    "morze",
+    "nad morzem"
+   ],
+   "questions": [
+    "Co po powrocie znajdujesz w butach?",
+    "Jak zająć tu dobre miejsce?",
+    "Co psuje tu cały dzień?",
+    "Co robią tu dzieci?",
+    "Przed czym trzeba się tu chronić?"
+   ]
+  },
+  {
+   "id": "m004",
+   "name": "Kino",
+   "aliases": [
+    "sala kinowa",
+    "multikino"
+   ],
+   "questions": [
+    "Dlaczego warto przyjść tu punktualnie?",
+    "Kto tu najbardziej przeszkadza?",
+    "Które miejsce jest najlepsze?",
+    "Dlaczego lepiej tu nie rozmawiać?",
+    "Po co wychodzi się stąd w trakcie?"
+   ]
+  },
+  {
+   "id": "m005",
+   "name": "Samolot",
+   "aliases": [
+    "pokład samolotu",
+    "lot samolotem"
+   ],
+   "questions": [
+    "Które miejsce wybierasz?",
+    "Co robisz, gdy zaczyna trząść?",
+    "Co sprawdza się przed wejściem?",
+    "Czego nie wolno tu wnieść?",
+    "Jak zabić tu czas?"
+   ]
+  },
+  {
+   "id": "m006",
+   "name": "Restauracja",
+   "aliases": [
+    "knajpa",
+    "lokal"
+   ],
+   "questions": [
+    "Po czym poznajesz, że jest tu dobrze?",
+    "Na co się tu czeka?",
+    "Kiedy zostawia się coś ekstra?",
+    "Na co można się tu poskarżyć?",
+    "Jak zwrócić tu na siebie uwagę?"
+   ]
+  },
+  {
+   "id": "m007",
+   "name": "Siłownia",
+   "aliases": [
+    "siłka",
+    "fitness",
+    "klub fitness"
+   ],
+   "questions": [
+    "Co robisz zaraz po wejściu?",
+    "Kto tu najbardziej się popisuje?",
+    "Kiedy jest tu największy tłok?",
+    "Co boli na drugi dzień?",
+    "Po co są tu lustra?"
+   ]
+  },
+  {
+   "id": "m008",
+   "name": "Basen",
+   "aliases": [
+    "pływalnia",
+    "aquapark",
+    "park wodny"
+   ],
+   "questions": [
+    "Co trzeba zrobić przed wejściem?",
+    "Dlaczego lepiej tu nie biegać?",
+    "Co dzieje się z włosami?",
+    "Kto tu pilnuje porządku?",
+    "Co łatwo tu zgubić?"
+   ]
+  },
+  {
+   "id": "m009",
+   "name": "Kościół",
+   "aliases": [
+    "msza",
+    "kaplica",
+    "katedra"
+   ],
+   "questions": [
+    "Jak należy się tu zachowywać?",
+    "W jaki dzień jest tu najwięcej ludzi?",
+    "Co się tu śpiewa?",
+    "Z jakiej okazji ludzie stroją się tu najbardziej?",
+    "Dlaczego jest tu tak chłodno?"
+   ]
+  },
+  {
+   "id": "m010",
+   "name": "Wesele",
+   "aliases": [
+    "ślub",
+    "sala weselna",
+    "przyjęcie weselne"
+   ],
+   "questions": [
+    "Co robi się tu o północy?",
+    "Kto najbardziej się tu stresuje?",
+    "Co wkłada się do koperty?",
+    "Kto tańczy tu najgorzej?",
+    "Jak czujesz się następnego dnia?"
+   ]
+  },
+  {
+   "id": "m011",
+   "name": "Cmentarz",
+   "aliases": [
+    "cmentarzu",
+    "nekropolia"
+   ],
+   "questions": [
+    "Kiedy przychodzi tu najwięcej ludzi?",
+    "Co się tu przynosi?",
+    "Dlaczego mówi się tu cicho?",
+    "Jak czujesz się tu po zmroku?",
+    "Co czyta się tu po drodze?"
+   ]
+  },
+  {
+   "id": "m012",
+   "name": "Supermarket",
+   "aliases": [
+    "sklep",
+    "market",
+    "hipermarket",
+    "sklep spożywczy",
+    "dyskont"
+   ],
+   "questions": [
+    "O czym zawsze się tu zapomina?",
+    "Która kolejka idzie najszybciej?",
+    "Na co dajesz się tu skusić?",
+    "Co pcha się przed sobą?",
+    "Kiedy lepiej tu nie przychodzić?"
+   ]
+  },
+  {
+   "id": "m013",
+   "name": "Dworzec kolejowy",
+   "aliases": [
+    "dworzec",
+    "stacja kolejowa",
+    "stacja PKP",
+    "dworzec PKP",
+    "peron"
+   ],
+   "questions": [
+    "Dlaczego ludzie tu biegną?",
+    "Na co patrzą tu wszyscy?",
+    "Co mówi głos z głośnika?",
+    "Kto się tu żegna?",
+    "Co robisz, gdy coś się opóźnia?"
+   ]
+  },
+  {
+   "id": "m014",
+   "name": "Zoo",
+   "aliases": [
+    "ogród zoologiczny"
+   ],
+   "questions": [
+    "Przy czym zatrzymujesz się najdłużej?",
+    "Czego nie wolno tu karmić?",
+    "Kto tu śpi w ciągu dnia?",
+    "Kto lub co patrzy tu na Ciebie?",
+    "Co słychać tu z daleka?"
+   ]
+  },
+  {
+   "id": "m015",
+   "name": "Muzeum",
+   "aliases": [
+    "galeria sztuki"
+   ],
+   "questions": [
+    "Czego nie wolno tu dotykać?",
+    "Kto siedzi tu na krześle w rogu?",
+    "Co najstarszego można tu zobaczyć?",
+    "Kiedy zaczynają boleć nogi?",
+    "Co kupuje się przy wyjściu?"
+   ]
+  },
+  {
+   "id": "m016",
+   "name": "Biblioteka",
+   "aliases": [
+    "czytelnia"
+   ],
+   "questions": [
+    "Co trzeba oddać na czas?",
+    "Kto Cię tu uciszy?",
+    "Jak znaleźć tu to, czego szukasz?",
+    "Po co się tu przychodzi przed egzaminem?",
+    "Co robi się tu szeptem?"
+   ]
+  },
+  {
+   "id": "m017",
+   "name": "Stadion",
+   "aliases": [
+    "mecz",
+    "stadion piłkarski",
+    "boisko"
+   ],
+   "questions": [
+    "Kiedy wszyscy wstają?",
+    "Co się tu krzyczy?",
+    "Po czym poznajesz swoich?",
+    "Co psuje humor przy wyjściu?",
+    "Na kogo się tu gwiżdże?"
+   ]
+  },
+  {
+   "id": "m018",
+   "name": "Komisariat policji",
+   "aliases": [
+    "komisariat",
+    "policja",
+    "posterunek",
+    "posterunek policji",
+    "komenda",
+    "komenda policji"
+   ],
+   "questions": [
+    "Z jakiego powodu można tu trafić?",
+    "O co tu pytają?",
+    "Co trzeba tu podpisać?",
+    "Kto ma tu nocną zmianę?",
+    "Kiedy cieszysz się, że tu jesteś?"
+   ]
+  },
+  {
+   "id": "m019",
+   "name": "Więzienie",
+   "aliases": [
+    "areszt",
+    "zakład karny",
+    "pudło"
+   ],
+   "questions": [
+    "Na co się tu czeka?",
+    "Jak wygląda tu widok z okna?",
+    "Z kim dzieli się tu pokój?",
+    "Kto ma tu klucze?",
+    "Kiedy można kogoś tu odwiedzić?"
+   ]
+  },
+  {
+   "id": "m020",
+   "name": "Statek wycieczkowy",
+   "aliases": [
+    "statek",
+    "rejs",
+    "wycieczkowiec",
+    "prom"
+   ],
+   "questions": [
+    "Co robisz, gdy zaczyna kołysać?",
+    "Co widać przez okno?",
+    "Kto jest tu najważniejszy?",
+    "Czego lepiej tu nie wypuścić z rąk?",
+    "Jak stąd uciec w razie kłopotów?"
+   ]
+  },
+  {
+   "id": "m021",
+   "name": "Stacja kosmiczna",
+   "aliases": [
+    "kosmos",
+    "statek kosmiczny",
+    "stacja orbitalna"
+   ],
+   "questions": [
+    "Jak się tu śpi?",
+    "Za czym najbardziej się tu tęskni?",
+    "Co widać za oknem?",
+    "Co trzeba tu przymocować?",
+    "Jak długo trzeba się przygotowywać, żeby tu trafić?"
+   ]
+  },
+  {
+   "id": "m022",
+   "name": "Łódź podwodna",
+   "aliases": [
+    "okręt podwodny"
+   ],
+   "questions": [
+    "Dlaczego nie otwiera się tu okna?",
+    "Czego najbardziej tu brakuje?",
+    "Jak dowiadujesz się, co jest na zewnątrz?",
+    "Co robisz, gdy coś zacznie kapać?",
+    "Dla kogo to miejsce się nie nadaje?"
+   ]
+  },
+  {
+   "id": "m023",
+   "name": "Las",
+   "aliases": [
+    "w lesie",
+    "puszcza"
+   ],
+   "questions": [
+    "Co można tu zebrać?",
+    "Jak nie zgubić tu drogi?",
+    "Co może Cię tu ugryźć?",
+    "Co robisz, gdy coś zaszeleści?",
+    "Co zostaje na butach?"
+   ]
+  },
+  {
+   "id": "m024",
+   "name": "Kemping",
+   "aliases": [
+    "camping",
+    "pole namiotowe",
+    "pole kempingowe",
+    "biwak",
+    "namiot"
+   ],
+   "questions": [
+    "Na czym się tu śpi?",
+    "Co robi się tu wieczorem?",
+    "Co psuje tu noc?",
+    "Gdzie się tu myje?",
+    "Co zawsze trudno tu złożyć?"
+   ]
+  },
+  {
+   "id": "m025",
+   "name": "Stok narciarski",
+   "aliases": [
+    "stok",
+    "narty",
+    "wyciąg narciarski",
+    "ośrodek narciarski"
+   ],
+   "questions": [
+    "Co zakładasz na nogi?",
+    "Na co stoi się tu w kolejce?",
+    "Co robią tu początkujący?",
+    "Jak najszybciej znaleźć się na dole?",
+    "Co najlepiej smakuje w przerwie?"
+   ]
+  },
+  {
+   "id": "m026",
+   "name": "Sauna",
+   "aliases": [
+    "łaźnia"
+   ],
+   "questions": [
+    "Co zostawia się przed wejściem?",
+    "Kiedy trzeba stąd wyjść?",
+    "Co robisz zaraz po wyjściu?",
+    "Gdzie jest tu najgoręcej?",
+    "O czym się tu rozmawia?"
+   ]
+  },
+  {
+   "id": "m027",
+   "name": "Fryzjer",
+   "aliases": [
+    "salon fryzjerski",
+    "u fryzjera",
+    "zakład fryzjerski",
+    "barber"
+   ],
+   "questions": [
+    "O czym się tu rozmawia?",
+    "Co mówisz, gdy efekt Ci się nie podoba?",
+    "W co się tu patrzysz?",
+    "Co zostaje na podłodze?",
+    "Przed jaką okazją najczęściej się tu przychodzi?"
+   ]
+  },
+  {
+   "id": "m028",
+   "name": "Dentysta",
+   "aliases": [
+    "gabinet dentystyczny",
+    "u dentysty",
+    "stomatolog",
+    "gabinet stomatologiczny"
+   ],
+   "questions": [
+    "Co czujesz w poczekalni?",
+    "Dlaczego trudno tu rozmawiać?",
+    "Jaki dźwięk jest tu najgorszy?",
+    "Co obiecujesz sobie przy wyjściu?",
+    "Jak często wypada tu przychodzić?"
+   ]
+  },
+  {
+   "id": "m029",
+   "name": "Cyrk",
+   "aliases": [
+    "namiot cyrkowy"
+   ],
+   "questions": [
+    "Na co patrzy się z zapartym tchem?",
+    "Kto tu rozśmiesza?",
+    "Co może tu spaść?",
+    "Jak długo trzeba ćwiczyć, żeby tu pracować?",
+    "Dlaczego to miejsce ciągle się przenosi?"
+   ]
+  },
+  {
+   "id": "m030",
+   "name": "Wesołe miasteczko",
+   "aliases": [
+    "park rozrywki",
+    "lunapark"
+   ],
+   "questions": [
+    "Na co nie wsiądziesz za żadne skarby?",
+    "Po czym robi się tu niedobrze?",
+    "Co można tu wygrać?",
+    "Dlaczego ludzie tu krzyczą?",
+    "Co trzeba mocno trzymać?"
+   ]
+  },
+  {
+   "id": "m031",
+   "name": "Biuro",
+   "aliases": [
+    "praca w biurze",
+    "korporacja",
+    "open space"
+   ],
+   "questions": [
+    "Na co czeka się tu od poniedziałku?",
+    "Przy czym toczą się najlepsze plotki?",
+    "Kto psuje tu atmosferę?",
+    "Co znika ze wspólnej kuchni?",
+    "Na co patrzy się tu cały dzień?"
+   ]
+  },
+  {
+   "id": "m032",
+   "name": "Budowa",
+   "aliases": [
+    "plac budowy"
+   ],
+   "questions": [
+    "Co trzeba mieć na głowie?",
+    "O której robi się tu głośno?",
+    "Kto tu tylko patrzy?",
+    "Co tu się kurzy?",
+    "Skąd wiadomo, że koniec jest blisko?"
+   ]
+  },
+  {
+   "id": "m033",
+   "name": "Urząd",
+   "aliases": [
+    "urząd miasta",
+    "urząd skarbowy",
+    "urząd gminy"
+   ],
+   "questions": [
+    "Co bierzesz zaraz po wejściu?",
+    "Czego zawsze brakuje Ci w papierach?",
+    "Co odpowiada osoba za szybą?",
+    "Ile razy trzeba tu wracać?",
+    "Co trzeba tu wypełnić?"
+   ]
+  },
+  {
+   "id": "m034",
+   "name": "Winda",
+   "aliases": [
+    "w windzie"
+   ],
+   "questions": [
+    "Co robisz ze wzrokiem?",
+    "O czym rozmawia się tu z nieznajomymi?",
+    "Co robisz, gdy nagle wszystko staje?",
+    "Ilu ludzi to już za dużo?",
+    "Co się tu naciska?"
+   ]
+  },
+  {
+   "id": "m035",
+   "name": "Dyskoteka",
+   "aliases": [
+    "klub",
+    "klub nocny",
+    "disco",
+    "impreza w klubie"
+   ],
+   "questions": [
+    "Jak się tu rozmawia?",
+    "O której robi się tu ciekawie?",
+    "Kto decyduje, czy wejdziesz?",
+    "Gdzie ustawia się najdłuższa kolejka?",
+    "Co dzieje się z butami?"
+   ]
+  },
+  {
+   "id": "m036",
+   "name": "Wieś u babci",
+   "aliases": [
+    "wieś",
+    "u babci",
+    "dom babci",
+    "u babci na wsi",
+    "dom na wsi"
+   ],
+   "questions": [
+    "Czego nie da się tu odmówić?",
+    "Kto budzi tu rano?",
+    "Co zawsze dostaje się na drogę?",
+    "Jakie zwierzę tu spotkasz?",
+    "Za czym tęskni się tu z miasta?"
+   ]
+  },
+  {
+   "id": "m037",
+   "name": "Piwnica",
+   "aliases": [
+    "w piwnicy"
+   ],
+   "questions": [
+    "Co tu stoi od lat?",
+    "Dlaczego nie lubisz schodzić tu po ciemku?",
+    "Co może tu mieszkać?",
+    "Co trzeba tu najpierw włączyć?",
+    "Kiedy ostatnio był tu porządek?"
+   ]
+  },
+  {
+   "id": "m038",
+   "name": "Zamek z duchami",
+   "aliases": [
+    "zamek",
+    "nawiedzony zamek",
+    "nawiedzony dom"
+   ],
+   "questions": [
+    "Co słychać tu o północy?",
+    "Kto mieszkał tu dawniej?",
+    "Czym oświetlić tu drogę?",
+    "Co wisi na ścianach?",
+    "Dlaczego nie warto tu nocować?"
+   ]
+  },
+  {
+   "id": "m039",
+   "name": "Stacja benzynowa",
+   "aliases": [
+    "stacja paliw",
+    "benzynówka",
+    "cpn"
+   ],
+   "questions": [
+    "Na co tu patrzysz z przerażeniem?",
+    "Co kupuje się tu przy okazji?",
+    "Czego nie wolno tu zapalać?",
+    "Dlaczego ktoś zatrzymuje się tu w nocy?",
+    "Podajesz tu jakiś numer? Jaki?"
+   ]
+  },
+  {
+   "id": "m040",
+   "name": "Teatr",
+   "aliases": [
+    "przedstawienie",
+    "sala teatralna"
+   ],
+   "questions": [
+    "Co robi się tu na końcu?",
+    "Co trzeba tu wyłączyć?",
+    "Kto tu się stresuje?",
+    "Co dzieje się w przerwie?",
+    "Dlaczego nikt tu nie je chipsów?"
+   ]
+  }
+ ]
+}

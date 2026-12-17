@@ -1,0 +1,1114 @@
+[
+ {
+  "id": "k001",
+  "word": "kot",
+  "aliases": []
+ },
+ {
+  "id": "k002",
+  "word": "słoń",
+  "aliases": []
+ },
+ {
+  "id": "k003",
+  "word": "żyrafa",
+  "aliases": []
+ },
+ {
+  "id": "k004",
+  "word": "pingwin",
+  "aliases": []
+ },
+ {
+  "id": "k005",
+  "word": "jeż",
+  "aliases": []
+ },
+ {
+  "id": "k006",
+  "word": "ślimak",
+  "aliases": []
+ },
+ {
+  "id": "k007",
+  "word": "krokodyl",
+  "aliases": []
+ },
+ {
+  "id": "k008",
+  "word": "wieloryb",
+  "aliases": []
+ },
+ {
+  "id": "k009",
+  "word": "motyl",
+  "aliases": []
+ },
+ {
+  "id": "k010",
+  "word": "pająk",
+  "aliases": []
+ },
+ {
+  "id": "k011",
+  "word": "rekin",
+  "aliases": []
+ },
+ {
+  "id": "k012",
+  "word": "sowa",
+  "aliases": []
+ },
+ {
+  "id": "k013",
+  "word": "krowa",
+  "aliases": []
+ },
+ {
+  "id": "k014",
+  "word": "świnka",
+  "aliases": [
+   "świnia",
+   "prosiak"
+  ]
+ },
+ {
+  "id": "k015",
+  "word": "kangur",
+  "aliases": []
+ },
+ {
+  "id": "k016",
+  "word": "wielbłąd",
+  "aliases": []
+ },
+ {
+  "id": "k017",
+  "word": "ośmiornica",
+  "aliases": []
+ },
+ {
+  "id": "k018",
+  "word": "żółw",
+  "aliases": []
+ },
+ {
+  "id": "k019",
+  "word": "kogut",
+  "aliases": []
+ },
+ {
+  "id": "k020",
+  "word": "nietoperz",
+  "aliases": []
+ },
+ {
+  "id": "k021",
+  "word": "dinozaur",
+  "aliases": []
+ },
+ {
+  "id": "k022",
+  "word": "smok",
+  "aliases": []
+ },
+ {
+  "id": "k023",
+  "word": "jednorożec",
+  "aliases": []
+ },
+ {
+  "id": "k024",
+  "word": "syrenka",
+  "aliases": [
+   "syrena"
+  ]
+ },
+ {
+  "id": "k025",
+  "word": "bałwan",
+  "aliases": []
+ },
+ {
+  "id": "k026",
+  "word": "duch",
+  "aliases": []
+ },
+ {
+  "id": "k027",
+  "word": "wampir",
+  "aliases": []
+ },
+ {
+  "id": "k028",
+  "word": "czarownica",
+  "aliases": [
+   "wiedźma",
+   "baba jaga"
+  ]
+ },
+ {
+  "id": "k029",
+  "word": "robot",
+  "aliases": []
+ },
+ {
+  "id": "k030",
+  "word": "kosmita",
+  "aliases": [
+   "ufo",
+   "ufoludek",
+   "obcy"
+  ]
+ },
+ {
+  "id": "k031",
+  "word": "pirat",
+  "aliases": []
+ },
+ {
+  "id": "k032",
+  "word": "król",
+  "aliases": []
+ },
+ {
+  "id": "k033",
+  "word": "klaun",
+  "aliases": [
+   "clown"
+  ]
+ },
+ {
+  "id": "k034",
+  "word": "rycerz",
+  "aliases": []
+ },
+ {
+  "id": "k035",
+  "word": "strażak",
+  "aliases": []
+ },
+ {
+  "id": "k036",
+  "word": "dentysta",
+  "aliases": []
+ },
+ {
+  "id": "k037",
+  "word": "fryzjer",
+  "aliases": []
+ },
+ {
+  "id": "k038",
+  "word": "kucharz",
+  "aliases": []
+ },
+ {
+  "id": "k039",
+  "word": "panna młoda",
+  "aliases": [
+   "ślub"
+  ]
+ },
+ {
+  "id": "k040",
+  "word": "Święty Mikołaj",
+  "aliases": [
+   "Mikołaj"
+  ]
+ },
+ {
+  "id": "k041",
+  "word": "rower",
+  "aliases": []
+ },
+ {
+  "id": "k042",
+  "word": "samolot",
+  "aliases": [
+   "aeroplan"
+  ]
+ },
+ {
+  "id": "k043",
+  "word": "helikopter",
+  "aliases": []
+ },
+ {
+  "id": "k044",
+  "word": "łódź podwodna",
+  "aliases": [
+   "okręt podwodny"
+  ]
+ },
+ {
+  "id": "k045",
+  "word": "rakieta",
+  "aliases": [
+   "statek kosmiczny"
+  ]
+ },
+ {
+  "id": "k046",
+  "word": "traktor",
+  "aliases": [
+   "ciągnik"
+  ]
+ },
+ {
+  "id": "k047",
+  "word": "hulajnoga",
+  "aliases": []
+ },
+ {
+  "id": "k048",
+  "word": "pociąg",
+  "aliases": []
+ },
+ {
+  "id": "k049",
+  "word": "balon",
+  "aliases": [
+   "balonik"
+  ]
+ },
+ {
+  "id": "k050",
+  "word": "czołg",
+  "aliases": []
+ },
+ {
+  "id": "k051",
+  "word": "karetka",
+  "aliases": [
+   "ambulans",
+   "karetka pogotowia"
+  ]
+ },
+ {
+  "id": "k052",
+  "word": "spadochron",
+  "aliases": []
+ },
+ {
+  "id": "k053",
+  "word": "żaglówka",
+  "aliases": [
+   "łódka",
+   "żaglowiec"
+  ]
+ },
+ {
+  "id": "k054",
+  "word": "tramwaj",
+  "aliases": []
+ },
+ {
+  "id": "k055",
+  "word": "dom",
+  "aliases": []
+ },
+ {
+  "id": "k056",
+  "word": "zamek",
+  "aliases": []
+ },
+ {
+  "id": "k057",
+  "word": "wieża Eiffla",
+  "aliases": [
+   "wieża ajfla",
+   "eiffel"
+  ]
+ },
+ {
+  "id": "k058",
+  "word": "piramida",
+  "aliases": []
+ },
+ {
+  "id": "k059",
+  "word": "latarnia morska",
+  "aliases": [
+   "latarnia"
+  ]
+ },
+ {
+  "id": "k060",
+  "word": "wiatrak",
+  "aliases": []
+ },
+ {
+  "id": "k061",
+  "word": "most",
+  "aliases": []
+ },
+ {
+  "id": "k062",
+  "word": "namiot",
+  "aliases": []
+ },
+ {
+  "id": "k063",
+  "word": "igloo",
+  "aliases": []
+ },
+ {
+  "id": "k064",
+  "word": "kościół",
+  "aliases": []
+ },
+ {
+  "id": "k065",
+  "word": "pizza",
+  "aliases": []
+ },
+ {
+  "id": "k066",
+  "word": "hamburger",
+  "aliases": [
+   "burger"
+  ]
+ },
+ {
+  "id": "k067",
+  "word": "lody",
+  "aliases": [
+   "lód"
+  ]
+ },
+ {
+  "id": "k068",
+  "word": "tort",
+  "aliases": [
+   "tort urodzinowy"
+  ]
+ },
+ {
+  "id": "k069",
+  "word": "banan",
+  "aliases": []
+ },
+ {
+  "id": "k070",
+  "word": "arbuz",
+  "aliases": []
+ },
+ {
+  "id": "k071",
+  "word": "marchewka",
+  "aliases": []
+ },
+ {
+  "id": "k072",
+  "word": "pieróg",
+  "aliases": []
+ },
+ {
+  "id": "k073",
+  "word": "jajecznica",
+  "aliases": []
+ },
+ {
+  "id": "k074",
+  "word": "kiełbasa",
+  "aliases": []
+ },
+ {
+  "id": "k075",
+  "word": "ogórek",
+  "aliases": []
+ },
+ {
+  "id": "k076",
+  "word": "precel",
+  "aliases": []
+ },
+ {
+  "id": "k077",
+  "word": "popcorn",
+  "aliases": [
+   "prażona kukurydza"
+  ]
+ },
+ {
+  "id": "k078",
+  "word": "kawa",
+  "aliases": []
+ },
+ {
+  "id": "k079",
+  "word": "herbata",
+  "aliases": []
+ },
+ {
+  "id": "k080",
+  "word": "piwo",
+  "aliases": []
+ },
+ {
+  "id": "k081",
+  "word": "parasol",
+  "aliases": []
+ },
+ {
+  "id": "k082",
+  "word": "okulary",
+  "aliases": []
+ },
+ {
+  "id": "k083",
+  "word": "kapelusz",
+  "aliases": [
+   "cylinder"
+  ]
+ },
+ {
+  "id": "k084",
+  "word": "but",
+  "aliases": [
+   "buty"
+  ]
+ },
+ {
+  "id": "k085",
+  "word": "skarpetka",
+  "aliases": []
+ },
+ {
+  "id": "k086",
+  "word": "spodnie",
+  "aliases": []
+ },
+ {
+  "id": "k087",
+  "word": "krawat",
+  "aliases": []
+ },
+ {
+  "id": "k088",
+  "word": "korona",
+  "aliases": []
+ },
+ {
+  "id": "k089",
+  "word": "pierścionek",
+  "aliases": []
+ },
+ {
+  "id": "k090",
+  "word": "plecak",
+  "aliases": []
+ },
+ {
+  "id": "k091",
+  "word": "lampa",
+  "aliases": []
+ },
+ {
+  "id": "k092",
+  "word": "krzesło",
+  "aliases": []
+ },
+ {
+  "id": "k093",
+  "word": "łóżko",
+  "aliases": []
+ },
+ {
+  "id": "k094",
+  "word": "wanna",
+  "aliases": [
+   "kąpiel"
+  ]
+ },
+ {
+  "id": "k095",
+  "word": "prysznic",
+  "aliases": []
+ },
+ {
+  "id": "k096",
+  "word": "toaleta",
+  "aliases": [
+   "kibel",
+   "sedes",
+   "wc",
+   "ubikacja"
+  ]
+ },
+ {
+  "id": "k097",
+  "word": "pralka",
+  "aliases": []
+ },
+ {
+  "id": "k098",
+  "word": "lodówka",
+  "aliases": []
+ },
+ {
+  "id": "k099",
+  "word": "telewizor",
+  "aliases": [
+   "tv"
+  ]
+ },
+ {
+  "id": "k100",
+  "word": "telefon",
+  "aliases": [
+   "komórka",
+   "smartfon"
+  ]
+ },
+ {
+  "id": "k101",
+  "word": "klucz",
+  "aliases": []
+ },
+ {
+  "id": "k102",
+  "word": "młotek",
+  "aliases": []
+ },
+ {
+  "id": "k103",
+  "word": "nożyczki",
+  "aliases": []
+ },
+ {
+  "id": "k104",
+  "word": "szczotka do zębów",
+  "aliases": [
+   "szczoteczka do zębów",
+   "szczoteczka"
+  ]
+ },
+ {
+  "id": "k105",
+  "word": "drabina",
+  "aliases": []
+ },
+ {
+  "id": "k106",
+  "word": "świeca",
+  "aliases": []
+ },
+ {
+  "id": "k107",
+  "word": "budzik",
+  "aliases": []
+ },
+ {
+  "id": "k108",
+  "word": "walizka",
+  "aliases": [
+   "bagaż"
+  ]
+ },
+ {
+  "id": "k109",
+  "word": "książka",
+  "aliases": []
+ },
+ {
+  "id": "k110",
+  "word": "gitara",
+  "aliases": []
+ },
+ {
+  "id": "k111",
+  "word": "fortepian",
+  "aliases": [
+   "pianino"
+  ]
+ },
+ {
+  "id": "k112",
+  "word": "trąbka",
+  "aliases": []
+ },
+ {
+  "id": "k113",
+  "word": "perkusja",
+  "aliases": [
+   "bębny"
+  ]
+ },
+ {
+  "id": "k114",
+  "word": "mikrofon",
+  "aliases": []
+ },
+ {
+  "id": "k115",
+  "word": "piłka",
+  "aliases": []
+ },
+ {
+  "id": "k116",
+  "word": "narty",
+  "aliases": []
+ },
+ {
+  "id": "k117",
+  "word": "sanki",
+  "aliases": [
+   "sanie"
+  ]
+ },
+ {
+  "id": "k118",
+  "word": "łyżwy",
+  "aliases": []
+ },
+ {
+  "id": "k119",
+  "word": "wędka",
+  "aliases": []
+ },
+ {
+  "id": "k120",
+  "word": "deskorolka",
+  "aliases": []
+ },
+ {
+  "id": "k121",
+  "word": "szachy",
+  "aliases": []
+ },
+ {
+  "id": "k122",
+  "word": "puchar",
+  "aliases": []
+ },
+ {
+  "id": "k123",
+  "word": "słońce",
+  "aliases": []
+ },
+ {
+  "id": "k124",
+  "word": "księżyc",
+  "aliases": []
+ },
+ {
+  "id": "k125",
+  "word": "tęcza",
+  "aliases": []
+ },
+ {
+  "id": "k126",
+  "word": "burza",
+  "aliases": [
+   "piorun"
+  ]
+ },
+ {
+  "id": "k127",
+  "word": "wulkan",
+  "aliases": []
+ },
+ {
+  "id": "k128",
+  "word": "wyspa",
+  "aliases": []
+ },
+ {
+  "id": "k129",
+  "word": "góra",
+  "aliases": [
+   "góry"
+  ]
+ },
+ {
+  "id": "k130",
+  "word": "drzewo",
+  "aliases": [
+   "dąb"
+  ]
+ },
+ {
+  "id": "k131",
+  "word": "kaktus",
+  "aliases": []
+ },
+ {
+  "id": "k132",
+  "word": "grzyb",
+  "aliases": []
+ },
+ {
+  "id": "k133",
+  "word": "kwiat",
+  "aliases": [
+   "kwiatek"
+  ]
+ },
+ {
+  "id": "k134",
+  "word": "choinka",
+  "aliases": [
+   "choinka bożonarodzeniowa"
+  ]
+ },
+ {
+  "id": "k135",
+  "word": "wodospad",
+  "aliases": []
+ },
+ {
+  "id": "k136",
+  "word": "pustynia",
+  "aliases": []
+ },
+ {
+  "id": "k137",
+  "word": "ognisko",
+  "aliases": [
+   "ogień"
+  ]
+ },
+ {
+  "id": "k138",
+  "word": "huśtawka",
+  "aliases": []
+ },
+ {
+  "id": "k139",
+  "word": "karuzela",
+  "aliases": []
+ },
+ {
+  "id": "k140",
+  "word": "latawiec",
+  "aliases": []
+ },
+ {
+  "id": "k141",
+  "word": "fajerwerki",
+  "aliases": [
+   "sztuczne ognie",
+   "petardy"
+  ]
+ },
+ {
+  "id": "k142",
+  "word": "prezent",
+  "aliases": [
+   "podarunek"
+  ]
+ },
+ {
+  "id": "k143",
+  "word": "serce",
+  "aliases": []
+ },
+ {
+  "id": "k144",
+  "word": "mózg",
+  "aliases": []
+ },
+ {
+  "id": "k145",
+  "word": "wąsy",
+  "aliases": []
+ },
+ {
+  "id": "k146",
+  "word": "kręgosłup",
+  "aliases": []
+ },
+ {
+  "id": "k147",
+  "word": "mapa skarbów",
+  "aliases": [
+   "mapa skarbu",
+   "mapa"
+  ]
+ },
+ {
+  "id": "k148",
+  "word": "bomba",
+  "aliases": []
+ },
+ {
+  "id": "k149",
+  "word": "magnes",
+  "aliases": []
+ },
+ {
+  "id": "k150",
+  "word": "termometr",
+  "aliases": []
+ },
+ {
+  "id": "k151",
+  "word": "teleskop",
+  "aliases": []
+ },
+ {
+  "id": "k152",
+  "word": "kamera",
+  "aliases": []
+ },
+ {
+  "id": "k153",
+  "word": "laptop",
+  "aliases": [
+   "komputer"
+  ]
+ },
+ {
+  "id": "k154",
+  "word": "pilot do telewizora",
+  "aliases": [
+   "pilot"
+  ]
+ },
+ {
+  "id": "k155",
+  "word": "odkurzacz",
+  "aliases": []
+ },
+ {
+  "id": "k156",
+  "word": "żelazko",
+  "aliases": []
+ },
+ {
+  "id": "k157",
+  "word": "suszarka do włosów",
+  "aliases": [
+   "suszarka"
+  ]
+ },
+ {
+  "id": "k158",
+  "word": "papier toaletowy",
+  "aliases": [
+   "srajtaśma"
+  ]
+ },
+ {
+  "id": "k159",
+  "word": "worek na śmieci",
+  "aliases": [
+   "worek ze śmieciami",
+   "śmieci"
+  ]
+ },
+ {
+  "id": "k160",
+  "word": "kac",
+  "aliases": [
+   "kac morderca"
+  ]
+ },
+ {
+  "id": "k161",
+  "word": "pierwsza randka",
+  "aliases": [
+   "randka"
+  ]
+ },
+ {
+  "id": "k162",
+  "word": "wesele",
+  "aliases": [
+   "ślub"
+  ]
+ },
+ {
+  "id": "k163",
+  "word": "grzybobranie",
+  "aliases": [
+   "zbieranie grzybów"
+  ]
+ },
+ {
+  "id": "k164",
+  "word": "korek na drodze",
+  "aliases": [
+   "korek",
+   "korek uliczny"
+  ]
+ },
+ {
+  "id": "k165",
+  "word": "grill",
+  "aliases": [
+   "grillowanie"
+  ]
+ },
+ {
+  "id": "k166",
+  "word": "kolejka do lekarza",
+  "aliases": [
+   "kolejka u lekarza",
+   "kolejka"
+  ]
+ },
+ {
+  "id": "k167",
+  "word": "opalanie",
+  "aliases": [
+   "opalanie się"
+  ]
+ },
+ {
+  "id": "k168",
+  "word": "chrapanie",
+  "aliases": []
+ },
+ {
+  "id": "k169",
+  "word": "sen",
+  "aliases": [
+   "spanie"
+  ]
+ },
+ {
+  "id": "k170",
+  "word": "miłość",
+  "aliases": [
+   "zakochanie"
+  ]
+ },
+ {
+  "id": "k171",
+  "word": "zmywanie naczyń",
+  "aliases": [
+   "zmywanie",
+   "mycie naczyń"
+  ]
+ },
+ {
+  "id": "k172",
+  "word": "zakupy",
+  "aliases": [
+   "robienie zakupów"
+  ]
+ },
+ {
+  "id": "k173",
+  "word": "siłownia",
+  "aliases": []
+ },
+ {
+  "id": "k174",
+  "word": "karaoke",
+  "aliases": []
+ },
+ {
+  "id": "k175",
+  "word": "koncert",
+  "aliases": []
+ },
+ {
+  "id": "k176",
+  "word": "plaża",
+  "aliases": []
+ },
+ {
+  "id": "k177",
+  "word": "biwak",
+  "aliases": [
+   "kemping"
+  ]
+ },
+ {
+  "id": "k178",
+  "word": "egzamin",
+  "aliases": [
+   "sprawdzian",
+   "matura"
+  ]
+ },
+ {
+  "id": "k179",
+  "word": "lot w kosmos",
+  "aliases": [
+   "podróż w kosmos"
+  ]
+ },
+ {
+  "id": "k180",
+  "word": "Adam i Ewa",
+  "aliases": []
+ },
+ {
+  "id": "k181",
+  "word": "smok wawelski",
+  "aliases": [
+   "smok"
+  ]
+ },
+ {
+  "id": "k182",
+  "word": "syrenka warszawska",
+  "aliases": [
+   "syrenka",
+   "syrena"
+  ]
+ },
+ {
+  "id": "k183",
+  "word": "kolumna Zygmunta",
+  "aliases": [
+   "kolumna"
+  ]
+ },
+ {
+  "id": "k184",
+  "word": "kopciuszek",
+  "aliases": []
+ },
+ {
+  "id": "k185",
+  "word": "czerwony kapturek",
+  "aliases": []
+ },
+ {
+  "id": "k186",
+  "word": "Titanic",
+  "aliases": []
+ },
+ {
+  "id": "k187",
+  "word": "koń trojański",
+  "aliases": []
+ },
+ {
+  "id": "k188",
+  "word": "słoń w składzie porcelany",
+  "aliases": [
+   "słoń w składzie"
+  ]
+ },
+ {
+  "id": "k189",
+  "word": "kot w butach",
+  "aliases": []
+ },
+ {
+  "id": "k190",
+  "word": "babcia",
+  "aliases": []
+ },
+ {
+  "id": "k191",
+  "word": "niemowlę",
+  "aliases": [
+   "dziecko",
+   "bobas",
+   "noworodek"
+  ]
+ },
+ {
+  "id": "k192",
+  "word": "teściowa",
+  "aliases": []
+ }
+]
