@@ -34,6 +34,38 @@ Wilki – Baśka
 Myslovitz – Długość dźwięku samotności
 Happysad – Zanim pójdę | 1098879508
 Coma – Spadam
+Perfect – Kołysanka dla nieznajomej
+Lady Pank – Stacja Warszawa
+Lady Pank – Zamki na piasku
+Lady Pank – Mała Lady Punk
+Maanam – Boskie Buenos
+Maanam – Cykady na Cykladach
+Maanam – Lucciola
+Republika – Mamona
+Budka Suflera – Cień wielkiej góry
+Dżem – List do M.
+Dżem – Naiwne pytania
+Kult – Polska
+Kult – Gdy nie ma dzieci
+Hey – Moja i twoja nadzieja
+Hey – Zazdrość
+Myslovitz – Scenariusz dla moich sąsiadów
+Wilki – Urke
+Wilki – Na zawsze i na wieczność
+Kombii – Pokolenie
+Lombard – Przeżyj to sam
+Lombard – Szklana pogoda
+Bajm – Co mi panie dasz
+Bajm – Biała armia
+Bajm – Józek, nie daruję ci tej nocy
+Kazik – Twój ból jest lepszy niż mój
+Voo Voo – Nim stanie się tak
+Big Cyc – Berlin Zachodni
+Big Cyc – Makumba
+Ira – Nadzieja
+Strachy na Lachy – Żyję w kraju
+Edyta Bartosiewicz – Szał
+Edyta Bartosiewicz – Skłamałam
 # Polskie klasyki
 Maryla Rodowicz – Małgośka | 1500464591
 Janusz Laskowski – Kolorowe jarmarki | 1462300990
@@ -64,6 +96,26 @@ Izabela Trojanowska – Wszystko czego dziś chcę
 Edyta Geppert – Jaka róża, taki cierń | 1459344279
 Jerzy Połomski – Cała sala śpiewa
 Papa Dance – Nasz Disneyland
+Maryla Rodowicz – Ale to już było
+Czesław Niemen – Pod Papugami
+Czerwone Gitary – Takie ładne oczy
+Czerwone Gitary – Biały krzyż
+Trubadurzy – Cóż wiemy o miłości
+Skaldowie – Wszystko mi mówi, że mnie ktoś pokochał
+Krzysztof Krawczyk – Jak minął dzień
+Krzysztof Krawczyk – Mój przyjacielu
+Zbigniew Wodecki – Pszczółka Maja
+Zbigniew Wodecki – Lubię wracać tam, gdzie byłem
+Wojciech Młynarski – Jesteśmy na wczasach
+Seweryn Krajewski – Uciekaj moje serce
+Marek Grechuta – Dni, których nie znamy
+Marek Grechuta – Ocalić od zapomnienia
+Grzegorz Turnau – Między ciszą a ciszą
+Stan Borys – Jaskółka uwięziona
+Ryszard Rynkowski – Wypijmy za błędy
+Kayah & Goran Bregović – Prawy do lewego
+Karin Stanek – Malowana lala
+Andrzej Rosiewicz – Pytasz mnie
 # Polskie hity 2000+
 Sylwia Grzeszczak – Małe rzeczy
 Sylwia Grzeszczak – Tamta dziewczyna
@@ -98,6 +150,31 @@ Pectus – To co chciałbym ci dać
 Piersi – Bałkanica
 LemON – Scarlett
 Krzysztof Krawczyk & Edyta Bartosiewicz – Trudno tak
+Dawid Podsiadło – W dobrą stronę
+Dawid Podsiadło – Post
+Sanah – Kolońska i szlugi
+Sanah – No sory
+Mrozu – Nic do stracenia
+Mrozu – Miliony monet
+Kortez – Od dawna już wiem
+Ralph Kaminski – Kosmiczne Energie
+Męskie Granie Orkiestra – Świt
+Organek – Mississippi w ogniu
+Grubson – Na szczycie
+Kamil Bednarek – Euforia
+Kayah – Testosteron
+Natalia Kukulska – Im więcej ciebie, tym mniej
+Andrzej Piaseczny – Chodź, przytul, przebacz
+Blue Café – Do nieba, do piekła
+Kasia Cerekwicka – Na kolana
+Sylwia Grzeszczak – Księżniczka
+Sylwia Grzeszczak & Liber – Co z nami będzie
+Myslovitz – Mieć czy być
+Margaret – Tempo
+Doda – Riotka
+Krzysztof Zalewski – Miłość, miłość
+Kwiat Jabłoni – Dziś późno pójdę spać
+Ich Troje – A wszystko to (bo ciebie kocham)
 # Disco polo
 Boys – Jesteś szalona
 Boys – Wolność
@@ -125,6 +202,11 @@ Top One – Ciao Italia
 Classic – Jolka Jolka
 Milano – O tobie kochana
 Łobuzy – Ona czuje we mnie piniądz
+Akcent – Kochana wierzę w miłość
+Boys – Łobuz
+Andre – Ale ale aleksandra
+Power Play – Kochaj mnie
+Akcent – Królowa nocy
 # Światowe lata 80.
 a-ha – Take On Me
 Michael Jackson – Billie Jean
@@ -158,6 +240,37 @@ Kim Wilde – You Keep Me Hangin' On
 Desireless – Voyage voyage
 Opus – Live Is Life
 Baltimora – Tarzan Boy
+Michael Jackson – Thriller
+Michael Jackson – Smooth Criminal
+Madonna – Material Girl
+Madonna – Like a Prayer
+Prince – Purple Rain
+Duran Duran – Hungry Like the Wolf
+Tears for Fears – Everybody Wants to Rule the World
+Dire Straits – Money for Nothing
+Simple Minds – Alive and Kicking
+Bonnie Tyler – Total Eclipse of the Heart
+Kim Carnes – Bette Davis Eyes
+Lionel Richie – Hello
+Phil Collins – In the Air Tonight
+Bruce Springsteen – Born in the U.S.A.
+Van Halen – Jump
+Culture Club – Karma Chameleon
+Dead or Alive – You Spin Me Round (Like a Record)
+Falco – Rock Me Amadeus
+Joe Cocker – Up Where We Belong
+Bananarama – Venus
+Kylie Minogue – The Loco-Motion
+Belinda Carlisle – Heaven Is a Place on Earth
+Spandau Ballet – True
+Billy Idol – White Wedding
+Billy Ocean – Get Outta My Dreams, Get into My Car
+Nena – 99 Luftballons
+C. C. Catch – I Can Lose My Heart Tonight
+Bad Boys Blue – You're a Woman
+Stevie Wonder – I Just Called to Say I Love You
+Men at Work – Down Under
+Dexys Midnight Runners – Come On Eileen
 # Światowe lata 90.
 Ace of Base – All That She Wants
 Ace of Base – The Sign
@@ -191,6 +304,37 @@ Robert Miles – Children
 Culture Beat – Mr. Vain
 2 Unlimited – No Limit
 Chumbawamba – Tubthumping
+Mr. President – Coco Jamboo
+Whigfield – Saturday Night
+La Bouche – Be My Lover
+Fun Factory – Close to You
+Rednex – Cotton Eye Joe
+Dr. Alban – Sing Hallelujah!
+2 Unlimited – Get Ready for This
+Captain Jack – Captain Jack
+Ace of Base – Happy Nation
+Real McCoy – Another Night
+Haddaway – Life
+DJ BoBo – Everybody
+Spice Girls – Spice Up Your Life
+Backstreet Boys – As Long as You Love Me
+TLC – No Scrubs
+Fugees – Killing Me Softly with His Song
+R.E.M. – Losing My Religion
+Alanis Morissette – Ironic
+Bryan Adams – (Everything I Do) I Do It for You
+Mariah Carey – All I Want for Christmas Is You
+Aqua – Doctor Jones
+Will Smith – Gettin' Jiggy wit It
+Shania Twain – Man! I Feel Like a Woman!
+Natalie Imbruglia – Torn
+Savage Garden – Truly Madly Deeply
+Hanson – MMMBop
+Blur – Song 2
+The Verve – Bitter Sweet Symphony
+Lou Bega – I Got a Girl
+Modjo – Lady (Hear Me Tonight)
+Sash! – Ecuador
 # Światowe hity 2000+
 Beyoncé – Crazy in Love
 Shakira – Hips Don't Lie
@@ -226,6 +370,36 @@ O-Zone – Dragostea Din Tei
 Las Ketchup – The Ketchup Song
 The Black Eyed Peas – I Gotta Feeling | 1440769310
 Coldplay – Viva la Vida
+Rihanna – Diamonds
+Rihanna – We Found Love
+Beyoncé – Single Ladies (Put a Ring on It)
+Black Eyed Peas – Where Is the Love?
+Nelly Furtado – Maneater
+Gwen Stefani – Hollaback Girl
+Justin Timberlake – SexyBack
+Justin Timberlake – Can't Stop the Feeling!
+Pitbull – Timber
+Flo Rida – Low
+LMFAO – Party Rock Anthem
+Kesha – TiK ToK
+Taylor Swift – Shake It Off
+Taylor Swift – Blank Space
+Ed Sheeran – Perfect
+Lewis Capaldi – Someone You Loved
+Imagine Dragons – Believer
+Imagine Dragons – Radioactive
+Sia – Chandelier
+Shakira – Waka Waka (This Time for Africa)
+Bruno Mars – Locked Out of Heaven
+Bruno Mars – 24K Magic
+Calvin Harris – Summer
+David Guetta – Titanium
+Amy Winehouse – Rehab
+Duffy – Mercy
+Sean Paul – Temperature
+Dua Lipa – Levitating
+Måneskin – Beggin'
+Lady Gaga – Just Dance
 # Światowy rock
 Queen – Bohemian Rhapsody
 Queen – We Will Rock You
@@ -259,6 +433,37 @@ The Beatles – Hey Jude
 Steppenwolf – Born to Be Wild
 Bryan Adams – Summer of '69
 U2 – With or Without You
+Queen – Another One Bites the Dust
+Queen – We Are the Champions
+AC/DC – Back in Black
+AC/DC – You Shook Me All Night Long
+Metallica – Master of Puppets
+Nirvana – Come as You Are
+Foo Fighters – Everlong
+The Killers – Mr. Brightside
+Arctic Monkeys – Do I Wanna Know?
+The Rolling Stones – Start Me Up
+The Beatles – Let It Be
+The Beatles – Twist and Shout
+Led Zeppelin – Stairway to Heaven
+Lynyrd Skynyrd – Sweet Home Alabama
+The Doors – Light My Fire
+Creedence Clearwater Revival – Bad Moon Rising
+The Animals – The House of the Rising Sun
+Kiss – I Was Made for Lovin' You
+Survivor – Burning Heart
+Black Sabbath – Paranoid
+Iron Maiden – The Trooper
+Rammstein – Du hast
+System of a Down – Chop Suey!
+The Offspring – The Kids Aren't Alright
+Blink-182 – All the Small Things
+The Cure – Friday I'm in Love
+Dire Straits – Sultans of Swing
+Pearl Jam – Alive
+Muse – Uprising
+Bon Jovi – You Give Love a Bad Name
+Joan Jett & The Blackhearts – I Love Rock 'N Roll
 # Z filmów
 Ray Parker Jr. – Ghostbusters
 Kenny Loggins – Footloose
@@ -288,6 +493,28 @@ John Williams – Star Wars | 1375814284
 Dick Dale – Misirlou
 Wiz Khalifa – See You Again
 Gloria Gaynor – I Will Survive
+Prince – Batdance
+Phil Collins – You'll Be in My Heart
+Auli'i Cravalho – How Far I'll Go
+Hugh Jackman – The Greatest Show
+Keala Settle – This Is Me
+Lady Gaga – Always Remember Us This Way
+Ryan Gosling & Emma Stone – City of Stars
+Billie Eilish – No Time to Die
+Sam Smith – Writing's on the Wall
+Tina Turner – GoldenEye
+Paul McCartney & Wings – Live and Let Die
+Duran Duran – A View to a Kill
+Monty Norman – James Bond Theme
+Ennio Morricone – The Good, the Bad and the Ugly
+Ennio Morricone – L'estasi dell'oro
+Vangelis – Chariots of Fire
+Harold Faltermeyer – Axel F
+Jan Hammer – Crockett's Theme
+Kenny Loggins – I'm Alright
+Lalo Schifrin – Mission: Impossible Theme
+Klaus Badelt – He's a Pirate
+Howard Shore – Concerning Hobbits
 # Parkiet i wesele
 ABBA – Dancing Queen
 ABBA – Mamma Mia
@@ -321,3 +548,30 @@ Bellini – Samba de Janeiro
 Afric Simone – Hafanana
 Helena Vondráčková – Malovaný džbánku
 Goombay Dance Band – Sun of Jamaica
+ABBA – Super Trouper
+ABBA – Money, Money, Money
+ABBA – Voulez-Vous
+Boney M. – Sunny
+Boney M. – Ma Baker
+Village People – In the Navy
+Bee Gees – Night Fever
+Gloria Gaynor – Never Can Say Goodbye
+Donna Summer – I Feel Love
+Chic – Le Freak
+Earth, Wind & Fire – Boogie Wonderland
+KC and the Sunshine Band – That's the Way (I Like It)
+Michael Jackson – Don't Stop 'Til You Get Enough
+Adriano Celentano – Azzurro
+Al Bano & Romina Power – Sharazan
+Righeira – Vamos a la playa
+Los Lobos – La Bamba
+Shakira – Loca
+Las Ketchup – Asereje
+Kaoma – Dançando Lambada
+Alexandra Stan – Mr. Saxobeat
+Inna – Hot
+Daddy DJ – Daddy DJ
+Mr. President – Up'n Away
+Vengaboys – Boom, Boom, Boom, Boom!!
+Vengaboys – Up & Down
+Mazowsze – Kukułeczka

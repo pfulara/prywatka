@@ -3,7 +3,8 @@ import { defineConfig } from "@playwright/test";
 export default defineConfig({
   testDir: "e2e",
   timeout: 90_000,
-  use: { baseURL: "http://localhost:3100", channel: "chrome" },
+  // Wyciszone, żeby Wodzirej i Melodia nie grały w tle podczas testów.
+  use: { baseURL: "http://localhost:3100", channel: "chrome", launchOptions: { args: ["--mute-audio"] } },
   webServer: [
     {
       command: "pnpm build:server && PORT=4100 pnpm start:server",
