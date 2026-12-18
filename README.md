@@ -2,6 +2,32 @@
 
 Gra imprezowa: laptop lub telewizor to wspólny ekran, a telefony gości są pilotami.
 
+![Strona główna](apps/web/public/zrzuty/strona-glowna.png)
+
+## Jak to wygląda
+
+Ktoś otwiera pokój na telewizorze. Goście skanują kod QR albo wpisują czteroliterowy kod i wybierają postać. Zajęte miejsca widać na obrusie u dołu ekranu.
+
+![Poczekalnia z kodem pokoju i czterema gośćmi](apps/web/public/zrzuty/poczekalnia.png)
+
+Pytanie i odpowiedzi są na telewizorze, a telefon jest pilotem z dużymi przyciskami. Kolory i kształty są takie same na obu ekranach, więc nie trzeba czytać dwa razy.
+
+<p>
+  <img src="apps/web/public/zrzuty/quiz-ekran.png" alt="Pytanie w quizie na telewizorze" width="72%">
+  <img src="apps/web/public/zrzuty/quiz-telefon.png" alt="Te same odpowiedzi na telefonie" width="25%">
+</p>
+
+Gier jest 12: od quizów i zgadywania piosenek, przez kalambury rysowane palcem na telefonie, po gry drużynowe.
+
+<p>
+  <img src="apps/web/public/zrzuty/kalambury.png" alt="Kalambury: rysunek z telefonu na telewizorze" width="49%">
+  <img src="apps/web/public/zrzuty/melodia.png" alt="Co to za nuta?: głosowanie na kategorię" width="49%">
+</p>
+
+Po każdej grze punkty trafiają do rankingu wieczoru, a Wodzirej komentuje wyniki.
+
+![Ranking wieczoru](apps/web/public/zrzuty/ranking.png)
+
 ## Uruchomienie
 
 ```
@@ -20,6 +46,8 @@ Otwórz `http://localhost:3100` na laptopie i kliknij „Otwórz pokój”. Kod 
 | `pnpm typecheck` | typy |
 
 Przed `pnpm e2e` zatrzymaj `pnpm dev`, bo oba używają tych samych portów.
+
+Zrzuty w `apps/web/public/zrzuty` pochodzą z testów: `SHOTS=/jakis/katalog pnpm e2e` zapisuje ekran i telefony z każdej ważnej chwili gry. Wybrane kadry skopiuj do `zrzuty` pod dotychczasowymi nazwami.
 
 ## Budowa
 
