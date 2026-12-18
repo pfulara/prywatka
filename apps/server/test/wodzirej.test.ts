@@ -1,4 +1,4 @@
-import { GAME_IDS } from "@imprezownia/shared";
+import { AVATAR_IDS, GAME_IDS } from "@imprezownia/shared";
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 import { createNarrator, type LineKind } from "../src/rooms/narrator";
 import { RANKING_MS, RESULTS_MS, Room } from "../src/rooms/Room";
@@ -18,8 +18,8 @@ describe("wodzirej", () => {
 
   it("komentuje rundy, a po wynikach sam odsyła wszystkich do lobby", () => {
     const room = new Room("ABCD", () => {});
-    const ids = ["Ola", "Kuba"].map((n) => {
-      const r = room.join(n, "radio");
+    const ids = ["Ola", "Kuba"].map((n, i) => {
+      const r = room.join(n, AVATAR_IDS[i]!);
       if ("error" in r) throw new Error(r.error);
       return r.player.id;
     });
@@ -30,7 +30,7 @@ describe("wodzirej", () => {
     const line = room.screenState().line!;
     expect(line.text.length).toBeGreaterThan(5);
     // Wejście nowej osoby w trakcie omawiania rundy nie wywołuje drugiego komentarza.
-    room.join("Grzegorz", "radio");
+    room.join("Grzegorz", "budzik");
     expect(room.screenState().line).toEqual(line);
     room.control({ type: "skip" });
     expect(room.screenState().line).toBeNull();

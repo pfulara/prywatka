@@ -1,184 +1,2355 @@
 [
-  {"id": "e001", "category": "film", "emoji": "🚢❄️💔", "answer": "Titanic", "aliases": []},
-  {"id": "e002", "category": "film", "emoji": "🦈🌊😱", "answer": "Szczęki", "aliases": ["Jaws"]},
-  {"id": "e003", "category": "film", "emoji": "👻🚫🔫", "answer": "Pogromcy duchów", "aliases": ["Ghostbusters"]},
-  {"id": "e004", "category": "film", "emoji": "🏠👦🎄", "answer": "Kevin sam w domu", "aliases": ["Kevin"]},
-  {"id": "e005", "category": "film", "emoji": "🦖🌴🚙", "answer": "Park Jurajski", "aliases": ["Jurassic Park"]},
-  {"id": "e006", "category": "film", "emoji": "💍🌋🧙", "answer": "Władca Pierścieni", "aliases": ["Lord of the Rings"]},
-  {"id": "e007", "category": "film", "emoji": "⚡👓🧙", "answer": "Harry Potter", "aliases": []},
-  {"id": "e008", "category": "film", "emoji": "🕷️👨🏙️", "answer": "Spider-Man", "aliases": ["Człowiek pająk"]},
-  {"id": "e009", "category": "film", "emoji": "🦇👨🌃", "answer": "Batman", "aliases": ["Człowiek nietoperz"]},
-  {"id": "e010", "category": "film", "emoji": "🚲👽🌕", "answer": "E.T.", "aliases": ["ET", "Et telefon dom"]},
-  {"id": "e011", "category": "film", "emoji": "🏴‍☠️⚓🌴", "answer": "Piraci z Karaibów", "aliases": []},
-  {"id": "e012", "category": "film", "emoji": "🥊🇺🇸🏆", "answer": "Rocky", "aliases": []},
-  {"id": "e013", "category": "film", "emoji": "🍫🏃🦐", "answer": "Forrest Gump", "aliases": []},
-  {"id": "e014", "category": "film", "emoji": "🤖⏳🔫", "answer": "Terminator", "aliases": []},
-  {"id": "e015", "category": "film", "emoji": "🌌⚔️🤖", "answer": "Gwiezdne wojny", "aliases": ["Star Wars"]},
-  {"id": "e016", "category": "film", "emoji": "🤵🔫🍸", "answer": "James Bond", "aliases": ["007", "Agent 007"]},
-  {"id": "e017", "category": "film", "emoji": "🤡🎈💧", "answer": "To", "aliases": ["It"]},
-  {"id": "e018", "category": "film", "emoji": "👽🚀😱", "answer": "Obcy", "aliases": ["Obcy ósmy pasażer Nostromo", "Alien"]},
-  {"id": "e019", "category": "film", "emoji": "🦍🏙️✈️", "answer": "King Kong", "aliases": []},
-  {"id": "e020", "category": "film", "emoji": "💃🐺🐺", "answer": "Tańczący z wilkami", "aliases": []},
-  {"id": "e021", "category": "film", "emoji": "🤐🐑🐑", "answer": "Milczenie owiec", "aliases": []},
-  {"id": "e022", "category": "film", "emoji": "1️⃣2️⃣😡👨", "answer": "Dwunastu gniewnych ludzi", "aliases": ["12 gniewnych ludzi"]},
-  {"id": "e023", "category": "film", "emoji": "💊🕶️💻", "answer": "Matrix", "aliases": []},
-  {"id": "e024", "category": "film", "emoji": "⏰🚗⚡", "answer": "Powrót do przyszłości", "aliases": []},
-  {"id": "e025", "category": "film", "emoji": "😈👠👗", "answer": "Diabeł ubiera się u Prady", "aliases": ["Diabeł ubiera się"]},
-  {"id": "e026", "category": "film", "emoji": "👨‍🚀🥔🔴", "answer": "Marsjanin", "aliases": []},
-  {"id": "e027", "category": "film", "emoji": "🕺💃🍉", "answer": "Dirty Dancing", "aliases": ["Wirujący seks"]},
-  {"id": "e028", "category": "film", "emoji": "🐻🎬🇵🇱", "answer": "Miś", "aliases": []},
-  {"id": "e029", "category": "film", "emoji": "👩👩💊👨👨", "answer": "Seksmisja", "aliases": []},
-  {"id": "e030", "category": "film", "emoji": "🔥➕🗡️", "answer": "Ogniem i mieczem", "aliases": []},
-  {"id": "e031", "category": "film", "emoji": "🌊🇸🇪⚔️", "answer": "Potop", "aliases": []},
-  {"id": "e032", "category": "film", "emoji": "👨‍⚕️🌿🏚️", "answer": "Znachor", "aliases": []},
-  {"id": "e033", "category": "film", "emoji": "🏭💰🧵", "answer": "Ziemia obiecana", "aliases": []},
-  {"id": "e034", "category": "film", "emoji": "4️⃣👨🐶💥", "answer": "Czterej pancerni i pies", "aliases": ["Czterej pancerni", "4 pancerni i pies"]},
-  {"id": "e035", "category": "film", "emoji": "🧛🦇🏰", "answer": "Dracula", "aliases": ["Drakula"]},
-  {"id": "e036", "category": "film", "emoji": "🚗💨😡", "answer": "Szybcy i wściekli", "aliases": []},
-  {"id": "e037", "category": "film", "emoji": "🃏😈🤡", "answer": "Joker", "aliases": []},
-  {"id": "e038", "category": "film", "emoji": "🔵👽🌳", "answer": "Avatar", "aliases": []},
-  {"id": "e039", "category": "film", "emoji": "👨👩💍🔫", "answer": "Pan i Pani Smith", "aliases": ["Mr and Mrs Smith"]},
-  {"id": "e040", "category": "film", "emoji": "🏝️🏐🧔", "answer": "Cast Away", "aliases": ["Poza światem", "Cast Away poza światem"]},
-  {"id": "e041", "category": "film", "emoji": "🐒🌍👑", "answer": "Planeta małp", "aliases": []},
-  {"id": "e042", "category": "film", "emoji": "🌸🐆🔍", "answer": "Różowa pantera", "aliases": []},
-  {"id": "e043", "category": "film", "emoji": "😴❌🌃💑", "answer": "Bezsenność w Seattle", "aliases": []},
-  {"id": "e044", "category": "film", "emoji": "👰🗡️💛", "answer": "Kill Bill", "aliases": []},
-  {"id": "e045", "category": "film", "emoji": "🎰🤵🤕🐯", "answer": "Kac Vegas", "aliases": []},
-  {"id": "e046", "category": "film", "emoji": "⚔️🏟️🦁", "answer": "Gladiator", "aliases": []},
-  {"id": "e047", "category": "film", "emoji": "🧔💙⚔️", "answer": "Waleczne serce", "aliases": ["Braveheart"]},
-  {"id": "e048", "category": "bajka", "emoji": "🦁👑", "answer": "Król Lew", "aliases": []},
-  {"id": "e049", "category": "bajka", "emoji": "🐠🔍🌊", "answer": "Gdzie jest Nemo", "aliases": ["Nemo"]},
-  {"id": "e050", "category": "bajka", "emoji": "❄️👸⛄", "answer": "Kraina lodu", "aliases": ["Frozen"]},
-  {"id": "e051", "category": "bajka", "emoji": "👸🍎7️⃣", "answer": "Królewna Śnieżka", "aliases": ["Śnieżka", "Królewna Śnieżka i siedmiu krasnoludków", "Śnieżka i siedmiu krasnoludków"]},
-  {"id": "e052", "category": "bajka", "emoji": "👠🎃🕛", "answer": "Kopciuszek", "aliases": []},
-  {"id": "e053", "category": "bajka", "emoji": "🧞🕌🐒", "answer": "Aladyn", "aliases": ["Aladdin"]},
-  {"id": "e054", "category": "bajka", "emoji": "🧜‍♀️🐚🦀", "answer": "Mała Syrenka", "aliases": ["Arielka", "Syrenka"]},
-  {"id": "e055", "category": "bajka", "emoji": "🐘👂🎪", "answer": "Dumbo", "aliases": []},
-  {"id": "e056", "category": "bajka", "emoji": "🦌🌲👶", "answer": "Bambi", "aliases": []},
-  {"id": "e057", "category": "bajka", "emoji": "🤥👃🌳", "answer": "Pinokio", "aliases": []},
-  {"id": "e058", "category": "bajka", "emoji": "👹💚🏰", "answer": "Shrek", "aliases": []},
-  {"id": "e059", "category": "bajka", "emoji": "🐀👨‍🍳🇫🇷", "answer": "Ratatuj", "aliases": ["Ratatouille"]},
-  {"id": "e060", "category": "bajka", "emoji": "🏠🎈👴", "answer": "Odlot", "aliases": ["Up"]},
-  {"id": "e061", "category": "bajka", "emoji": "🚗⚡🏁", "answer": "Auta", "aliases": ["Cars", "Zygzak McQueen"]},
-  {"id": "e062", "category": "bajka", "emoji": "🐼🥋🍜", "answer": "Kung Fu Panda", "aliases": []},
-  {"id": "e063", "category": "bajka", "emoji": "🦁🦓🦒🚢", "answer": "Madagaskar", "aliases": []},
-  {"id": "e064", "category": "bajka", "emoji": "🐱🐭💥", "answer": "Tom i Jerry", "aliases": []},
-  {"id": "e065", "category": "bajka", "emoji": "🐻🍯🐷", "answer": "Kubuś Puchatek", "aliases": ["Puchatek"]},
-  {"id": "e066", "category": "bajka", "emoji": "🍍🌊🍔", "answer": "SpongeBob", "aliases": ["SpongeBob Kanciastoporty", "Gąbka Bob"]},
-  {"id": "e067", "category": "bajka", "emoji": "🐺🐇🚬", "answer": "Wilk i Zając", "aliases": ["Wilk i Zając nu pogodi"]},
-  {"id": "e068", "category": "bajka", "emoji": "🐝🌼👧", "answer": "Pszczółka Maja", "aliases": ["Maja"]},
-  {"id": "e069", "category": "bajka", "emoji": "👧🔴🧺🐺", "answer": "Czerwony Kapturek", "aliases": []},
-  {"id": "e070", "category": "bajka", "emoji": "👸🌹👹", "answer": "Piękna i Bestia", "aliases": []},
-  {"id": "e071", "category": "bajka", "emoji": "👸💇🗼", "answer": "Roszpunka", "aliases": ["Zaplątani"]},
-  {"id": "e072", "category": "bajka", "emoji": "🐷🐷🐷🐺", "answer": "Trzy świnki", "aliases": ["Trzy małe świnki", "3 świnki"]},
-  {"id": "e073", "category": "bajka", "emoji": "👦👧🍪🏠", "answer": "Jaś i Małgosia", "aliases": []},
-  {"id": "e074", "category": "bajka", "emoji": "🦆😢🦢", "answer": "Brzydkie kaczątko", "aliases": []},
-  {"id": "e075", "category": "bajka", "emoji": "🐱👢🗡️", "answer": "Kot w butach", "aliases": []},
-  {"id": "e076", "category": "bajka", "emoji": "👸😴💋", "answer": "Śpiąca królewna", "aliases": []},
-  {"id": "e077", "category": "bajka", "emoji": "🐶🐶⚪⚫", "answer": "101 dalmatyńczyków", "aliases": ["Sto jeden dalmatyńczyków", "Dalmatyńczyki"]},
-  {"id": "e078", "category": "bajka", "emoji": "👦🐻🐍🌴", "answer": "Księga dżungli", "aliases": []},
-  {"id": "e079", "category": "bajka", "emoji": "🤠🚀🧸", "answer": "Toy Story", "aliases": []},
-  {"id": "e080", "category": "bajka", "emoji": "🐿️🌰❄️", "answer": "Epoka lodowcowa", "aliases": []},
-  {"id": "e081", "category": "bajka", "emoji": "🍌👓💛", "answer": "Minionki", "aliases": []},
-  {"id": "e082", "category": "bajka", "emoji": "🧚👦🐊", "answer": "Piotruś Pan", "aliases": []},
-  {"id": "e083", "category": "bajka", "emoji": "⛪🔔🇫🇷", "answer": "Dzwonnik z Notre Dame", "aliases": []},
-  {"id": "e084", "category": "bajka", "emoji": "🐶👻🚐", "answer": "Scooby-Doo", "aliases": []},
-  {"id": "e085", "category": "bajka", "emoji": "👧🎩🐇☕", "answer": "Alicja w Krainie Czarów", "aliases": []},
-  {"id": "e086", "category": "piosenka", "emoji": "☂️🌧️🎤", "answer": "Umbrella", "aliases": []},
-  {"id": "e087", "category": "piosenka", "emoji": "🏨🌴🇺🇸", "answer": "Hotel California", "aliases": []},
-  {"id": "e088", "category": "piosenka", "emoji": "💛🚢🌊", "answer": "Yellow Submarine", "aliases": ["Żółta łódź podwodna"]},
-  {"id": "e089", "category": "piosenka", "emoji": "💃👑🎶", "answer": "Dancing Queen", "aliases": []},
-  {"id": "e090", "category": "piosenka", "emoji": "🌧️👨👨", "answer": "It's Raining Men", "aliases": []},
-  {"id": "e091", "category": "piosenka", "emoji": "👶☝️⏰", "answer": "Baby One More Time", "aliases": ["Baby One More"]},
-  {"id": "e092", "category": "piosenka", "emoji": "💨🌊🎸", "answer": "Smoke on the Water", "aliases": []},
-  {"id": "e093", "category": "piosenka", "emoji": "👁️🐯🥊", "answer": "Eye of the Tiger", "aliases": []},
-  {"id": "e094", "category": "piosenka", "emoji": "👱‍♀️👛💗", "answer": "Barbie Girl", "aliases": []},
-  {"id": "e095", "category": "piosenka", "emoji": "😀👏🎩", "answer": "Happy", "aliases": []},
-  {"id": "e096", "category": "piosenka", "emoji": "💋🌹🎤", "answer": "Kiss from a Rose", "aliases": []},
-  {"id": "e097", "category": "piosenka", "emoji": "🎄💔🎁", "answer": "Last Christmas", "aliases": []},
-  {"id": "e098", "category": "piosenka", "emoji": "👩💃👉🙋‍♂️", "answer": "Ona tańczy dla mnie", "aliases": []},
-  {"id": "e099", "category": "piosenka", "emoji": "👀💚🎶", "answer": "Przez twe oczy zielone", "aliases": []},
-  {"id": "e100", "category": "piosenka", "emoji": "🦁😴🌙", "answer": "The Lion Sleeps Tonight", "aliases": ["Lion Sleeps Tonight"]},
-  {"id": "e101", "category": "piosenka", "emoji": "🚪✊☁️", "answer": "Knockin' on Heaven's Door", "aliases": ["Knocking on Heavens Door"]},
-  {"id": "e102", "category": "piosenka", "emoji": "💜🌧️", "answer": "Purple Rain", "aliases": []},
-  {"id": "e103", "category": "piosenka", "emoji": "🔔🔔🎅", "answer": "Jingle Bells", "aliases": []},
-  {"id": "e104", "category": "piosenka", "emoji": "🌈🎪🎈", "answer": "Kolorowe jarmarki", "aliases": []},
-  {"id": "e105", "category": "piosenka", "emoji": "🏳️🎸", "answer": "Biała flaga", "aliases": []},
-  {"id": "e106", "category": "piosenka", "emoji": "🚢💨👩‍❤️‍👨", "answer": "Parostatek", "aliases": []},
-  {"id": "e107", "category": "piosenka", "emoji": "9️⃣9️⃣🎈", "answer": "99 Luftballons", "aliases": ["99 Red Balloons", "99 balonów", "99 baloników"]},
-  {"id": "e108", "category": "piosenka", "emoji": "🌸💇🎶", "answer": "Kwiaty we włosach", "aliases": []},
-  {"id": "e109", "category": "piosenka", "emoji": "❄️❄️👶", "answer": "Ice Ice Baby", "aliases": []},
-  {"id": "e110", "category": "piosenka", "emoji": "💯🎂🎶", "answer": "Sto lat", "aliases": ["100 lat"]},
-  {"id": "e111", "category": "piosenka", "emoji": "🤫🌃⭐", "answer": "Cicha noc", "aliases": []},
-  {"id": "e112", "category": "piosenka", "emoji": "👴🐻😴", "answer": "Stary niedźwiedź mocno śpi", "aliases": ["Stary niedźwiedź"]},
-  {"id": "e113", "category": "piosenka", "emoji": "🐱🚧👀", "answer": "Wlazł kotek na płotek", "aliases": ["Wlazł kotek"]},
-  {"id": "e114", "category": "piosenka", "emoji": "💋👧🍒", "answer": "I Kissed a Girl", "aliases": []},
-  {"id": "e115", "category": "piosenka", "emoji": "🎆👩‍🎤", "answer": "Firework", "aliases": []},
-  {"id": "e116", "category": "piosenka", "emoji": "♠️😐👩‍🎤", "answer": "Poker Face", "aliases": []},
-  {"id": "e117", "category": "piosenka", "emoji": "😇💃🕺", "answer": "Bal wszystkich świętych", "aliases": []},
-  {"id": "e118", "category": "piosenka", "emoji": "💨🔄🎸", "answer": "Wind of Change", "aliases": []},
-  {"id": "e119", "category": "piosenka", "emoji": "🛣️🔥😈", "answer": "Highway to Hell", "aliases": []},
-  {"id": "e120", "category": "piosenka", "emoji": "👙🔴🔴", "answer": "Majteczki w kropeczki", "aliases": []},
-  {"id": "e121", "category": "piosenka", "emoji": "🏆👬🎹", "answer": "We Are the Champions", "aliases": []},
-  {"id": "e122", "category": "piosenka", "emoji": "🎸🔄⏰", "answer": "Rock Around the Clock", "aliases": []},
-  {"id": "e123", "category": "przysłowie", "emoji": "🐦✋👍🕊️🏠", "answer": "Lepszy wróbel w garści niż gołąb na dachu", "aliases": ["Lepszy wróbel w garści"]},
-  {"id": "e124", "category": "przysłowie", "emoji": "🍎🌳📏", "answer": "Niedaleko pada jabłko od jabłoni", "aliases": []},
-  {"id": "e125", "category": "przysłowie", "emoji": "🌅🛌🎁", "answer": "Kto rano wstaje, temu Pan Bóg daje", "aliases": ["Kto rano wstaje"]},
-  {"id": "e126", "category": "przysłowie", "emoji": "🗣️❌🐺🌲", "answer": "Nie wywołuj wilka z lasu", "aliases": []},
-  {"id": "e127", "category": "przysłowie", "emoji": "👤🕳️🤕", "answer": "Kto pod kim dołki kopie, ten sam w nie wpada", "aliases": ["Kto pod kim dołki kopie"]},
-  {"id": "e128", "category": "przysłowie", "emoji": "🎁🐴🦷", "answer": "Darowanemu koniowi w zęby się nie zagląda", "aliases": ["Darowanemu koniowi nie zagląda się w zęby"]},
-  {"id": "e129", "category": "przysłowie", "emoji": "⏰👉💰", "answer": "Czas to pieniądz", "aliases": []},
-  {"id": "e130", "category": "przysłowie", "emoji": "🗣️🥈🤐🥇", "answer": "Mowa jest srebrem, a milczenie złotem", "aliases": ["Milczenie jest złotem"]},
-  {"id": "e131", "category": "przysłowie", "emoji": "🐱✈️🐭🎉", "answer": "Gdy kota nie ma, myszy harcują", "aliases": ["Myszy harcują, gdy kota nie czują"]},
-  {"id": "e132", "category": "przysłowie", "emoji": "👩‍🍳6️⃣🍽️❌", "answer": "Gdzie kucharek sześć, tam nie ma co jeść", "aliases": ["Gdzie kucharek sześć"]},
-  {"id": "e133", "category": "przysłowie", "emoji": "👔👤❌💎", "answer": "Nie szata zdobi człowieka", "aliases": []},
-  {"id": "e134", "category": "przysłowie", "emoji": "👀❌❤️🙂", "answer": "Czego oczy nie widzą, tego sercu nie żal", "aliases": ["Czego oczy nie widzą"]},
-  {"id": "e135", "category": "przysłowie", "emoji": "👏❌☀️🌇", "answer": "Nie chwal dnia przed zachodem słońca", "aliases": []},
-  {"id": "e136", "category": "przysłowie", "emoji": "🤥📏🦵", "answer": "Kłamstwo ma krótkie nogi", "aliases": []},
-  {"id": "e137", "category": "przysłowie", "emoji": "😨🔍👀", "answer": "Strach ma wielkie oczy", "aliases": []},
-  {"id": "e138", "category": "przysłowie", "emoji": "🐉🏰⏳", "answer": "Nie od razu Kraków zbudowano", "aliases": []},
-  {"id": "e139", "category": "przysłowie", "emoji": "🚪👋🏠🙏", "answer": "Gość w dom, Bóg w dom", "aliases": []},
-  {"id": "e140", "category": "przysłowie", "emoji": "🌲🔨🍂", "answer": "Gdzie drwa rąbią, tam wióry lecą", "aliases": ["Gdzie drwa rąbią"]},
-  {"id": "e141", "category": "przysłowie", "emoji": "💨❌🔥", "answer": "Nie ma dymu bez ognia", "aliases": []},
-  {"id": "e142", "category": "przysłowie", "emoji": "🏃🐢💡", "answer": "Śpiesz się powoli", "aliases": ["Spiesz się powoli"]},
-  {"id": "e143", "category": "przysłowie", "emoji": "🏋️🔁🏆", "answer": "Trening czyni mistrza", "aliases": []},
-  {"id": "e144", "category": "przysłowie", "emoji": "🌹❌🌵", "answer": "Nie ma róży bez kolców", "aliases": []},
-  {"id": "e145", "category": "przysłowie", "emoji": "💪❤️👻", "answer": "W zdrowym ciele zdrowy duch", "aliases": []},
-  {"id": "e146", "category": "przysłowie", "emoji": "🚶🐦🐦🗣️", "answer": "Kiedy wejdziesz między wrony, musisz krakać jak i one", "aliases": ["Kiedy wejdziesz między wrony", "Jeśli wejdziesz między wrony"]},
-  {"id": "e147", "category": "przysłowie", "emoji": "3️⃣🔁🎯", "answer": "Do trzech razy sztuka", "aliases": []},
-  {"id": "e148", "category": "przysłowie", "emoji": "⛈️➡️☀️", "answer": "Po burzy zawsze wychodzi słońce", "aliases": ["Po każdej burzy wychodzi słońce", "Po burzy słońce"]},
-  {"id": "e149", "category": "przysłowie", "emoji": "🌍👍🏠🥇", "answer": "Wszędzie dobrze, ale w domu najlepiej", "aliases": []},
-  {"id": "e150", "category": "przysłowie", "emoji": "🔨🔥⏰", "answer": "Kuj żelazo, póki gorące", "aliases": []},
-  {"id": "e151", "category": "przysłowie", "emoji": "👴🌳🚚❌", "answer": "Starych drzew się nie przesadza", "aliases": []},
-  {"id": "e152", "category": "przysłowie", "emoji": "💰❌😊", "answer": "Pieniądze szczęścia nie dają", "aliases": []},
-  {"id": "e153", "category": "przysłowie", "emoji": "❤️🙈", "answer": "Miłość jest ślepa", "aliases": []},
-  {"id": "e154", "category": "przysłowie", "emoji": "🌾➕🌾⚖️", "answer": "Ziarnko do ziarnka, a zbierze się miarka", "aliases": ["Ziarnko do ziarnka"]},
-  {"id": "e155", "category": "przysłowie", "emoji": "👷❌🍩", "answer": "Bez pracy nie ma kołaczy", "aliases": []},
-  {"id": "e156", "category": "miejsce", "emoji": "🗼🥐🎨", "answer": "Paryż", "aliases": []},
-  {"id": "e157", "category": "miejsce", "emoji": "🍕🏛️⛪", "answer": "Rzym", "aliases": ["Watykan"]},
-  {"id": "e158", "category": "miejsce", "emoji": "🗽🍎🚕", "answer": "Nowy Jork", "aliases": ["New York"]},
-  {"id": "e159", "category": "miejsce", "emoji": "🐉🏰🥨", "answer": "Kraków", "aliases": []},
-  {"id": "e160", "category": "miejsce", "emoji": "🧜‍♀️⚔️🏙️", "answer": "Warszawa", "aliases": []},
-  {"id": "e161", "category": "miejsce", "emoji": "🎡👑☕", "answer": "Londyn", "aliases": []},
-  {"id": "e162", "category": "miejsce", "emoji": "🚣🎭💑", "answer": "Wenecja", "aliases": []},
-  {"id": "e163", "category": "miejsce", "emoji": "🎰🌵🌃", "answer": "Las Vegas", "aliases": ["Vegas"]},
-  {"id": "e164", "category": "miejsce", "emoji": "🎬⭐🌴", "answer": "Hollywood", "aliases": ["Los Angeles"]},
-  {"id": "e165", "category": "miejsce", "emoji": "🐫🏜️🔺", "answer": "Egipt", "aliases": ["Piramidy", "Giza"]},
-  {"id": "e166", "category": "miejsce", "emoji": "🦘🏖️🐨", "answer": "Australia", "aliases": []},
-  {"id": "e167", "category": "miejsce", "emoji": "🍣🗻🌸", "answer": "Japonia", "aliases": ["Tokio"]},
-  {"id": "e168", "category": "miejsce", "emoji": "🍫⌚🏔️", "answer": "Szwajcaria", "aliases": []},
-  {"id": "e169", "category": "miejsce", "emoji": "🌷🚲🧀", "answer": "Holandia", "aliases": ["Niderlandy", "Amsterdam"]},
-  {"id": "e171", "category": "miejsce", "emoji": "💃🐂🍷", "answer": "Hiszpania", "aliases": []},
-  {"id": "e172", "category": "miejsce", "emoji": "⚽🏖️🦜", "answer": "Brazylia", "aliases": ["Rio de Janeiro", "Rio"]},
-  {"id": "e173", "category": "miejsce", "emoji": "🗿🌊🏝️", "answer": "Wyspa Wielkanocna", "aliases": []},
-  {"id": "e174", "category": "miejsce", "emoji": "🐼🏯🥢", "answer": "Chiny", "aliases": []},
-  {"id": "e175", "category": "miejsce", "emoji": "🍁🏒🐻", "answer": "Kanada", "aliases": []},
-  {"id": "e176", "category": "miejsce", "emoji": "🔭🍪🏰", "answer": "Toruń", "aliases": []},
-  {"id": "e177", "category": "miejsce", "emoji": "⛷️🏔️🧀", "answer": "Zakopane", "aliases": ["Tatry"]},
-  {"id": "e178", "category": "miejsce", "emoji": "🧂⛏️🇵🇱", "answer": "Wieliczka", "aliases": ["Kopalnia soli", "Kopalnia soli w Wieliczce"]},
-  {"id": "e179", "category": "miejsce", "emoji": "🏛️🏝️🐙", "answer": "Grecja", "aliases": []},
-  {"id": "e180", "category": "miejsce", "emoji": "☘️🍺🌈", "answer": "Irlandia", "aliases": ["Dublin"]},
-  {"id": "e181", "category": "miejsce", "emoji": "🌮🌵💀", "answer": "Meksyk", "aliases": []},
-  {"id": "e182", "category": "miejsce", "emoji": "🐘🕌🍛", "answer": "Indie", "aliases": []},
-  {"id": "e184", "category": "miejsce", "emoji": "🌺🏄🌋", "answer": "Hawaje", "aliases": []}
+ {
+  "id": "e001",
+  "category": "film",
+  "emoji": "🚢❄️💔",
+  "answer": "Titanic",
+  "aliases": []
+ },
+ {
+  "id": "e002",
+  "category": "film",
+  "emoji": "🦈🌊😱",
+  "answer": "Szczęki",
+  "aliases": [
+   "Jaws"
+  ]
+ },
+ {
+  "id": "e003",
+  "category": "film",
+  "emoji": "👻🚫🔫",
+  "answer": "Pogromcy duchów",
+  "aliases": [
+   "Ghostbusters"
+  ]
+ },
+ {
+  "id": "e004",
+  "category": "film",
+  "emoji": "🏠👦🎄",
+  "answer": "Kevin sam w domu",
+  "aliases": [
+   "Kevin"
+  ]
+ },
+ {
+  "id": "e005",
+  "category": "film",
+  "emoji": "🦖🌴🚙",
+  "answer": "Park Jurajski",
+  "aliases": [
+   "Jurassic Park"
+  ]
+ },
+ {
+  "id": "e006",
+  "category": "film",
+  "emoji": "💍🌋🧙",
+  "answer": "Władca Pierścieni",
+  "aliases": [
+   "Lord of the Rings"
+  ]
+ },
+ {
+  "id": "e007",
+  "category": "film",
+  "emoji": "⚡👓🧙",
+  "answer": "Harry Potter",
+  "aliases": []
+ },
+ {
+  "id": "e008",
+  "category": "film",
+  "emoji": "🕷️👨🏙️",
+  "answer": "Spider-Man",
+  "aliases": [
+   "Człowiek pająk"
+  ]
+ },
+ {
+  "id": "e009",
+  "category": "film",
+  "emoji": "🦇👨🌃",
+  "answer": "Batman",
+  "aliases": [
+   "Człowiek nietoperz"
+  ]
+ },
+ {
+  "id": "e010",
+  "category": "film",
+  "emoji": "🚲👽🌕",
+  "answer": "E.T.",
+  "aliases": [
+   "ET",
+   "Et telefon dom"
+  ]
+ },
+ {
+  "id": "e011",
+  "category": "film",
+  "emoji": "🏴‍☠️⚓🌴",
+  "answer": "Piraci z Karaibów",
+  "aliases": []
+ },
+ {
+  "id": "e012",
+  "category": "film",
+  "emoji": "🥊🇺🇸🏆",
+  "answer": "Rocky",
+  "aliases": []
+ },
+ {
+  "id": "e013",
+  "category": "film",
+  "emoji": "🍫🏃🦐",
+  "answer": "Forrest Gump",
+  "aliases": []
+ },
+ {
+  "id": "e014",
+  "category": "film",
+  "emoji": "🤖⏳🔫",
+  "answer": "Terminator",
+  "aliases": []
+ },
+ {
+  "id": "e015",
+  "category": "film",
+  "emoji": "🌌⚔️🤖",
+  "answer": "Gwiezdne wojny",
+  "aliases": [
+   "Star Wars"
+  ]
+ },
+ {
+  "id": "e016",
+  "category": "film",
+  "emoji": "🤵🔫🍸",
+  "answer": "James Bond",
+  "aliases": [
+   "007",
+   "Agent 007"
+  ]
+ },
+ {
+  "id": "e017",
+  "category": "film",
+  "emoji": "🤡🎈💧",
+  "answer": "To",
+  "aliases": [
+   "It"
+  ]
+ },
+ {
+  "id": "e018",
+  "category": "film",
+  "emoji": "👽🚀😱",
+  "answer": "Obcy",
+  "aliases": [
+   "Obcy ósmy pasażer Nostromo",
+   "Alien"
+  ]
+ },
+ {
+  "id": "e019",
+  "category": "film",
+  "emoji": "🦍🏙️✈️",
+  "answer": "King Kong",
+  "aliases": []
+ },
+ {
+  "id": "e020",
+  "category": "film",
+  "emoji": "💃🐺🐺",
+  "answer": "Tańczący z wilkami",
+  "aliases": []
+ },
+ {
+  "id": "e021",
+  "category": "film",
+  "emoji": "🤐🐑🐑",
+  "answer": "Milczenie owiec",
+  "aliases": []
+ },
+ {
+  "id": "e022",
+  "category": "film",
+  "emoji": "1️⃣2️⃣😡👨",
+  "answer": "Dwunastu gniewnych ludzi",
+  "aliases": [
+   "12 gniewnych ludzi"
+  ]
+ },
+ {
+  "id": "e023",
+  "category": "film",
+  "emoji": "💊🕶️💻",
+  "answer": "Matrix",
+  "aliases": []
+ },
+ {
+  "id": "e024",
+  "category": "film",
+  "emoji": "⏰🚗⚡",
+  "answer": "Powrót do przyszłości",
+  "aliases": []
+ },
+ {
+  "id": "e025",
+  "category": "film",
+  "emoji": "😈👠👗",
+  "answer": "Diabeł ubiera się u Prady",
+  "aliases": [
+   "Diabeł ubiera się"
+  ]
+ },
+ {
+  "id": "e026",
+  "category": "film",
+  "emoji": "👨‍🚀🥔🔴",
+  "answer": "Marsjanin",
+  "aliases": []
+ },
+ {
+  "id": "e027",
+  "category": "film",
+  "emoji": "🕺💃🍉",
+  "answer": "Dirty Dancing",
+  "aliases": [
+   "Wirujący seks"
+  ]
+ },
+ {
+  "id": "e028",
+  "category": "film",
+  "emoji": "🐻🎬🇵🇱",
+  "answer": "Miś",
+  "aliases": []
+ },
+ {
+  "id": "e029",
+  "category": "film",
+  "emoji": "👩👩💊👨👨",
+  "answer": "Seksmisja",
+  "aliases": []
+ },
+ {
+  "id": "e030",
+  "category": "film",
+  "emoji": "🔥➕🗡️",
+  "answer": "Ogniem i mieczem",
+  "aliases": []
+ },
+ {
+  "id": "e031",
+  "category": "film",
+  "emoji": "🌊🇸🇪⚔️",
+  "answer": "Potop",
+  "aliases": []
+ },
+ {
+  "id": "e032",
+  "category": "film",
+  "emoji": "👨‍⚕️🌿🏚️",
+  "answer": "Znachor",
+  "aliases": []
+ },
+ {
+  "id": "e033",
+  "category": "film",
+  "emoji": "🏭💰🧵",
+  "answer": "Ziemia obiecana",
+  "aliases": []
+ },
+ {
+  "id": "e034",
+  "category": "film",
+  "emoji": "4️⃣👨🐶💥",
+  "answer": "Czterej pancerni i pies",
+  "aliases": [
+   "Czterej pancerni",
+   "4 pancerni i pies"
+  ]
+ },
+ {
+  "id": "e035",
+  "category": "film",
+  "emoji": "🧛🦇🏰",
+  "answer": "Dracula",
+  "aliases": [
+   "Drakula"
+  ]
+ },
+ {
+  "id": "e036",
+  "category": "film",
+  "emoji": "🚗💨😡",
+  "answer": "Szybcy i wściekli",
+  "aliases": []
+ },
+ {
+  "id": "e037",
+  "category": "film",
+  "emoji": "🃏😈🤡",
+  "answer": "Joker",
+  "aliases": []
+ },
+ {
+  "id": "e038",
+  "category": "film",
+  "emoji": "🔵👽🌳",
+  "answer": "Avatar",
+  "aliases": []
+ },
+ {
+  "id": "e039",
+  "category": "film",
+  "emoji": "👨👩💍🔫",
+  "answer": "Pan i Pani Smith",
+  "aliases": [
+   "Mr and Mrs Smith"
+  ]
+ },
+ {
+  "id": "e040",
+  "category": "film",
+  "emoji": "🏝️🏐🧔",
+  "answer": "Cast Away",
+  "aliases": [
+   "Poza światem",
+   "Cast Away poza światem"
+  ]
+ },
+ {
+  "id": "e041",
+  "category": "film",
+  "emoji": "🐒🌍👑",
+  "answer": "Planeta małp",
+  "aliases": []
+ },
+ {
+  "id": "e042",
+  "category": "film",
+  "emoji": "🌸🐆🔍",
+  "answer": "Różowa pantera",
+  "aliases": []
+ },
+ {
+  "id": "e043",
+  "category": "film",
+  "emoji": "😴❌🌃💑",
+  "answer": "Bezsenność w Seattle",
+  "aliases": []
+ },
+ {
+  "id": "e044",
+  "category": "film",
+  "emoji": "👰🗡️💛",
+  "answer": "Kill Bill",
+  "aliases": []
+ },
+ {
+  "id": "e045",
+  "category": "film",
+  "emoji": "🎰🤵🤕🐯",
+  "answer": "Kac Vegas",
+  "aliases": []
+ },
+ {
+  "id": "e046",
+  "category": "film",
+  "emoji": "⚔️🏟️🦁",
+  "answer": "Gladiator",
+  "aliases": []
+ },
+ {
+  "id": "e047",
+  "category": "film",
+  "emoji": "🧔💙⚔️",
+  "answer": "Waleczne serce",
+  "aliases": [
+   "Braveheart"
+  ]
+ },
+ {
+  "id": "e048",
+  "category": "bajka",
+  "emoji": "🦁👑",
+  "answer": "Król Lew",
+  "aliases": []
+ },
+ {
+  "id": "e049",
+  "category": "bajka",
+  "emoji": "🐠🔍🌊",
+  "answer": "Gdzie jest Nemo",
+  "aliases": [
+   "Nemo"
+  ]
+ },
+ {
+  "id": "e050",
+  "category": "bajka",
+  "emoji": "❄️👸⛄",
+  "answer": "Kraina lodu",
+  "aliases": [
+   "Frozen"
+  ]
+ },
+ {
+  "id": "e051",
+  "category": "bajka",
+  "emoji": "👸🍎7️⃣",
+  "answer": "Królewna Śnieżka",
+  "aliases": [
+   "Śnieżka",
+   "Królewna Śnieżka i siedmiu krasnoludków",
+   "Śnieżka i siedmiu krasnoludków"
+  ]
+ },
+ {
+  "id": "e052",
+  "category": "bajka",
+  "emoji": "👠🎃🕛",
+  "answer": "Kopciuszek",
+  "aliases": []
+ },
+ {
+  "id": "e053",
+  "category": "bajka",
+  "emoji": "🧞🕌🐒",
+  "answer": "Aladyn",
+  "aliases": [
+   "Aladdin"
+  ]
+ },
+ {
+  "id": "e054",
+  "category": "bajka",
+  "emoji": "🧜‍♀️🐚🦀",
+  "answer": "Mała Syrenka",
+  "aliases": [
+   "Arielka",
+   "Syrenka"
+  ]
+ },
+ {
+  "id": "e055",
+  "category": "bajka",
+  "emoji": "🐘👂🎪",
+  "answer": "Dumbo",
+  "aliases": []
+ },
+ {
+  "id": "e056",
+  "category": "bajka",
+  "emoji": "🦌🌲👶",
+  "answer": "Bambi",
+  "aliases": []
+ },
+ {
+  "id": "e057",
+  "category": "bajka",
+  "emoji": "🤥👃🌳",
+  "answer": "Pinokio",
+  "aliases": []
+ },
+ {
+  "id": "e058",
+  "category": "bajka",
+  "emoji": "👹💚🏰",
+  "answer": "Shrek",
+  "aliases": []
+ },
+ {
+  "id": "e059",
+  "category": "bajka",
+  "emoji": "🐀👨‍🍳🇫🇷",
+  "answer": "Ratatuj",
+  "aliases": [
+   "Ratatouille"
+  ]
+ },
+ {
+  "id": "e060",
+  "category": "bajka",
+  "emoji": "🏠🎈👴",
+  "answer": "Odlot",
+  "aliases": [
+   "Up"
+  ]
+ },
+ {
+  "id": "e061",
+  "category": "bajka",
+  "emoji": "🚗⚡🏁",
+  "answer": "Auta",
+  "aliases": [
+   "Cars",
+   "Zygzak McQueen"
+  ]
+ },
+ {
+  "id": "e062",
+  "category": "bajka",
+  "emoji": "🐼🥋🍜",
+  "answer": "Kung Fu Panda",
+  "aliases": []
+ },
+ {
+  "id": "e063",
+  "category": "bajka",
+  "emoji": "🦁🦓🦒🚢",
+  "answer": "Madagaskar",
+  "aliases": []
+ },
+ {
+  "id": "e064",
+  "category": "bajka",
+  "emoji": "🐱🐭💥",
+  "answer": "Tom i Jerry",
+  "aliases": []
+ },
+ {
+  "id": "e065",
+  "category": "bajka",
+  "emoji": "🐻🍯🐷",
+  "answer": "Kubuś Puchatek",
+  "aliases": [
+   "Puchatek"
+  ]
+ },
+ {
+  "id": "e066",
+  "category": "bajka",
+  "emoji": "🍍🌊🍔",
+  "answer": "SpongeBob",
+  "aliases": [
+   "SpongeBob Kanciastoporty",
+   "Gąbka Bob"
+  ]
+ },
+ {
+  "id": "e067",
+  "category": "bajka",
+  "emoji": "🐺🐇🚬",
+  "answer": "Wilk i Zając",
+  "aliases": [
+   "Wilk i Zając nu pogodi"
+  ]
+ },
+ {
+  "id": "e068",
+  "category": "bajka",
+  "emoji": "🐝🌼👧",
+  "answer": "Pszczółka Maja",
+  "aliases": [
+   "Maja"
+  ]
+ },
+ {
+  "id": "e069",
+  "category": "bajka",
+  "emoji": "👧🔴🧺🐺",
+  "answer": "Czerwony Kapturek",
+  "aliases": []
+ },
+ {
+  "id": "e070",
+  "category": "bajka",
+  "emoji": "👸🌹👹",
+  "answer": "Piękna i Bestia",
+  "aliases": []
+ },
+ {
+  "id": "e071",
+  "category": "bajka",
+  "emoji": "👸💇🗼",
+  "answer": "Roszpunka",
+  "aliases": [
+   "Zaplątani"
+  ]
+ },
+ {
+  "id": "e072",
+  "category": "bajka",
+  "emoji": "🐷🐷🐷🐺",
+  "answer": "Trzy świnki",
+  "aliases": [
+   "Trzy małe świnki",
+   "3 świnki"
+  ]
+ },
+ {
+  "id": "e073",
+  "category": "bajka",
+  "emoji": "👦👧🍪🏠",
+  "answer": "Jaś i Małgosia",
+  "aliases": []
+ },
+ {
+  "id": "e074",
+  "category": "bajka",
+  "emoji": "🦆😢🦢",
+  "answer": "Brzydkie kaczątko",
+  "aliases": []
+ },
+ {
+  "id": "e075",
+  "category": "bajka",
+  "emoji": "🐱👢🗡️",
+  "answer": "Kot w butach",
+  "aliases": []
+ },
+ {
+  "id": "e076",
+  "category": "bajka",
+  "emoji": "👸😴💋",
+  "answer": "Śpiąca królewna",
+  "aliases": []
+ },
+ {
+  "id": "e077",
+  "category": "bajka",
+  "emoji": "🐶🐶⚪⚫",
+  "answer": "101 dalmatyńczyków",
+  "aliases": [
+   "Sto jeden dalmatyńczyków",
+   "Dalmatyńczyki"
+  ]
+ },
+ {
+  "id": "e078",
+  "category": "bajka",
+  "emoji": "👦🐻🐍🌴",
+  "answer": "Księga dżungli",
+  "aliases": []
+ },
+ {
+  "id": "e079",
+  "category": "bajka",
+  "emoji": "🤠🚀🧸",
+  "answer": "Toy Story",
+  "aliases": []
+ },
+ {
+  "id": "e080",
+  "category": "bajka",
+  "emoji": "🐿️🌰❄️",
+  "answer": "Epoka lodowcowa",
+  "aliases": []
+ },
+ {
+  "id": "e081",
+  "category": "bajka",
+  "emoji": "🍌👓💛",
+  "answer": "Minionki",
+  "aliases": []
+ },
+ {
+  "id": "e082",
+  "category": "bajka",
+  "emoji": "🧚👦🐊",
+  "answer": "Piotruś Pan",
+  "aliases": []
+ },
+ {
+  "id": "e083",
+  "category": "bajka",
+  "emoji": "⛪🔔🇫🇷",
+  "answer": "Dzwonnik z Notre Dame",
+  "aliases": []
+ },
+ {
+  "id": "e084",
+  "category": "bajka",
+  "emoji": "🐶👻🚐",
+  "answer": "Scooby-Doo",
+  "aliases": []
+ },
+ {
+  "id": "e085",
+  "category": "bajka",
+  "emoji": "👧🎩🐇☕",
+  "answer": "Alicja w Krainie Czarów",
+  "aliases": []
+ },
+ {
+  "id": "e086",
+  "category": "piosenka",
+  "emoji": "☂️🌧️🎤",
+  "answer": "Umbrella",
+  "aliases": []
+ },
+ {
+  "id": "e087",
+  "category": "piosenka",
+  "emoji": "🏨🌴🇺🇸",
+  "answer": "Hotel California",
+  "aliases": []
+ },
+ {
+  "id": "e088",
+  "category": "piosenka",
+  "emoji": "💛🚢🌊",
+  "answer": "Yellow Submarine",
+  "aliases": [
+   "Żółta łódź podwodna"
+  ]
+ },
+ {
+  "id": "e089",
+  "category": "piosenka",
+  "emoji": "💃👑🎶",
+  "answer": "Dancing Queen",
+  "aliases": []
+ },
+ {
+  "id": "e090",
+  "category": "piosenka",
+  "emoji": "🌧️👨👨",
+  "answer": "It's Raining Men",
+  "aliases": []
+ },
+ {
+  "id": "e091",
+  "category": "piosenka",
+  "emoji": "👶☝️⏰",
+  "answer": "Baby One More Time",
+  "aliases": [
+   "Baby One More"
+  ]
+ },
+ {
+  "id": "e092",
+  "category": "piosenka",
+  "emoji": "💨🌊🎸",
+  "answer": "Smoke on the Water",
+  "aliases": []
+ },
+ {
+  "id": "e093",
+  "category": "piosenka",
+  "emoji": "👁️🐯🥊",
+  "answer": "Eye of the Tiger",
+  "aliases": []
+ },
+ {
+  "id": "e094",
+  "category": "piosenka",
+  "emoji": "👱‍♀️👛💗",
+  "answer": "Barbie Girl",
+  "aliases": []
+ },
+ {
+  "id": "e095",
+  "category": "piosenka",
+  "emoji": "😀👏🎩",
+  "answer": "Happy",
+  "aliases": []
+ },
+ {
+  "id": "e096",
+  "category": "piosenka",
+  "emoji": "💋🌹🎤",
+  "answer": "Kiss from a Rose",
+  "aliases": []
+ },
+ {
+  "id": "e097",
+  "category": "piosenka",
+  "emoji": "🎄💔🎁",
+  "answer": "Last Christmas",
+  "aliases": []
+ },
+ {
+  "id": "e098",
+  "category": "piosenka",
+  "emoji": "👩💃👉🙋‍♂️",
+  "answer": "Ona tańczy dla mnie",
+  "aliases": []
+ },
+ {
+  "id": "e099",
+  "category": "piosenka",
+  "emoji": "👀💚🎶",
+  "answer": "Przez twe oczy zielone",
+  "aliases": []
+ },
+ {
+  "id": "e100",
+  "category": "piosenka",
+  "emoji": "🦁😴🌙",
+  "answer": "The Lion Sleeps Tonight",
+  "aliases": [
+   "Lion Sleeps Tonight"
+  ]
+ },
+ {
+  "id": "e101",
+  "category": "piosenka",
+  "emoji": "🚪✊☁️",
+  "answer": "Knockin' on Heaven's Door",
+  "aliases": [
+   "Knocking on Heavens Door"
+  ]
+ },
+ {
+  "id": "e102",
+  "category": "piosenka",
+  "emoji": "💜🌧️",
+  "answer": "Purple Rain",
+  "aliases": []
+ },
+ {
+  "id": "e103",
+  "category": "piosenka",
+  "emoji": "🔔🔔🎅",
+  "answer": "Jingle Bells",
+  "aliases": []
+ },
+ {
+  "id": "e104",
+  "category": "piosenka",
+  "emoji": "🌈🎪🎈",
+  "answer": "Kolorowe jarmarki",
+  "aliases": []
+ },
+ {
+  "id": "e105",
+  "category": "piosenka",
+  "emoji": "🏳️🎸",
+  "answer": "Biała flaga",
+  "aliases": []
+ },
+ {
+  "id": "e106",
+  "category": "piosenka",
+  "emoji": "🚢💨👩‍❤️‍👨",
+  "answer": "Parostatek",
+  "aliases": []
+ },
+ {
+  "id": "e107",
+  "category": "piosenka",
+  "emoji": "9️⃣9️⃣🎈",
+  "answer": "99 Luftballons",
+  "aliases": [
+   "99 Red Balloons",
+   "99 balonów",
+   "99 baloników"
+  ]
+ },
+ {
+  "id": "e108",
+  "category": "piosenka",
+  "emoji": "🌸💇🎶",
+  "answer": "Kwiaty we włosach",
+  "aliases": []
+ },
+ {
+  "id": "e109",
+  "category": "piosenka",
+  "emoji": "❄️❄️👶",
+  "answer": "Ice Ice Baby",
+  "aliases": []
+ },
+ {
+  "id": "e110",
+  "category": "piosenka",
+  "emoji": "💯🎂🎶",
+  "answer": "Sto lat",
+  "aliases": [
+   "100 lat"
+  ]
+ },
+ {
+  "id": "e111",
+  "category": "piosenka",
+  "emoji": "🤫🌃⭐",
+  "answer": "Cicha noc",
+  "aliases": []
+ },
+ {
+  "id": "e112",
+  "category": "piosenka",
+  "emoji": "👴🐻😴",
+  "answer": "Stary niedźwiedź mocno śpi",
+  "aliases": [
+   "Stary niedźwiedź"
+  ]
+ },
+ {
+  "id": "e113",
+  "category": "piosenka",
+  "emoji": "🐱🚧👀",
+  "answer": "Wlazł kotek na płotek",
+  "aliases": [
+   "Wlazł kotek"
+  ]
+ },
+ {
+  "id": "e114",
+  "category": "piosenka",
+  "emoji": "💋👧🍒",
+  "answer": "I Kissed a Girl",
+  "aliases": []
+ },
+ {
+  "id": "e115",
+  "category": "piosenka",
+  "emoji": "🎆👩‍🎤",
+  "answer": "Firework",
+  "aliases": []
+ },
+ {
+  "id": "e116",
+  "category": "piosenka",
+  "emoji": "♠️😐👩‍🎤",
+  "answer": "Poker Face",
+  "aliases": []
+ },
+ {
+  "id": "e117",
+  "category": "piosenka",
+  "emoji": "😇💃🕺",
+  "answer": "Bal wszystkich świętych",
+  "aliases": []
+ },
+ {
+  "id": "e118",
+  "category": "piosenka",
+  "emoji": "💨🔄🎸",
+  "answer": "Wind of Change",
+  "aliases": []
+ },
+ {
+  "id": "e119",
+  "category": "piosenka",
+  "emoji": "🛣️🔥😈",
+  "answer": "Highway to Hell",
+  "aliases": []
+ },
+ {
+  "id": "e120",
+  "category": "piosenka",
+  "emoji": "👙🔴🔴",
+  "answer": "Majteczki w kropeczki",
+  "aliases": []
+ },
+ {
+  "id": "e121",
+  "category": "piosenka",
+  "emoji": "🏆👬🎹",
+  "answer": "We Are the Champions",
+  "aliases": []
+ },
+ {
+  "id": "e122",
+  "category": "piosenka",
+  "emoji": "🎸🔄⏰",
+  "answer": "Rock Around the Clock",
+  "aliases": []
+ },
+ {
+  "id": "e123",
+  "category": "przysłowie",
+  "emoji": "🐦✋👍🕊️🏠",
+  "answer": "Lepszy wróbel w garści niż gołąb na dachu",
+  "aliases": [
+   "Lepszy wróbel w garści"
+  ]
+ },
+ {
+  "id": "e124",
+  "category": "przysłowie",
+  "emoji": "🍎🌳📏",
+  "answer": "Niedaleko pada jabłko od jabłoni",
+  "aliases": []
+ },
+ {
+  "id": "e125",
+  "category": "przysłowie",
+  "emoji": "🌅🛌🎁",
+  "answer": "Kto rano wstaje, temu Pan Bóg daje",
+  "aliases": [
+   "Kto rano wstaje"
+  ]
+ },
+ {
+  "id": "e126",
+  "category": "przysłowie",
+  "emoji": "🗣️❌🐺🌲",
+  "answer": "Nie wywołuj wilka z lasu",
+  "aliases": []
+ },
+ {
+  "id": "e127",
+  "category": "przysłowie",
+  "emoji": "👤🕳️🤕",
+  "answer": "Kto pod kim dołki kopie, ten sam w nie wpada",
+  "aliases": [
+   "Kto pod kim dołki kopie"
+  ]
+ },
+ {
+  "id": "e128",
+  "category": "przysłowie",
+  "emoji": "🎁🐴🦷",
+  "answer": "Darowanemu koniowi w zęby się nie zagląda",
+  "aliases": [
+   "Darowanemu koniowi nie zagląda się w zęby"
+  ]
+ },
+ {
+  "id": "e129",
+  "category": "przysłowie",
+  "emoji": "⏰👉💰",
+  "answer": "Czas to pieniądz",
+  "aliases": []
+ },
+ {
+  "id": "e130",
+  "category": "przysłowie",
+  "emoji": "🗣️🥈🤐🥇",
+  "answer": "Mowa jest srebrem, a milczenie złotem",
+  "aliases": [
+   "Milczenie jest złotem"
+  ]
+ },
+ {
+  "id": "e131",
+  "category": "przysłowie",
+  "emoji": "🐱✈️🐭🎉",
+  "answer": "Gdy kota nie ma, myszy harcują",
+  "aliases": [
+   "Myszy harcują, gdy kota nie czują"
+  ]
+ },
+ {
+  "id": "e132",
+  "category": "przysłowie",
+  "emoji": "👩‍🍳6️⃣🍽️❌",
+  "answer": "Gdzie kucharek sześć, tam nie ma co jeść",
+  "aliases": [
+   "Gdzie kucharek sześć"
+  ]
+ },
+ {
+  "id": "e133",
+  "category": "przysłowie",
+  "emoji": "👔👤❌💎",
+  "answer": "Nie szata zdobi człowieka",
+  "aliases": []
+ },
+ {
+  "id": "e134",
+  "category": "przysłowie",
+  "emoji": "👀❌❤️🙂",
+  "answer": "Czego oczy nie widzą, tego sercu nie żal",
+  "aliases": [
+   "Czego oczy nie widzą"
+  ]
+ },
+ {
+  "id": "e135",
+  "category": "przysłowie",
+  "emoji": "👏❌☀️🌇",
+  "answer": "Nie chwal dnia przed zachodem słońca",
+  "aliases": []
+ },
+ {
+  "id": "e136",
+  "category": "przysłowie",
+  "emoji": "🤥📏🦵",
+  "answer": "Kłamstwo ma krótkie nogi",
+  "aliases": []
+ },
+ {
+  "id": "e137",
+  "category": "przysłowie",
+  "emoji": "😨🔍👀",
+  "answer": "Strach ma wielkie oczy",
+  "aliases": []
+ },
+ {
+  "id": "e138",
+  "category": "przysłowie",
+  "emoji": "🐉🏰⏳",
+  "answer": "Nie od razu Kraków zbudowano",
+  "aliases": []
+ },
+ {
+  "id": "e139",
+  "category": "przysłowie",
+  "emoji": "🚪👋🏠🙏",
+  "answer": "Gość w dom, Bóg w dom",
+  "aliases": []
+ },
+ {
+  "id": "e140",
+  "category": "przysłowie",
+  "emoji": "🌲🔨🍂",
+  "answer": "Gdzie drwa rąbią, tam wióry lecą",
+  "aliases": [
+   "Gdzie drwa rąbią"
+  ]
+ },
+ {
+  "id": "e141",
+  "category": "przysłowie",
+  "emoji": "💨❌🔥",
+  "answer": "Nie ma dymu bez ognia",
+  "aliases": []
+ },
+ {
+  "id": "e142",
+  "category": "przysłowie",
+  "emoji": "🏃🐢💡",
+  "answer": "Śpiesz się powoli",
+  "aliases": [
+   "Spiesz się powoli"
+  ]
+ },
+ {
+  "id": "e143",
+  "category": "przysłowie",
+  "emoji": "🏋️🔁🏆",
+  "answer": "Trening czyni mistrza",
+  "aliases": []
+ },
+ {
+  "id": "e144",
+  "category": "przysłowie",
+  "emoji": "🌹❌🌵",
+  "answer": "Nie ma róży bez kolców",
+  "aliases": []
+ },
+ {
+  "id": "e145",
+  "category": "przysłowie",
+  "emoji": "💪❤️👻",
+  "answer": "W zdrowym ciele zdrowy duch",
+  "aliases": []
+ },
+ {
+  "id": "e146",
+  "category": "przysłowie",
+  "emoji": "🚶🐦🐦🗣️",
+  "answer": "Kiedy wejdziesz między wrony, musisz krakać jak i one",
+  "aliases": [
+   "Kiedy wejdziesz między wrony",
+   "Jeśli wejdziesz między wrony"
+  ]
+ },
+ {
+  "id": "e147",
+  "category": "przysłowie",
+  "emoji": "3️⃣🔁🎯",
+  "answer": "Do trzech razy sztuka",
+  "aliases": []
+ },
+ {
+  "id": "e148",
+  "category": "przysłowie",
+  "emoji": "⛈️➡️☀️",
+  "answer": "Po burzy zawsze wychodzi słońce",
+  "aliases": [
+   "Po każdej burzy wychodzi słońce",
+   "Po burzy słońce"
+  ]
+ },
+ {
+  "id": "e149",
+  "category": "przysłowie",
+  "emoji": "🌍👍🏠🥇",
+  "answer": "Wszędzie dobrze, ale w domu najlepiej",
+  "aliases": []
+ },
+ {
+  "id": "e150",
+  "category": "przysłowie",
+  "emoji": "🔨🔥⏰",
+  "answer": "Kuj żelazo, póki gorące",
+  "aliases": []
+ },
+ {
+  "id": "e151",
+  "category": "przysłowie",
+  "emoji": "👴🌳🚚❌",
+  "answer": "Starych drzew się nie przesadza",
+  "aliases": []
+ },
+ {
+  "id": "e152",
+  "category": "przysłowie",
+  "emoji": "💰❌😊",
+  "answer": "Pieniądze szczęścia nie dają",
+  "aliases": []
+ },
+ {
+  "id": "e153",
+  "category": "przysłowie",
+  "emoji": "❤️🙈",
+  "answer": "Miłość jest ślepa",
+  "aliases": []
+ },
+ {
+  "id": "e154",
+  "category": "przysłowie",
+  "emoji": "🌾➕🌾⚖️",
+  "answer": "Ziarnko do ziarnka, a zbierze się miarka",
+  "aliases": [
+   "Ziarnko do ziarnka"
+  ]
+ },
+ {
+  "id": "e155",
+  "category": "przysłowie",
+  "emoji": "👷❌🍩",
+  "answer": "Bez pracy nie ma kołaczy",
+  "aliases": []
+ },
+ {
+  "id": "e156",
+  "category": "miejsce",
+  "emoji": "🗼🥐🎨",
+  "answer": "Paryż",
+  "aliases": []
+ },
+ {
+  "id": "e157",
+  "category": "miejsce",
+  "emoji": "🍕🏛️⛪",
+  "answer": "Rzym",
+  "aliases": [
+   "Watykan"
+  ]
+ },
+ {
+  "id": "e158",
+  "category": "miejsce",
+  "emoji": "🗽🍎🚕",
+  "answer": "Nowy Jork",
+  "aliases": [
+   "New York"
+  ]
+ },
+ {
+  "id": "e159",
+  "category": "miejsce",
+  "emoji": "🐉🏰🥨",
+  "answer": "Kraków",
+  "aliases": []
+ },
+ {
+  "id": "e160",
+  "category": "miejsce",
+  "emoji": "🧜‍♀️⚔️🏙️",
+  "answer": "Warszawa",
+  "aliases": []
+ },
+ {
+  "id": "e161",
+  "category": "miejsce",
+  "emoji": "🎡👑☕",
+  "answer": "Londyn",
+  "aliases": []
+ },
+ {
+  "id": "e162",
+  "category": "miejsce",
+  "emoji": "🚣🎭💑",
+  "answer": "Wenecja",
+  "aliases": []
+ },
+ {
+  "id": "e163",
+  "category": "miejsce",
+  "emoji": "🎰🌵🌃",
+  "answer": "Las Vegas",
+  "aliases": [
+   "Vegas"
+  ]
+ },
+ {
+  "id": "e164",
+  "category": "miejsce",
+  "emoji": "🎬⭐🌴",
+  "answer": "Hollywood",
+  "aliases": [
+   "Los Angeles"
+  ]
+ },
+ {
+  "id": "e165",
+  "category": "miejsce",
+  "emoji": "🐫🏜️🔺",
+  "answer": "Egipt",
+  "aliases": [
+   "Piramidy",
+   "Giza"
+  ]
+ },
+ {
+  "id": "e166",
+  "category": "miejsce",
+  "emoji": "🦘🏖️🐨",
+  "answer": "Australia",
+  "aliases": []
+ },
+ {
+  "id": "e167",
+  "category": "miejsce",
+  "emoji": "🍣🗻🌸",
+  "answer": "Japonia",
+  "aliases": [
+   "Tokio"
+  ]
+ },
+ {
+  "id": "e168",
+  "category": "miejsce",
+  "emoji": "🍫⌚🏔️",
+  "answer": "Szwajcaria",
+  "aliases": []
+ },
+ {
+  "id": "e169",
+  "category": "miejsce",
+  "emoji": "🌷🚲🧀",
+  "answer": "Holandia",
+  "aliases": [
+   "Niderlandy",
+   "Amsterdam"
+  ]
+ },
+ {
+  "id": "e171",
+  "category": "miejsce",
+  "emoji": "💃🐂🍷",
+  "answer": "Hiszpania",
+  "aliases": []
+ },
+ {
+  "id": "e172",
+  "category": "miejsce",
+  "emoji": "⚽🏖️🦜",
+  "answer": "Brazylia",
+  "aliases": [
+   "Rio de Janeiro",
+   "Rio"
+  ]
+ },
+ {
+  "id": "e173",
+  "category": "miejsce",
+  "emoji": "🗿🌊🏝️",
+  "answer": "Wyspa Wielkanocna",
+  "aliases": []
+ },
+ {
+  "id": "e174",
+  "category": "miejsce",
+  "emoji": "🐼🏯🥢",
+  "answer": "Chiny",
+  "aliases": []
+ },
+ {
+  "id": "e175",
+  "category": "miejsce",
+  "emoji": "🍁🏒🐻",
+  "answer": "Kanada",
+  "aliases": []
+ },
+ {
+  "id": "e176",
+  "category": "miejsce",
+  "emoji": "🔭🍪🏰",
+  "answer": "Toruń",
+  "aliases": []
+ },
+ {
+  "id": "e177",
+  "category": "miejsce",
+  "emoji": "⛷️🏔️🧀",
+  "answer": "Zakopane",
+  "aliases": [
+   "Tatry"
+  ]
+ },
+ {
+  "id": "e178",
+  "category": "miejsce",
+  "emoji": "🧂⛏️🇵🇱",
+  "answer": "Wieliczka",
+  "aliases": [
+   "Kopalnia soli",
+   "Kopalnia soli w Wieliczce"
+  ]
+ },
+ {
+  "id": "e179",
+  "category": "miejsce",
+  "emoji": "🏛️🏝️🐙",
+  "answer": "Grecja",
+  "aliases": []
+ },
+ {
+  "id": "e180",
+  "category": "miejsce",
+  "emoji": "☘️🍺🌈",
+  "answer": "Irlandia",
+  "aliases": [
+   "Dublin"
+  ]
+ },
+ {
+  "id": "e181",
+  "category": "miejsce",
+  "emoji": "🌮🌵💀",
+  "answer": "Meksyk",
+  "aliases": []
+ },
+ {
+  "id": "e182",
+  "category": "miejsce",
+  "emoji": "🐘🕌🍛",
+  "answer": "Indie",
+  "aliases": []
+ },
+ {
+  "id": "e184",
+  "category": "miejsce",
+  "emoji": "🌺🏄🌋",
+  "answer": "Hawaje",
+  "aliases": []
+ },
+ {
+  "id": "e185",
+  "category": "film",
+  "emoji": "🧙‍♂️💍🌋",
+  "answer": "Hobbit",
+  "aliases": []
+ },
+ {
+  "id": "e186",
+  "category": "film",
+  "emoji": "🦖🦕🏝️🔬",
+  "answer": "Jurassic World",
+  "aliases": []
+ },
+ {
+  "id": "e187",
+  "category": "film",
+  "emoji": "🚀🌌⏳🌽",
+  "answer": "Interstellar",
+  "aliases": []
+ },
+ {
+  "id": "e188",
+  "category": "film",
+  "emoji": "💭🌀🏙️🔝",
+  "answer": "Incepcja",
+  "aliases": []
+ },
+ {
+  "id": "e189",
+  "category": "film",
+  "emoji": "🤖🌱❤️🗑️",
+  "answer": "WALL-E",
+  "aliases": [
+   "wall e",
+   "walle"
+  ]
+ },
+ {
+  "id": "e190",
+  "category": "film",
+  "emoji": "🐠🔎👩🏻",
+  "answer": "Gdzie jest Dory",
+  "aliases": [
+   "dory"
+  ]
+ },
+ {
+  "id": "e191",
+  "category": "film",
+  "emoji": "🔨⚡👱‍♂️",
+  "answer": "Thor",
+  "aliases": []
+ },
+ {
+  "id": "e192",
+  "category": "film",
+  "emoji": "🦇🃏🌃",
+  "answer": "Mroczny Rycerz",
+  "aliases": [
+   "mroczny rycerz powraca"
+  ]
+ },
+ {
+  "id": "e193",
+  "category": "film",
+  "emoji": "👽🛸🌎🇺🇸🎆",
+  "answer": "Dzień Niepodległości",
+  "aliases": []
+ },
+ {
+  "id": "e194",
+  "category": "film",
+  "emoji": "🍫🏭🎩🔑",
+  "answer": "Charlie i fabryka czekolady",
+  "aliases": [
+   "fabryka czekolady"
+  ]
+ },
+ {
+  "id": "e195",
+  "category": "film",
+  "emoji": "🏃‍♂️🌧️🎤☂️",
+  "answer": "Deszczowa piosenka",
+  "aliases": []
+ },
+ {
+  "id": "e196",
+  "category": "film",
+  "emoji": "🍝🐶🐶❤️",
+  "answer": "Zakochany kundel",
+  "aliases": []
+ },
+ {
+  "id": "e197",
+  "category": "film",
+  "emoji": "🎮👊🍄",
+  "answer": "Super Mario Bros",
+  "aliases": [
+   "super mario",
+   "mario bros"
+  ]
+ },
+ {
+  "id": "e198",
+  "category": "film",
+  "emoji": "💇‍♂️✂️🏚️🎅",
+  "answer": "Edward Nożycoręki",
+  "aliases": [
+   "nożycoręki"
+  ]
+ },
+ {
+  "id": "e199",
+  "category": "film",
+  "emoji": "🧛‍♂️🏰🏨",
+  "answer": "Hotel Transylwania",
+  "aliases": []
+ },
+ {
+  "id": "e200",
+  "category": "film",
+  "emoji": "👩🏼‍🦰🏹🐻",
+  "answer": "Merida waleczna",
+  "aliases": [
+   "merida"
+  ]
+ },
+ {
+  "id": "e201",
+  "category": "film",
+  "emoji": "🥷🐢🍕",
+  "answer": "Wojownicze żółwie ninja",
+  "aliases": [
+   "żółwie ninja"
+  ]
+ },
+ {
+  "id": "e202",
+  "category": "film",
+  "emoji": "👨‍👩‍👧‍👦🦸🦸‍♀️",
+  "answer": "Iniemamocni",
+  "aliases": []
+ },
+ {
+  "id": "e203",
+  "category": "film",
+  "emoji": "💀🎸🌼🇲🇽",
+  "answer": "Coco",
+  "aliases": []
+ },
+ {
+  "id": "e204",
+  "category": "film",
+  "emoji": "🧠😃😢😡",
+  "answer": "W głowie się nie mieści",
+  "aliases": [
+   "inside out"
+  ]
+ },
+ {
+  "id": "e205",
+  "category": "film",
+  "emoji": "🐉🧑🏻🐲🛡️",
+  "answer": "Jak wytresować smoka",
+  "aliases": [
+   "smok"
+  ]
+ },
+ {
+  "id": "e206",
+  "category": "film",
+  "emoji": "🦊🐰🚔",
+  "answer": "Zwierzogród",
+  "aliases": [
+   "zootopia"
+  ]
+ },
+ {
+  "id": "e207",
+  "category": "film",
+  "emoji": "🧙‍♀️👠🌪️🦁",
+  "answer": "Czarnoksiężnik z Oz",
+  "aliases": [
+   "czarnoksiężnik z krainy oz"
+  ]
+ },
+ {
+  "id": "e208",
+  "category": "film",
+  "emoji": "🌊🌀🏝️🚣🏽‍♀️",
+  "answer": "Vaiana",
+  "aliases": [
+   "moana"
+  ]
+ },
+ {
+  "id": "e209",
+  "category": "film",
+  "emoji": "🧑‍🎤🎤👑👑🎸",
+  "answer": "Bohemian Rhapsody",
+  "aliases": []
+ },
+ {
+  "id": "e210",
+  "category": "film",
+  "emoji": "💰🐺🏦📈",
+  "answer": "Wilk z Wall Street",
+  "aliases": []
+ },
+ {
+  "id": "e211",
+  "category": "film",
+  "emoji": "🃏🎩🐇✨",
+  "answer": "Iluzja",
+  "aliases": []
+ },
+ {
+  "id": "e212",
+  "category": "film",
+  "emoji": "🐯🚣‍♂️🌊",
+  "answer": "Życie Pi",
+  "aliases": []
+ },
+ {
+  "id": "e213",
+  "category": "film",
+  "emoji": "👩🏻‍🎤🦄🌈🎀",
+  "answer": "Barbie",
+  "aliases": []
+ },
+ {
+  "id": "e214",
+  "category": "film",
+  "emoji": "💣🧨⏱️👨🏻‍🦰",
+  "answer": "Szklana pułapka",
+  "aliases": []
+ },
+ {
+  "id": "e215",
+  "category": "bajka",
+  "emoji": "🐻🎩🔴",
+  "answer": "Miś Uszatek",
+  "aliases": [
+   "uszatek"
+  ]
+ },
+ {
+  "id": "e216",
+  "category": "bajka",
+  "emoji": "🐐🎩📚🧑‍🌾",
+  "answer": "Koziołek Matołek",
+  "aliases": [
+   "matołek"
+  ]
+ },
+ {
+  "id": "e217",
+  "category": "bajka",
+  "emoji": "👦🏻👦🏽🌍🚀",
+  "answer": "Bolek i Lolek",
+  "aliases": []
+ },
+ {
+  "id": "e218",
+  "category": "bajka",
+  "emoji": "🐶🚒🚓🐾",
+  "answer": "Psi patrol",
+  "aliases": []
+ },
+ {
+  "id": "e219",
+  "category": "bajka",
+  "emoji": "🐷🐷👨‍👩‍👧🌧️",
+  "answer": "Świnka Peppa",
+  "aliases": [
+   "peppa"
+  ]
+ },
+ {
+  "id": "e220",
+  "category": "bajka",
+  "emoji": "🐭🎩🏰⭐",
+  "answer": "Myszka Miki",
+  "aliases": [
+   "miki"
+  ]
+ },
+ {
+  "id": "e221",
+  "category": "bajka",
+  "emoji": "🦆💰🎩🏦",
+  "answer": "Sknerus McKwacz",
+  "aliases": [
+   "sknerus"
+  ]
+ },
+ {
+  "id": "e222",
+  "category": "bajka",
+  "emoji": "🐞🐱‍👤🗼",
+  "answer": "Biedronka i Czarny Kot",
+  "aliases": [
+   "miraculous"
+  ]
+ },
+ {
+  "id": "e223",
+  "category": "bajka",
+  "emoji": "🦊🍇🍇",
+  "answer": "Lis i winogrona",
+  "aliases": []
+ },
+ {
+  "id": "e224",
+  "category": "bajka",
+  "emoji": "🐢🐇🏁",
+  "answer": "Żółw i zając",
+  "aliases": [
+   "zając i żółw"
+  ]
+ },
+ {
+  "id": "e225",
+  "category": "bajka",
+  "emoji": "🐜🦗❄️",
+  "answer": "Konik polny i mrówka",
+  "aliases": [
+   "mrówka i konik polny"
+  ]
+ },
+ {
+  "id": "e226",
+  "category": "bajka",
+  "emoji": "👸🏻🟢🛏️🛏️",
+  "answer": "Księżniczka na ziarnku grochu",
+  "aliases": []
+ },
+ {
+  "id": "e227",
+  "category": "bajka",
+  "emoji": "🧵🧔🏻👑🌾",
+  "answer": "Rumpelsztyk",
+  "aliases": [
+   "rumpelsztyki"
+  ]
+ },
+ {
+  "id": "e228",
+  "category": "bajka",
+  "emoji": "🐸👑💋",
+  "answer": "Żabi król",
+  "aliases": [
+   "żabi książę"
+  ]
+ },
+ {
+  "id": "e229",
+  "category": "bajka",
+  "emoji": "❄️👸🏻💎🦌",
+  "answer": "Królowa Śniegu",
+  "aliases": []
+ },
+ {
+  "id": "e230",
+  "category": "bajka",
+  "emoji": "👧🏼🔥❄️🕯️",
+  "answer": "Dziewczynka z zapałkami",
+  "aliases": []
+ },
+ {
+  "id": "e231",
+  "category": "bajka",
+  "emoji": "🎺🐀🐀🏘️",
+  "answer": "Szczurołap z Hameln",
+  "aliases": [
+   "flecista z hameln"
+  ]
+ },
+ {
+  "id": "e232",
+  "category": "bajka",
+  "emoji": "🌱🐄🏰☁️",
+  "answer": "Jaś i magiczna fasola",
+  "aliases": [
+   "magiczna fasola"
+  ]
+ },
+ {
+  "id": "e233",
+  "category": "bajka",
+  "emoji": "👴🏻🐟💰",
+  "answer": "Złota rybka",
+  "aliases": [
+   "o rybaku i złotej rybce"
+  ]
+ },
+ {
+  "id": "e234",
+  "category": "bajka",
+  "emoji": "🐺🐐🐐🐐",
+  "answer": "Wilk i siedem koźlątek",
+  "aliases": [
+   "siedem koźlątek"
+  ]
+ },
+ {
+  "id": "e235",
+  "category": "bajka",
+  "emoji": "🐻🥣🛏️👱🏼‍♀️",
+  "answer": "Złotowłosa i trzy misie",
+  "aliases": [
+   "złotowłosa",
+   "trzy misie"
+  ]
+ },
+ {
+  "id": "e236",
+  "category": "bajka",
+  "emoji": "🚂🔵😊",
+  "answer": "Tomek i przyjaciele",
+  "aliases": [
+   "ciuchcia tomek"
+  ]
+ },
+ {
+  "id": "e237",
+  "category": "bajka",
+  "emoji": "👨🏻‍🦰🔧🐵",
+  "answer": "Reksio",
+  "aliases": []
+ },
+ {
+  "id": "e238",
+  "category": "bajka",
+  "emoji": "🦄🌈💖🐴",
+  "answer": "Kucyki Pony",
+  "aliases": [
+   "my little pony"
+  ]
+ },
+ {
+  "id": "e239",
+  "category": "piosenka",
+  "emoji": "💃🕺🦆",
+  "answer": "Kaczuszki",
+  "aliases": [
+   "taniec kaczuszek"
+  ]
+ },
+ {
+  "id": "e240",
+  "category": "piosenka",
+  "emoji": "🎄💝🎤🎶",
+  "answer": "All I Want for Christmas Is You",
+  "aliases": [
+   "all i want for christmas"
+  ]
+ },
+ {
+  "id": "e241",
+  "category": "piosenka",
+  "emoji": "🕺🌃🕛💓",
+  "answer": "Stayin' Alive",
+  "aliases": [
+   "stayin alive"
+  ]
+ },
+ {
+  "id": "e243",
+  "category": "piosenka",
+  "emoji": "🏃‍♂️⛰️🏔️",
+  "answer": "Ain't No Mountain High Enough",
+  "aliases": [
+   "aint no mountain high enough"
+  ]
+ },
+ {
+  "id": "e244",
+  "category": "piosenka",
+  "emoji": "😊👏🎶☀️",
+  "answer": "Don't Worry Be Happy",
+  "aliases": [
+   "dont worry be happy"
+  ]
+ },
+ {
+  "id": "e245",
+  "category": "piosenka",
+  "emoji": "🌞☀️🎶🎸",
+  "answer": "Here Comes the Sun",
+  "aliases": []
+ },
+ {
+  "id": "e246",
+  "category": "piosenka",
+  "emoji": "💎💍👩🏼",
+  "answer": "Diamonds Are a Girl's Best Friend",
+  "aliases": [
+   "diamonds are a girls best friend"
+  ]
+ },
+ {
+  "id": "e247",
+  "category": "piosenka",
+  "emoji": "🔥🌧️🎤",
+  "answer": "Set Fire to the Rain",
+  "aliases": []
+ },
+ {
+  "id": "e248",
+  "category": "piosenka",
+  "emoji": "🎅🎶🔔⛄",
+  "answer": "Let It Snow",
+  "aliases": []
+ },
+ {
+  "id": "e249",
+  "category": "piosenka",
+  "emoji": "🌉🌊🎶😢",
+  "answer": "Bridge Over Troubled Water",
+  "aliases": []
+ },
+ {
+  "id": "e250",
+  "category": "piosenka",
+  "emoji": "🎹🧔🏻‍♂️🕊️💭",
+  "answer": "Imagine",
+  "aliases": []
+ },
+ {
+  "id": "e251",
+  "category": "piosenka",
+  "emoji": "💙💛🇺🇦🎶",
+  "answer": "Stefania",
+  "aliases": []
+ },
+ {
+  "id": "e252",
+  "category": "piosenka",
+  "emoji": "🦊🔊❓",
+  "answer": "What Does the Fox Say",
+  "aliases": [
+   "the fox"
+  ]
+ },
+ {
+  "id": "e253",
+  "category": "piosenka",
+  "emoji": "🕴️💃🇰🇷🐴",
+  "answer": "Gangnam Style",
+  "aliases": []
+ },
+ {
+  "id": "e255",
+  "category": "przysłowie",
+  "emoji": "🐟🍺🥃🗣️",
+  "answer": "Ryba lubi pływać",
+  "aliases": []
+ },
+ {
+  "id": "e256",
+  "category": "przysłowie",
+  "emoji": "🦆🌊🦆",
+  "answer": "Jak kaczka w wodzie",
+  "aliases": []
+ },
+ {
+  "id": "e257",
+  "category": "przysłowie",
+  "emoji": "🤫💧🌊🏞️",
+  "answer": "Cicha woda brzegi rwie",
+  "aliases": []
+ },
+ {
+  "id": "e258",
+  "category": "przysłowie",
+  "emoji": "📖🙈",
+  "answer": "Nie oceniaj książki po okładce",
+  "aliases": []
+ },
+ {
+  "id": "e259",
+  "category": "przysłowie",
+  "emoji": "🍎📅👨‍⚕️🚫",
+  "answer": "Jedno jabłko dziennie trzyma lekarza z daleka",
+  "aliases": [
+   "jabłko dziennie"
+  ]
+ },
+ {
+  "id": "e260",
+  "category": "przysłowie",
+  "emoji": "🌳🌳🌳🙈🌲",
+  "answer": "Nie widzieć lasu spoza drzew",
+  "aliases": []
+ },
+ {
+  "id": "e261",
+  "category": "przysłowie",
+  "emoji": "🐘🏺💥",
+  "answer": "Jak słoń w składzie porcelany",
+  "aliases": []
+ },
+ {
+  "id": "e262",
+  "category": "przysłowie",
+  "emoji": "☔🔜🌂",
+  "answer": "Przezorny zawsze ubezpieczony",
+  "aliases": []
+ },
+ {
+  "id": "e263",
+  "category": "przysłowie",
+  "emoji": "💤🦁🐾",
+  "answer": "Nie budź śpiącego lwa",
+  "aliases": []
+ },
+ {
+  "id": "e264",
+  "category": "przysłowie",
+  "emoji": "🐱🐶⚔️",
+  "answer": "Żyć jak pies z kotem",
+  "aliases": [
+   "jak pies z kotem"
+  ]
+ },
+ {
+  "id": "e265",
+  "category": "miejsce",
+  "emoji": "🍕🗼↘️",
+  "answer": "Piza",
+  "aliases": []
+ },
+ {
+  "id": "e266",
+  "category": "miejsce",
+  "emoji": "🏔️🎿🧀🍫",
+  "answer": "Alpy",
+  "aliases": []
+ },
+ {
+  "id": "e267",
+  "category": "miejsce",
+  "emoji": "🎡🌉🔴🌫️",
+  "answer": "San Francisco",
+  "aliases": []
+ },
+ {
+  "id": "e268",
+  "category": "miejsce",
+  "emoji": "🕌🐪🏜️☀️",
+  "answer": "Dubaj",
+  "aliases": []
+ },
+ {
+  "id": "e269",
+  "category": "miejsce",
+  "emoji": "🌋🏝️🌺🌴",
+  "answer": "Bali",
+  "aliases": []
+ },
+ {
+  "id": "e270",
+  "category": "miejsce",
+  "emoji": "🐨🦘🏄‍♂️🏙️🌉",
+  "answer": "Sydney",
+  "aliases": []
+ },
+ {
+  "id": "e271",
+  "category": "miejsce",
+  "emoji": "🍺🥨🎡👘",
+  "answer": "Monachium",
+  "aliases": [
+   "oktoberfest"
+  ]
+ },
+ {
+  "id": "e272",
+  "category": "miejsce",
+  "emoji": "⛪🏖️💃",
+  "answer": "Barcelona",
+  "aliases": []
+ },
+ {
+  "id": "e273",
+  "category": "miejsce",
+  "emoji": "🍷🏰🧀🥖",
+  "answer": "Francja",
+  "aliases": []
+ },
+ {
+  "id": "e274",
+  "category": "miejsce",
+  "emoji": "🍝🛵🏛️",
+  "answer": "Włochy",
+  "aliases": []
+ },
+ {
+  "id": "e275",
+  "category": "miejsce",
+  "emoji": "🏰🚤🌊🎭",
+  "answer": "Gdańsk",
+  "aliases": []
+ },
+ {
+  "id": "e277",
+  "category": "miejsce",
+  "emoji": "🌊⛵☀️🍦🇵🇱",
+  "answer": "Sopot",
+  "aliases": []
+ },
+ {
+  "id": "e278",
+  "category": "miejsce",
+  "emoji": "🏰🐉👑🇵🇱",
+  "answer": "Wawel",
+  "aliases": []
+ },
+ {
+  "id": "e279",
+  "category": "miejsce",
+  "emoji": "🦬🌲🇵🇱",
+  "answer": "Puszcza Białowieska",
+  "aliases": [
+   "białowieża"
+  ]
+ },
+ {
+  "id": "e280",
+  "category": "miejsce",
+  "emoji": "🧙‍♀️🧹🏔️",
+  "answer": "Łysa Góra",
+  "aliases": []
+ },
+ {
+  "id": "e281",
+  "category": "miejsce",
+  "emoji": "🐻‍❄️🧊🌌",
+  "answer": "Arktyka",
+  "aliases": [
+   "biegun północny"
+  ]
+ },
+ {
+  "id": "e282",
+  "category": "miejsce",
+  "emoji": "🐧🧊🌐",
+  "answer": "Antarktyda",
+  "aliases": []
+ },
+ {
+  "id": "e283",
+  "category": "miejsce",
+  "emoji": "🎰🌊🛥️👑",
+  "answer": "Monako",
+  "aliases": [
+   "monte carlo"
+  ]
+ },
+ {
+  "id": "e285",
+  "category": "miejsce",
+  "emoji": "🍺🏰🌉🇨🇿",
+  "answer": "Praga",
+  "aliases": []
+ },
+ {
+  "id": "e286",
+  "category": "miejsce",
+  "emoji": "🎻🎡🍰☕",
+  "answer": "Wiedeń",
+  "aliases": []
+ },
+ {
+  "id": "e287",
+  "category": "miejsce",
+  "emoji": "🕌🍢🐈🌉",
+  "answer": "Stambuł",
+  "aliases": []
+ },
+ {
+  "id": "e288",
+  "category": "miejsce",
+  "emoji": "🏞️🌊🍁💧",
+  "answer": "Niagara",
+  "aliases": [
+   "wodospad niagara"
+  ]
+ },
+ {
+  "id": "e289",
+  "category": "miejsce",
+  "emoji": "🗿🗿🗿🏝️",
+  "answer": "Rapa Nui",
+  "aliases": []
+ },
+ {
+  "id": "e290",
+  "category": "miejsce",
+  "emoji": "💂‍♂️🎡☕👑",
+  "answer": "Wielka Brytania",
+  "aliases": [
+   "anglia"
+  ]
+ },
+ {
+  "id": "e291",
+  "category": "miejsce",
+  "emoji": "🏔️⛰️🧗‍♂️🧊",
+  "answer": "Mount Everest",
+  "aliases": [
+   "everest"
+  ]
+ },
+ {
+  "id": "e293",
+  "category": "miejsce",
+  "emoji": "🌊🧜‍♀️🏰🇩🇰",
+  "answer": "Kopenhaga",
+  "aliases": []
+ },
+ {
+  "id": "e295",
+  "category": "film",
+  "emoji": "🧔🏻‍♂️🏝️🏐",
+  "answer": "Rozbitek",
+  "aliases": []
+ },
+ {
+  "id": "e296",
+  "category": "film",
+  "emoji": "🐋🚢⚓👨🏻‍🦳",
+  "answer": "Moby Dick",
+  "aliases": []
+ },
+ {
+  "id": "e297",
+  "category": "film",
+  "emoji": "🎅🦌🛷🎄",
+  "answer": "Grinch",
+  "aliases": []
+ },
+ {
+  "id": "e298",
+  "category": "film",
+  "emoji": "🦈🌪️🌊",
+  "answer": "Rekinado",
+  "aliases": [
+   "sharknado"
+  ]
+ },
+ {
+  "id": "e299",
+  "category": "film",
+  "emoji": "🧛‍♀️🌘🐺❤️",
+  "answer": "Zmierzch",
+  "aliases": []
+ },
+ {
+  "id": "e300",
+  "category": "film",
+  "emoji": "🐉🔥👑🗡️❄️",
+  "answer": "Gra o tron",
+  "aliases": []
+ },
+ {
+  "id": "e301",
+  "category": "film",
+  "emoji": "👑💂‍♀️🎤🇬🇧",
+  "answer": "Jak zostać królem",
+  "aliases": []
+ },
+ {
+  "id": "e302",
+  "category": "film",
+  "emoji": "🎹🎶🌃⭐",
+  "answer": "La La Land",
+  "aliases": []
+ },
+ {
+  "id": "e303",
+  "category": "film",
+  "emoji": "🚀👨‍🚀🌑🌍",
+  "answer": "Grawitacja",
+  "aliases": []
+ },
+ {
+  "id": "e304",
+  "category": "piosenka",
+  "emoji": "💃🦵🇬🇷",
+  "answer": "Zorba",
+  "aliases": []
+ },
+ {
+  "id": "e305",
+  "category": "piosenka",
+  "emoji": "🎄🎁⛄🇵🇱",
+  "answer": "Jest taki dzień",
+  "aliases": []
+ },
+ {
+  "id": "e306",
+  "category": "piosenka",
+  "emoji": "🧱🏫👦👧",
+  "answer": "Another Brick in the Wall",
+  "aliases": []
+ },
+ {
+  "id": "e307",
+  "category": "piosenka",
+  "emoji": "🎶👏💃🕺🕺",
+  "answer": "Macarena",
+  "aliases": []
+ },
+ {
+  "id": "e308",
+  "category": "piosenka",
+  "emoji": "💤🦅🌹",
+  "answer": "Hej sokoły",
+  "aliases": [
+   "sokoły"
+  ]
+ }
 ]

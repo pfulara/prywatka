@@ -1,7 +1,7 @@
 import type { ClientToServer, PlayerState, ServerToClient } from "@imprezownia/shared";
 import { expect, test, type Page } from "@playwright/test";
 import { io, type Socket } from "socket.io-client";
-import { table, toRanking } from "./stol";
+import { botJoin, table, toRanking } from "./stol";
 
 const NAMES = ["Ola", "Kuba", "Grzegorz", "Żółw Łukasz"];
 
@@ -143,7 +143,7 @@ test("Gry drużynowe mieszczą 16 osób", async ({ page, browser }) => {
       if (view?.game === "ankiety" && view.phase !== "reveal" && view.activeId === me)
         bot.emit("action", { type: "answer", step: view.step, text: "bardzo długa i błędna odpowiedź numer 40" }, () => {});
     });
-    expect((await bot.emitWithAck("player:join", { code, name: `Długa ksywka${i}`, avatar: "radio" })).ok).toBe(true);
+    expect((await botJoin(bot, code, `Długa ksywka${i}`)).ok).toBe(true);
     bots.push(bot);
   }
   const skip = page.getByRole("button", { name: "Pomiń" });

@@ -2,12 +2,29 @@ import { z } from "zod";
 import { formatNumber } from "./naoko";
 import { plural } from "./text";
 
-export const REFLEKS_IDS = ["zielone", "piec", "mlocka", "pokolei", "kolor", "intruz"] as const;
+export const REFLEKS_IDS = [
+  "zielone",
+  "piec",
+  "mlocka",
+  "pokolei",
+  "kolor",
+  "intruz",
+  "strzalki",
+  "rachunek",
+  "gwiazdki",
+] as const;
 export type RefleksId = (typeof REFLEKS_IDS)[number];
 
 export const TARGET_MS = 5000;
 export const TAP_MS = 8000;
 export const STROOP_MS = 10_000;
+export const ARROW_MS = 10_000;
+export const MATH_MS = 15_000;
+/** Co ile ms zmienia się obrazek w „Łap gwiazdki” i ile ich jest. */
+export const STAR_STEP_MS = 650;
+export const STARS = 18;
+/** Tyle konkurencji z puli gra się w jednej rozgrywce. */
+export const REFLEKS_ROUNDS = 6;
 
 interface Event {
   name: string;
@@ -54,6 +71,24 @@ export const REFLEKS: Record<RefleksId, Event> = {
     limit: 30_000,
     range: [500, 90_000],
   },
+  strzalki: {
+    name: "Strzałki",
+    rule: "Wskaż, w którą stronę leci strzałka. Uwaga na czerwone: te pokazują na odwrót!",
+    limit: 13_000,
+    range: [-100, 100],
+  },
+  rachunek: {
+    name: "Szybka matma",
+    rule: "Licz w pamięci i wybierz dobry wynik. Pomyłka to minus jeden.",
+    limit: 18_000,
+    range: [-80, 80],
+  },
+  gwiazdki: {
+    name: "Łap gwiazdki",
+    rule: "Dotknij, gdy pojawi się gwiazdka. Bomba to minus jeden!",
+    limit: STAR_STEP_MS * STARS + 3_000,
+    range: [-STARS, STARS],
+  },
 };
 
 export const formatSeconds = (ms: number, digits = 2) =>
@@ -61,7 +96,7 @@ export const formatSeconds = (ms: number, digits = 2) =>
 export function formatResult(event: RefleksId, value: number | null): string {
   if (value === null) return "falstart";
   if (event === "mlocka") return plural(value, "klik", "kliki", "klików");
-  if (event === "kolor") return formatNumber(value);
+  if (event === "kolor" || event === "strzalki" || event === "rachunek" || event === "gwiazdki") return formatNumber(value);
   return formatSeconds(value, event === "zielone" ? 3 : 2);
 }
 
@@ -82,6 +117,12 @@ export interface RefleksBoard {
   words: { word: number; ink: number }[];
   /** Numery postaci i pole intruza. */
   crowds: { base: number; odd: number; at: number }[];
+  /** Kierunek strzałki (0 góra, 1 prawo, 2 dół, 3 lewo); `flip` to strzałka czerwona, wskazująca na odwrót. */
+  arrows: { dir: number; flip: boolean }[];
+  /** Działania z czterema odpowiedziami; `answer` to numer dobrej. */
+  sums: { text: string; options: number[]; answer: number }[];
+  /** Kolejne obrazki: true to gwiazdka, false bomba. */
+  stars: boolean[];
 }
 
 interface RefleksCommon {

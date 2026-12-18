@@ -1,5 +1,16 @@
 "use client";
-import { AVATARS, formatSeconds, STROOP_MS, TAP_MS, TARGET_MS, type RefleksBoard, type RefleksId } from "@imprezownia/shared";
+import {
+  ARROW_MS,
+  AVATARS,
+  formatSeconds,
+  MATH_MS,
+  STAR_STEP_MS,
+  STROOP_MS,
+  TAP_MS,
+  TARGET_MS,
+  type RefleksBoard,
+  type RefleksId,
+} from "@imprezownia/shared";
 import { useEffect, useRef, useState, type ComponentType } from "react";
 import { Avatar } from "@/components/Avatar";
 import { Shape } from "@/components/ui";
@@ -155,15 +166,7 @@ const INKS = [
 
 function Kolor({ board, done }: EventProps) {
   const [at, setAt] = useState(0);
-  const [score, setScore] = useState(0);
-  const latest = useRef({ score, done });
-  useEffect(() => {
-    latest.current = { score, done };
-  });
-  useEffect(() => {
-    const t = setTimeout(() => latest.current.done(latest.current.score), STROOP_MS);
-    return () => clearTimeout(t);
-  }, []);
+  const [score, setScore] = useScoreTimer(STROOP_MS, done);
   const { word, ink } = board.words[at % board.words.length]!;
   return (
     <>
@@ -228,6 +231,137 @@ function Intruz({ board, done }: EventProps) {
   );
 }
 
+/** Wynik liczony na bieżąco i wysyłany po `ms`, nawet gdy ktoś przestał stukać. */
+function useScoreTimer(ms: number, done: EventProps["done"]) {
+  const [score, setScore] = useState(0);
+  const latest = useRef({ score, done });
+  useEffect(() => {
+    latest.current = { score, done };
+  });
+  useEffect(() => {
+    const t = setTimeout(() => latest.current.done(latest.current.score), ms);
+    return () => clearTimeout(t);
+  }, [ms]);
+  return [score, setScore] as const;
+}
+
+const DIRS = ["w górę", "w prawo", "w dół", "w lewo"];
+
+function Arrow({ dir, className }: { dir: number; className?: string }) {
+  return (
+    <svg viewBox="0 0 24 24" aria-hidden className={className} style={{ transform: `rotate(${dir * 90}deg)` }}>
+      <path d="M12 3 4 12h5v9h6v-9h5z" fill="currentColor" />
+    </svg>
+  );
+}
+
+function Strzalki({ board, done }: EventProps) {
+  const [at, setAt] = useState(0);
+  const [score, setScore] = useScoreTimer(ARROW_MS, done);
+  const { dir, flip } = board.arrows[at % board.arrows.length]!;
+  const good = flip ? (dir + 2) % 4 : dir;
+  // Krzyż przycisków: góra, lewo i prawo, dół.
+  const place = ["col-start-2", "col-start-3 row-start-2", "col-start-2 row-start-3", "col-start-1 row-start-2"];
+  return (
+    <>
+      <div
+        className={`grid min-h-40 place-items-center gap-1 rounded-3xl py-4 ${flip ? "bg-pomidor text-papier" : "bg-noc text-musztarda"}`}
+      >
+        <Arrow key={at} dir={dir} className="size-24" />
+        <p className="text-lg font-bold">{flip ? "Na odwrót!" : "\u00a0"}</p>
+      </div>
+      <p className="text-center text-lg font-bold">Wynik: {score}</p>
+      <div className="grid flex-1 grid-cols-3 grid-rows-3 gap-3">
+        {DIRS.map((name, i) => (
+          <button
+            key={name}
+            type="button"
+            aria-label={name}
+            className={`${place[i]} grid min-h-20 touch-none place-items-center rounded-3xl bg-morski text-papier active:scale-95`}
+            onPointerDown={() => {
+              if (i !== good) buzz(80);
+              setScore(score + (i === good ? 1 : -1));
+              setAt(at + 1);
+            }}
+          >
+            <Arrow dir={i} className="size-12" />
+          </button>
+        ))}
+      </div>
+    </>
+  );
+}
+
+function Rachunek({ board, done }: EventProps) {
+  const [at, setAt] = useState(0);
+  const [score, setScore] = useScoreTimer(MATH_MS, done);
+  const sum = board.sums[at % board.sums.length]!;
+  return (
+    <>
+      <div className="grid min-h-40 place-items-center rounded-3xl bg-noc py-5 text-papier">
+        <p className="font-display text-6xl tabular-nums">{sum.text} = ?</p>
+      </div>
+      <p className="text-center text-lg font-bold">Wynik: {score}</p>
+      <div className="grid flex-1 grid-cols-2 gap-3">
+        {sum.options.map((n, i) => (
+          <button
+            key={`${at}-${n}`}
+            type="button"
+            className="min-h-24 touch-none rounded-3xl bg-morski font-display text-5xl text-papier tabular-nums active:scale-95"
+            onPointerDown={() => {
+              if (i !== sum.answer) buzz(80);
+              setScore(score + (i === sum.answer ? 1 : -1));
+              setAt(at + 1);
+            }}
+          >
+            {n}
+          </button>
+        ))}
+      </div>
+    </>
+  );
+}
+
+function Gwiazdki({ board, done }: EventProps) {
+  const [at, setAt] = useState(0);
+  const [score, setScore] = useState(0);
+  // Każdy obrazek liczy się raz: gwiazdka daje punkt, bomba go zabiera.
+  const [hit, setHit] = useState(-1);
+  const latest = useRef({ score, done });
+  useEffect(() => {
+    latest.current = { score, done };
+  });
+  useEffect(() => {
+    const t = setInterval(() => setAt((n) => n + 1), STAR_STEP_MS);
+    return () => clearInterval(t);
+  }, []);
+  const over = at >= board.stars.length;
+  useEffect(() => {
+    if (over) latest.current.done(latest.current.score);
+  }, [over]);
+  const star = board.stars[Math.min(at, board.stars.length - 1)]!;
+  return (
+    <button
+      type="button"
+      aria-label={star ? "Gwiazdka" : "Bomba"}
+      className={`${BIG} ${hit === at ? (star ? "bg-[#2f9e44]" : "bg-[#a32c18]") : "bg-noc"}`}
+      onPointerDown={() => {
+        if (over || hit === at) return;
+        if (!star) buzz(120);
+        setHit(at);
+        setScore(score + (star ? 1 : -1));
+      }}
+    >
+      <span key={at} aria-hidden className="text-9xl">
+        {star ? "⭐" : "💣"}
+      </span>
+      <span className="font-sans text-2xl font-bold">
+        Wynik: {score} · {Math.min(at + 1, board.stars.length)}/{board.stars.length}
+      </span>
+    </button>
+  );
+}
+
 export const EVENTS: Record<RefleksId, ComponentType<EventProps>> = {
   zielone: Zielone,
   piec: Piec,
@@ -235,4 +369,7 @@ export const EVENTS: Record<RefleksId, ComponentType<EventProps>> = {
   pokolei: Pokolei,
   kolor: Kolor,
   intruz: Intruz,
+  strzalki: Strzalki,
+  rachunek: Rachunek,
+  gwiazdki: Gwiazdki,
 };

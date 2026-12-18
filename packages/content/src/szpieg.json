@@ -24,7 +24,32 @@
   "Jaka jest tu temperatura?",
   "Opisz to miejsce jednym słowem.",
   "Z czym stąd wychodzisz?",
-  "Gdzie się tu siada?"
+  "Gdzie się tu siada?",
+  "Ile osób jest tu zwykle naraz?",
+  "Co tu robisz najpierw, gdy przychodzisz?",
+  "Czy tu jest głośno, czy cicho?",
+  "Co tu najbardziej rzuca się w oczy?",
+  "Czego tu nigdy nie brakuje?",
+  "Kto tu rządzi?",
+  "Czy byłoby tu fajnie w Wigilię?",
+  "Ile tu można wydać?",
+  "Czego tu się nie zapomina?",
+  "Co powiedziałaby tu twoja babcia?",
+  "Jak się tu czujesz po godzinie?",
+  "Czy można tu zasnąć?",
+  "Jaki zapach zostaje na ubraniu?",
+  "O której godzinie tu najtłoczniej?",
+  "Co tu robisz z telefonem?",
+  "Czy bywa się tu w dzieciństwie?",
+  "Czy zwierzęta tu pasują?",
+  "Co tu przynosisz ze sobą?",
+  "Jak tu się zachowujesz na pożegnanie?",
+  "Czego tu szukasz najczęściej?",
+  "Czy tu są okna?",
+  "Kto tu pracuje najciężej?",
+  "Jaką minę ma tu większość ludzi?",
+  "Co tu się łatwo psuje?",
+  "Czy to dobre miejsce na urodziny?"
  ],
  "places": [
   {
@@ -656,6 +681,615 @@
     "Kto tu się stresuje?",
     "Co dzieje się w przerwie?",
     "Dlaczego nikt tu nie je chipsów?"
+   ]
+  },
+  {
+   "id": "m041",
+   "name": "Apteka",
+   "aliases": [
+    "w aptece"
+   ],
+   "questions": [
+    "Co najczęściej kupują tu ludzie w styczniu?",
+    "Czego nie dostaniesz tu bez papierka?",
+    "Jak wygląda osoba, która cię obsługuje?",
+    "Co ludzie tu robią, czekając w kolejce?",
+    "O co pytasz przy ladzie?"
+   ]
+  },
+  {
+   "id": "m042",
+   "name": "Bank",
+   "aliases": [
+    "oddział banku",
+    "w banku"
+   ],
+   "questions": [
+    "Po co się tu przychodzi?",
+    "Jak ubrani są ludzie, którzy tu pracują?",
+    "Co podpisujesz przy wyjściu?",
+    "Czego tu się pilnuje najbardziej?",
+    "Ile tu się zwykle czeka?"
+   ]
+  },
+  {
+   "id": "m043",
+   "name": "Poczta",
+   "aliases": [
+    "urząd pocztowy",
+    "na poczcie"
+   ],
+   "questions": [
+    "Po co przychodzisz tu najczęściej?",
+    "Kto stoi w kolejce przed tobą?",
+    "Co tu się wypełnia?",
+    "Co można tu kupić przy okazji?",
+    "Jak długo tu się czeka?"
+   ]
+  },
+  {
+   "id": "m044",
+   "name": "Lotnisko",
+   "aliases": [
+    "port lotniczy",
+    "na lotnisku"
+   ],
+   "questions": [
+    "Co trzeba tu zdjąć?",
+    "Ile wcześniej trzeba tu przyjść?",
+    "Co najbardziej tu stresuje?",
+    "Ile kosztuje tu woda?",
+    "Czego szukasz na tablicy?"
+   ]
+  },
+  {
+   "id": "m045",
+   "name": "Taksówka",
+   "aliases": [
+    "w taksówce",
+    "uber",
+    "taxi"
+   ],
+   "questions": [
+    "Gdzie siadasz?",
+    "O czym rozmawiasz z kierowcą?",
+    "Jak płacisz?",
+    "Co mówisz na samym początku?",
+    "Ile to zwykle trwa?"
+   ]
+  },
+  {
+   "id": "m046",
+   "name": "Pociąg",
+   "aliases": [
+    "w pociągu",
+    "przedział",
+    "kolej"
+   ],
+   "questions": [
+    "Co robisz, żeby zabić czas?",
+    "Kogo boisz się spotkać?",
+    "Co jest najgorsze w tej podróży?",
+    "Gdzie trzymasz bagaż?",
+    "Co słychać przez głośnik?"
+   ]
+  },
+  {
+   "id": "m047",
+   "name": "Autobus nocny",
+   "aliases": [
+    "nocny autobus",
+    "nocny",
+    "autobus"
+   ],
+   "questions": [
+    "O której tu jesteś?",
+    "Kogo tu spotykasz?",
+    "Co czujesz w powietrzu?",
+    "Gdzie najlepiej usiąść?",
+    "Po co się tym jedzie?"
+   ]
+  },
+  {
+   "id": "m048",
+   "name": "Gabinet weterynarza",
+   "aliases": [
+    "weterynarz",
+    "u weterynarza",
+    "weterynaria",
+    "lecznica"
+   ],
+   "questions": [
+    "Z kim tu przychodzisz?",
+    "Co słychać w poczekalni?",
+    "Kto tu się boi najbardziej?",
+    "Co dostaje się na koniec wizyty?",
+    "Jak tu pachnie?"
+   ]
+  },
+  {
+   "id": "m049",
+   "name": "Przedszkole",
+   "aliases": [
+    "w przedszkolu",
+    "żłobek"
+   ],
+   "questions": [
+    "Jak tu jest głośno?",
+    "Co wisi na ścianach?",
+    "Co tu się je?",
+    "Kto tu rządzi naprawdę?",
+    "O której tu przychodzisz?"
+   ]
+  },
+  {
+   "id": "m050",
+   "name": "Akademik",
+   "aliases": [
+    "dom studencki",
+    "w akademiku"
+   ],
+   "questions": [
+    "Z kim dzielisz pokój?",
+    "Co jest w lodówce?",
+    "Co słychać w nocy?",
+    "Co trzymasz pod łóżkiem?",
+    "Kiedy tu jest najgłośniej?"
+   ]
+  },
+  {
+   "id": "m051",
+   "name": "Pub",
+   "aliases": [
+    "bar",
+    "knajpa z piwem",
+    "piwiarnia"
+   ],
+   "questions": [
+    "Co zamawiasz na początek?",
+    "Co leci w telewizorze?",
+    "Gdzie najlepiej usiąść?",
+    "Jak tu płacisz?",
+    "O której tu robi się tłoczno?"
+   ]
+  },
+  {
+   "id": "m052",
+   "name": "Kawiarnia",
+   "aliases": [
+    "kawiarni",
+    "coffee shop",
+    "cafe"
+   ],
+   "questions": [
+    "Ile czekasz na zamówienie?",
+    "Co robisz, siedząc tu w pojedynkę?",
+    "Co ludzie przynoszą ze sobą?",
+    "Jakie słowo słyszysz najczęściej?",
+    "Co bierzesz do tego?"
+   ]
+  },
+  {
+   "id": "m053",
+   "name": "Pizzeria",
+   "aliases": [
+    "w pizzerii"
+   ],
+   "questions": [
+    "Ile czekasz na zamówienie?",
+    "Co jest najważniejsze w tym, co tu się je?",
+    "Czy tu się je rękami?",
+    "Co zostaje na talerzu?",
+    "Jak tu pachnie?"
+   ]
+  },
+  {
+   "id": "m054",
+   "name": "Sushi bar",
+   "aliases": [
+    "restauracja sushi",
+    "sushi"
+   ],
+   "questions": [
+    "Czym tu się je?",
+    "Co pływa w małej miseczce?",
+    "Co jedzie przed tobą?",
+    "Co zielonego dostajesz?",
+    "Jak to się zamawia?"
+   ]
+  },
+  {
+   "id": "m055",
+   "name": "Laboratorium",
+   "aliases": [
+    "lab",
+    "pracownia naukowa"
+   ],
+   "questions": [
+    "Co masz na rękach?",
+    "Co tu może wybuchnąć?",
+    "Jak tu pachnie?",
+    "Co zapisujesz?",
+    "W co tu się ubierasz?"
+   ]
+  },
+  {
+   "id": "m056",
+   "name": "Fabryka",
+   "aliases": [
+    "zakład produkcyjny",
+    "hala produkcyjna",
+    "fabryce"
+   ],
+   "questions": [
+    "Jak tu jest głośno?",
+    "Ile godzin tu spędzasz?",
+    "Co nosisz na głowie?",
+    "Co się dzieje, gdy coś stanie?",
+    "Kto tu wydaje polecenia?"
+   ]
+  },
+  {
+   "id": "m057",
+   "name": "Farma",
+   "aliases": [
+    "gospodarstwo",
+    "gospodarstwo rolne"
+   ],
+   "questions": [
+    "O której tu się wstaje?",
+    "Kto tu mieszka oprócz ludzi?",
+    "Jak tu pachnie?",
+    "Czym tu się jeździ?",
+    "Co robisz, gdy pada deszcz?"
+   ]
+  },
+  {
+   "id": "m058",
+   "name": "Pustynia",
+   "aliases": [
+    "na pustyni",
+    "sahara"
+   ],
+   "questions": [
+    "Czego tu brakuje najbardziej?",
+    "Co masz na głowie?",
+    "Czym tu się podróżuje?",
+    "Jaka jest tu noc?",
+    "Czego tu się boisz?"
+   ]
+  },
+  {
+   "id": "m059",
+   "name": "Bezludna wyspa",
+   "aliases": [
+    "wyspa",
+    "na wyspie"
+   ],
+   "questions": [
+    "Co jesz na śniadanie?",
+    "Jak dajesz znać, że tu jesteś?",
+    "Gdzie śpisz?",
+    "Z kim rozmawiasz?",
+    "Co chcesz mieć tu ze sobą?"
+   ]
+  },
+  {
+   "id": "m060",
+   "name": "Dżungla",
+   "aliases": [
+    "w dżungli",
+    "las tropikalny",
+    "puszcza amazońska"
+   ],
+   "questions": [
+    "Co cię tu gryzie?",
+    "Jak tu się poruszasz?",
+    "Co słychać w nocy?",
+    "Jaka jest tu pogoda?",
+    "Czego boisz się najbardziej?"
+   ]
+  },
+  {
+   "id": "m061",
+   "name": "Igloo",
+   "aliases": [
+    "w igloo"
+   ],
+   "questions": [
+    "Z czego to jest zbudowane?",
+    "Ile tu jest stopni?",
+    "Jak się tu wchodzi?",
+    "Na czym tu się śpi?",
+    "Co widzisz za drzwiami?"
+   ]
+  },
+  {
+   "id": "m062",
+   "name": "Plan filmowy",
+   "aliases": [
+    "plan zdjęciowy",
+    "na planie",
+    "film"
+   ],
+   "questions": [
+    "Kto tu krzyczy najgłośniej?",
+    "Ile razy powtarzasz to samo?",
+    "Co jesz w przerwie?",
+    "Kogo możesz tu spotkać?",
+    "Na co tu się najwięcej czeka?"
+   ]
+  },
+  {
+   "id": "m063",
+   "name": "Studio telewizyjne",
+   "aliases": [
+    "studio",
+    "telewizja",
+    "program w telewizji"
+   ],
+   "questions": [
+    "Gdzie patrzysz?",
+    "Kto daje ci znaki?",
+    "Co masz na twarzy?",
+    "Co się dzieje, gdy zapala się czerwona lampka?",
+    "Kto siedzi na widowni?"
+   ]
+  },
+  {
+   "id": "m064",
+   "name": "Koncert",
+   "aliases": [
+    "na koncercie",
+    "festiwal muzyczny"
+   ],
+   "questions": [
+    "Co trzymasz w ręce?",
+    "Jak tu jest głośno?",
+    "Gdzie jest najlepsze miejsce?",
+    "Co kupujesz na pamiątkę?",
+    "Co krzyczysz na koniec?"
+   ]
+  },
+  {
+   "id": "m065",
+   "name": "Sala sądowa",
+   "aliases": [
+    "sąd",
+    "w sądzie",
+    "rozprawa"
+   ],
+   "questions": [
+    "Jak się tu zwracasz do najważniejszej osoby?",
+    "Co tu się mówi, wstając?",
+    "Jak tu się ubierasz?",
+    "Co dzieje się na końcu?",
+    "Kto siedzi obok ciebie?"
+   ]
+  },
+  {
+   "id": "m066",
+   "name": "Ambasada",
+   "aliases": [
+    "konsulat",
+    "w ambasadzie"
+   ],
+   "questions": [
+    "Po co tu przychodzisz?",
+    "Jakie dokumenty bierzesz?",
+    "Kto pilnuje wejścia?",
+    "Jaka flaga tu wisi?",
+    "Ile tu czekasz?"
+   ]
+  },
+  {
+   "id": "m067",
+   "name": "Salon tatuażu",
+   "aliases": [
+    "tatuażysta",
+    "studio tatuażu",
+    "tatuaż"
+   ],
+   "questions": [
+    "Co tu czujesz?",
+    "Co wybierasz przed rozpoczęciem?",
+    "Ile to trwa?",
+    "Co robisz potem przez kilka dni?",
+    "Jak tu brzmi maszynka?"
+   ]
+  },
+  {
+   "id": "m068",
+   "name": "Spa",
+   "aliases": [
+    "salon spa",
+    "centrum odnowy"
+   ],
+   "questions": [
+    "W co tu się ubierasz?",
+    "Co czujesz na twarzy?",
+    "Jaka muzyka tu leci?",
+    "Co dostajesz do picia?",
+    "Ile to kosztuje?"
+   ]
+  },
+  {
+   "id": "m069",
+   "name": "Pralnia",
+   "aliases": [
+    "pralnia samoobsługowa",
+    "w pralni"
+   ],
+   "questions": [
+    "Na co tu czekasz?",
+    "Co gubisz najczęściej?",
+    "Czym płacisz?",
+    "Co robisz w międzyczasie?",
+    "Jak tu pachnie?"
+   ]
+  },
+  {
+   "id": "m070",
+   "name": "Sklep z zabawkami",
+   "aliases": [
+    "sklep zabawkowy",
+    "zabawki"
+   ],
+   "questions": [
+    "Kto tu płacze najczęściej?",
+    "Co tu się kupuje na urodziny?",
+    "Co wydaje dźwięki?",
+    "Gdzie są najdroższe rzeczy?",
+    "Kiedy jest tu najtłoczniej?"
+   ]
+  },
+  {
+   "id": "m071",
+   "name": "Księgarnia",
+   "aliases": [
+    "w księgarni",
+    "empik"
+   ],
+   "questions": [
+    "Jak wybierasz?",
+    "Co tu się robi po cichu?",
+    "Co kupujesz na prezent?",
+    "Gdzie stoisz najdłużej?",
+    "Czy tu można usiąść?"
+   ]
+  },
+  {
+   "id": "m072",
+   "name": "Kręgielnia",
+   "aliases": [
+    "kręgle",
+    "bowling"
+   ],
+   "questions": [
+    "Co zakładasz na nogi?",
+    "Co tu się liczy?",
+    "Co tu toczysz?",
+    "Co krzyczysz, gdy się uda?",
+    "Co jesz przy okazji?"
+   ]
+  },
+  {
+   "id": "m073",
+   "name": "Escape room",
+   "aliases": [
+    "pokój zagadek",
+    "escape"
+   ],
+   "questions": [
+    "Ile masz tu czasu?",
+    "Czego tu szukasz?",
+    "Kto tu cię obserwuje?",
+    "Co robisz, gdy utkniesz?",
+    "Ile osób tu wchodzi?"
+   ]
+  },
+  {
+   "id": "m074",
+   "name": "Myjnia samochodowa",
+   "aliases": [
+    "myjnia",
+    "w myjni"
+   ],
+   "questions": [
+    "Co tu się dzieje z twoim autem?",
+    "Gdzie siedzisz w trakcie?",
+    "Czego nie wolno tu otwierać?",
+    "Ile to trwa?",
+    "Czym płacisz?"
+   ]
+  },
+  {
+   "id": "m075",
+   "name": "Parking podziemny",
+   "aliases": [
+    "parking",
+    "garaż podziemny"
+   ],
+   "questions": [
+    "Czego tu szukasz najczęściej?",
+    "Jak tu jest jasno?",
+    "Co trzeba tu pamiętać?",
+    "Gdzie płacisz?",
+    "Co tu słychać?"
+   ]
+  },
+  {
+   "id": "m076",
+   "name": "Plac zabaw",
+   "aliases": [
+    "na placu zabaw"
+   ],
+   "questions": [
+    "Kto tu siedzi na ławce?",
+    "Na czym tu się jeździ?",
+    "Co tu się dzieje w piaskownicy?",
+    "O co tu się kłócą?",
+    "Kiedy stąd wychodzisz?"
+   ]
+  },
+  {
+   "id": "m077",
+   "name": "Ogród botaniczny",
+   "aliases": [
+    "ogród",
+    "palmiarnia"
+   ],
+   "questions": [
+    "Czego tu nie wolno robić?",
+    "Co tu czytasz?",
+    "Jak tu jest wilgotno?",
+    "Kiedy tu najlepiej przyjść?",
+    "Co tu kwitnie?"
+   ]
+  },
+  {
+   "id": "m078",
+   "name": "Latarnia morska",
+   "aliases": [
+    "latarnia",
+    "na latarni"
+   ],
+   "questions": [
+    "Co widać z góry?",
+    "Ile schodów pokonujesz?",
+    "Po co to istnieje?",
+    "Kiedy tu jest najważniejsza robota?",
+    "Co słychać za oknem?"
+   ]
+  },
+  {
+   "id": "m079",
+   "name": "Pole golfowe",
+   "aliases": [
+    "golf",
+    "na polu golfowym"
+   ],
+   "questions": [
+    "Czym tu się jeździ?",
+    "W co tu się ubierasz?",
+    "Co tu nosi ktoś za tobą?",
+    "Czego tu szukasz w trawie?",
+    "Ile to trwa?"
+   ]
+  },
+  {
+   "id": "m080",
+   "name": "Sklep mięsny",
+   "aliases": [
+    "rzeźnik",
+    "mięsny"
+   ],
+   "questions": [
+    "Co tu wisi?",
+    "Co zamawiasz w plasterkach?",
+    "Co ma na sobie sprzedawca?",
+    "Ile tu się zwykle kupuje na raz?",
+    "Co tu brzęczy?"
    ]
   }
  ]

@@ -2,13 +2,15 @@ import {
   AVATARS,
   REFLEKS,
   REFLEKS_IDS,
+  REFLEKS_ROUNDS,
   refleksAction,
+  STARS,
   TARGET_MS,
   type RefleksBoard,
   type RefleksId,
   type RefleksRow,
 } from "@imprezownia/shared";
-import { shuffle } from "./pick";
+import { pickUnused, shuffle } from "./pick";
 import type { GameCtx, GameModule } from "./types";
 
 export const READY_MS = 5_000;
@@ -26,11 +28,38 @@ export interface RefleksState {
   totals: Map<string, number>;
 }
 
+const MORE_IS_BETTER = new Set<RefleksId>(["mlocka", "kolor", "strzalki", "rachunek", "gwiazdki"]);
+
 /** Mniej znaczy lepiej; falstart jest zawsze ostatni. */
 function cost(event: RefleksId, value: number | null): number {
   if (value === null) return Infinity;
   if (event === "piec") return Math.abs(value - TARGET_MS);
-  return event === "mlocka" || event === "kolor" ? -value : value;
+  return MORE_IS_BETTER.has(event) ? -value : value;
+}
+
+/** Konkurencje, których pokój jeszcze nie grał, a gdy się skończą, pula od nowa. */
+function drawEvents(ctx: GameCtx): RefleksId[] {
+  const pool = REFLEKS_IDS.map((id) => ({ id: `refleks:${id}`, event: id }));
+  return pickUnused(pool, REFLEKS_ROUNDS, ctx.used, ctx.random).map((x) => x.event);
+}
+
+function makeSum(random: () => number): RefleksBoard["sums"][number] {
+  const between = (lo: number, hi: number) => lo + Math.floor(random() * (hi - lo + 1));
+  const kind = Math.floor(random() * 3);
+  const [a, b, sign] =
+    kind === 0
+      ? [between(3, 49), between(2, 49), "+"]
+      : kind === 1
+        ? [between(20, 99), between(2, 19), "−"]
+        : [between(2, 9), between(2, 9), "×"];
+  const result = sign === "+" ? a + b : sign === "−" ? a - b : a * b;
+  const options = new Set([result]);
+  for (const d of shuffle([1, -1, 2, -2, 10, -10, sign === "×" ? a : 3], random)) {
+    if (options.size === 4) break;
+    if (result + d >= 0) options.add(result + d);
+  }
+  const list = shuffle([...options], random);
+  return { text: `${a} ${sign} ${b}`, options: list, answer: list.indexOf(result) };
 }
 
 /** Od 1000 za pierwsze miejsce do 0 za ostatnie. `table` to liczba osób, które mogły zagrać. */
@@ -43,6 +72,13 @@ export function rankResults(event: RefleksId, results: Map<string, number | null
     const points = value === null ? 0 : last > 0 ? Math.round(1000 * (1 - place / last)) : 1000;
     return { playerId, value, points };
   });
+}
+
+/** Pierwszy obrazek to zawsze gwiazdka, a bomby nie idą więcej niż dwie pod rząd. */
+function makeStars(random: () => number): boolean[] {
+  const stars: boolean[] = [];
+  for (let i = 0; i < STARS; i++) stars.push(i === 0 || (!stars[i - 1] && !stars[i - 2]) || random() < 0.6);
+  return stars;
 }
 
 function makeBoard(random: () => number): RefleksBoard {
@@ -63,6 +99,9 @@ function makeBoard(random: () => number): RefleksBoard {
       const base = below(AVATARS.length);
       return { base, odd: other(AVATARS.length, base), at: below(CROWD) };
     }),
+    arrows: Array.from({ length: 80 }, () => ({ dir: below(4), flip: random() < 0.3 })),
+    sums: Array.from({ length: 60 }, () => makeSum(random)),
+    stars: makeStars(random),
   };
 }
 
@@ -90,7 +129,7 @@ const common = (s: RefleksState) => ({
 export const refleks: GameModule<RefleksState> = {
   id: "refleks",
   init: (ctx) => ({
-    events: shuffle(REFLEKS_IDS, ctx.random),
+    events: drawEvents(ctx),
     round: 0,
     phase: "ready",
     deadline: ctx.now + READY_MS,

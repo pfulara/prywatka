@@ -1,4 +1,5 @@
-import { toLobby } from "./stol";
+import { io } from "socket.io-client";
+import { table, toLobby } from "./stol";
 import { expect, test, type Page } from "@playwright/test";
 
 const shots = process.env.SHOTS;
@@ -93,4 +94,28 @@ test("cztery telefony rozgrywają quiz do rankingu", async ({ browser }) => {
 test("zły kod pokoju daje czytelny komunikat", async ({ page }) => {
   await page.goto("/QQQQ");
   await expect(page.getByText("Nie ma takiego pokoju")).toBeVisible();
+});
+
+test("zajęta postać jest zablokowana, także gdy ktoś usiądzie w trakcie wybierania", async ({ page, browser }) => {
+  await table(page, browser, ["Ola"]);
+  const code = (await page.getByTestId("code").textContent())!;
+  const ctx = await browser.newContext({ viewport: { width: 375, height: 667 }, isMobile: true, hasTouch: true });
+  const late = await ctx.newPage();
+  await late.goto(`/${code}`);
+  const radios = late.locator('input[name="postac"]');
+  await expect(radios).toHaveCount(16);
+  await expect(late.locator('input[name="postac"]:disabled')).toHaveCount(1);
+  await expect(late.getByText("zajęta", { exact: true })).toHaveCount(1);
+  if (shots) await late.screenshot({ path: `${shots}/30-zajeta-postac.png` });
+  // Ktoś zajmuje postać zaznaczoną na tym telefonie: wybór sam przeskakuje na wolną.
+  const mine = (await late.locator('input[name="postac"]:checked').getAttribute("value"))!;
+  const bot = io("http://localhost:4100", { transports: ["websocket"], forceNew: true });
+  expect((await bot.emitWithAck("player:join", { code, name: "Kuba", avatar: mine })).ok).toBe(true);
+  await expect(late.locator('input[name="postac"]:disabled')).toHaveCount(2);
+  await expect(late.locator(`input[name="postac"][value="${mine}"]`)).toBeDisabled();
+  await expect(late.locator('input[name="postac"]:checked')).not.toHaveAttribute("value", mine);
+  await late.getByLabel("Twoja ksywka").fill("Grzegorz");
+  await late.getByRole("button", { name: "Siadam do stołu" }).click();
+  await expect(late.getByText("Siedzisz przy stole")).toBeVisible();
+  bot.close();
 });

@@ -1,7 +1,7 @@
 import { expect, test } from "@playwright/test";
 import type { ClientToServer, PlayerState, ServerToClient } from "@imprezownia/shared";
 import { io, type Socket } from "socket.io-client";
-import { table, toRanking } from "./stol";
+import { botJoin, table, toRanking } from "./stol";
 
 test("Na oko: strzały z telefonów, prawda i ranking", async ({ page, browser }) => {
   const { phones, errors, shot, fits } = await table(page, browser, ["Ola", "Kuba", "Grzegorz"]);
@@ -43,7 +43,7 @@ test("Na oko mieści 16 długich strzałów", async ({ page, browser }) => {
       if (view?.game === "naoko" && view.phase === "question" && view.myGuess === null)
         bot.emit("action", { round: view.round, guess: 999_999_999_900 + i }, () => {});
     });
-    expect((await bot.emitWithAck("player:join", { code, name: `Długa ksywka${i}`, avatar: "radio" })).ok).toBe(true);
+    expect((await botJoin(bot, code, `Długa ksywka${i}`)).ok).toBe(true);
     bots.push(bot);
   }
   await page.getByRole("button", { name: /Na oko/ }).click();

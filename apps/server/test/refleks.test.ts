@@ -1,4 +1,4 @@
-import { REFLEKS_IDS, type RefleksId } from "@imprezownia/shared";
+import { REFLEKS_IDS, REFLEKS_ROUNDS, type RefleksId } from "@imprezownia/shared";
 import { describe, expect, it } from "vitest";
 import { rankResults, refleks } from "../src/games/refleks";
 import type { GameCtx } from "../src/games/types";
@@ -57,14 +57,32 @@ describe("Refleks", () => {
       expect([...board.order].sort()).toEqual([1, 2, 3, 4, 5, 6, 7, 8, 9]);
       for (const c of board.crowds) expect(c.base).not.toBe(c.odd);
       expect(Math.max(...board.words.flatMap((w) => [w.word, w.ink]))).toBeLessThan(4);
+      for (const sum of board.sums) {
+        const [a, sign, b] = sum.text.split(" ");
+        const result = sign === "+" ? +a! + +b! : sign === "−" ? +a! - +b! : +a! * +b!;
+        expect(sum.options[sum.answer]).toBe(result);
+        expect(new Set(sum.options).size).toBe(4);
+        expect(Math.min(...sum.options)).toBeGreaterThanOrEqual(0);
+      }
+      expect(board.stars[0]).toBe(true);
+      expect(board.stars.join()).not.toContain("false,false,false");
     }
     expect(refleks.playerView(refleks.init(ctx()), "a")).toMatchObject({ phase: "ready", board: null });
   });
 
-  it("rozgrywa każdą konkurencję raz", () => {
-    const s = refleks.init(ctx());
-    expect([...s.events].sort()).toEqual([...REFLEKS_IDS].sort());
-    for (let i = 0; i < REFLEKS_IDS.length * 3; i++) refleks.onTimer(s, ctx());
+  it("rozgrywa sześć różnych konkurencji, a w kolejnej grze najpierw te, których jeszcze nie było", () => {
+    const used = new Set<string>();
+    const s = refleks.init(ctx({ used }));
+    expect(new Set(s.events).size).toBe(REFLEKS_ROUNDS);
+    for (let i = 0; i < REFLEKS_ROUNDS * 3; i++) refleks.onTimer(s, ctx());
     expect(refleks.isDone(s)).toBe(true);
+    const next = refleks.init(ctx({ used }));
+    const left = REFLEKS_IDS.filter((id) => !s.events.includes(id));
+    expect(left.every((id) => next.events.includes(id))).toBe(true);
+  });
+
+  it("w nowych konkurencjach wygrywa więcej trafień", () => {
+    for (const event of ["strzalki", "rachunek", "gwiazdki"] as const)
+      expect(points(event, { a: 3, b: 7, c: -1 })).toEqual({ b: 1000, a: 500, c: 0 });
   });
 });

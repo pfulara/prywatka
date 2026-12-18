@@ -152,13 +152,30 @@ export function usePlayer(code: string) {
     return r.error === "no-room" || r.error === "bad-request" ? "no-room" : { error: r.error };
   }, code);
 
+  /** Pobiera na nowo zajęte postacie: ktoś mógł usiąść w czasie wpisywania ksywki. */
+  const { status, call } = conn;
+  const refreshTaken = useCallback(
+    () =>
+      call(async (s) => {
+        const r = await s.timeout(TIMEOUT).emitWithAck("room:check", { code });
+        if (r.ok) setTakenAvatars(r.takenAvatars);
+        return r;
+      }),
+    [call, code],
+  );
+  useEffect(() => {
+    if (status !== "join") return;
+    const t = setInterval(refreshTaken, 3000);
+    return () => clearInterval(t);
+  }, [status, refreshTaken]);
+
   const join = (name: string, avatar: AvatarId) =>
     conn.call(async (s) => {
       const r = await s.timeout(TIMEOUT).emitWithAck("player:join", { code, name, avatar });
       if (r.ok) {
         tokenRef.current = r.token;
         storage.set(seatKey(code), r.token);
-      }
+      } else if (r.error === "avatar-taken") void refreshTaken();
       return r;
     });
   const act = (action: unknown) =>

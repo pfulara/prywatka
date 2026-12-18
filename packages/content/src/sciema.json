@@ -4448,5 +4448,1180 @@
    "obecny",
    "czego"
   ]
+ },
+ {
+  "id": "s301",
+  "prompt": "Ośmiornica ma trzy serca i krew koloru ____.",
+  "answer": "niebieskiego",
+  "aliases": [
+   "niebieska",
+   "niebieską"
+  ],
+  "decoys": [
+   "zielonego",
+   "fioletowego",
+   "żółtego"
+  ]
+ },
+ {
+  "id": "s302",
+  "prompt": "Krowy mają najlepszych ____ i stresują się bez nich.",
+  "answer": "przyjaciół",
+  "aliases": [
+   "przyjaciółki",
+   "przyjaciela"
+  ],
+  "decoys": [
+   "wrogów",
+   "opiekunów",
+   "sąsiadów"
+  ]
+ },
+ {
+  "id": "s303",
+  "prompt": "Flamingi są różowe, bo jedzą ____.",
+  "answer": "skorupiaki",
+  "aliases": [
+   "krewetki",
+   "skorupiaków",
+   "krewetek"
+  ],
+  "decoys": [
+   "truskawki",
+   "czerwone algi z cukrem",
+   "buraki"
+  ]
+ },
+ {
+  "id": "s304",
+  "prompt": "Ślimaki mogą przespać nawet ____.",
+  "answer": "trzy lata",
+  "aliases": [
+   "3 lata",
+   "kilka lat"
+  ],
+  "decoys": [
+   "trzy miesiące",
+   "cały tydzień",
+   "dziesięć lat"
+  ]
+ },
+ {
+  "id": "s305",
+  "prompt": "Mrówki nie mają ____.",
+  "answer": "płuc",
+  "aliases": [
+   "płuca"
+  ],
+  "decoys": [
+   "serca",
+   "żołądka",
+   "oczu"
+  ]
+ },
+ {
+  "id": "s306",
+  "prompt": "Żyrafa ma w szyi tyle samo kręgów co ____.",
+  "answer": "człowiek",
+  "aliases": [
+   "ludzie",
+   "człowieka"
+  ],
+  "decoys": [
+   "koń",
+   "pies",
+   "krowa"
+  ]
+ },
+ {
+  "id": "s307",
+  "prompt": "Krokodyle nie potrafią wystawić ____.",
+  "answer": "języka",
+  "aliases": [
+   "jęzora"
+  ],
+  "decoys": [
+   "zębów",
+   "oczu",
+   "ogona"
+  ]
+ },
+ {
+  "id": "s308",
+  "prompt": "Kolibry nie potrafią ____.",
+  "answer": "chodzić",
+  "aliases": [
+   "chodzenia"
+  ],
+  "decoys": [
+   "śpiewać",
+   "pić",
+   "spać"
+  ]
+ },
+ {
+  "id": "s309",
+  "prompt": "Pszczoły rozpoznają ludzkie ____.",
+  "answer": "twarze",
+  "aliases": [
+   "twarz"
+  ],
+  "decoys": [
+   "głosy",
+   "imiona",
+   "zapachy perfum"
+  ]
+ },
+ {
+  "id": "s310",
+  "prompt": "Wieloryb płetwal błękitny ma serce wielkości ____.",
+  "answer": "małego samochodu",
+  "aliases": [
+   "samochodu",
+   "auta"
+  ],
+  "decoys": [
+   "lodówki",
+   "pralki",
+   "autobusu"
+  ]
+ },
+ {
+  "id": "s311",
+  "prompt": "Słonie nie potrafią ____.",
+  "answer": "skakać",
+  "aliases": [
+   "skoku",
+   "skoki"
+  ],
+  "decoys": [
+   "pływać",
+   "spać na stojąco",
+   "płakać"
+  ]
+ },
+ {
+  "id": "s312",
+  "prompt": "Rekiny istniały na Ziemi wcześniej niż ____.",
+  "answer": "drzewa",
+  "aliases": [
+   "drzew"
+  ],
+  "decoys": [
+   "ryby",
+   "owady",
+   "grzyby"
+  ]
+ },
+ {
+  "id": "s313",
+  "prompt": "Szympansy potrafią rozpoznać siebie w ____.",
+  "answer": "lustrze",
+  "aliases": [
+   "lustro"
+  ],
+  "decoys": [
+   "kałuży",
+   "telewizji",
+   "zdjęciu paszportowym"
+  ]
+ },
+ {
+  "id": "s314",
+  "prompt": "Gołębie potrafią rozpoznać litery ____.",
+  "answer": "alfabetu",
+  "aliases": [
+   "litery",
+   "alfabet"
+  ],
+  "decoys": [
+   "w alfabecie Morse’a",
+   "chińskie",
+   "tylko na czerwono"
+  ]
+ },
+ {
+  "id": "s315",
+  "prompt": "Kangury nie potrafią chodzić ____.",
+  "answer": "do tyłu",
+  "aliases": [
+   "tyłem",
+   "w tył"
+  ],
+  "decoys": [
+   "po piasku",
+   "pod górę",
+   "bokiem"
+  ]
+ },
+ {
+  "id": "s317",
+  "prompt": "Wombaty wykopują nory, broniąc wejścia własnym twardym ____.",
+  "answer": "tyłkiem",
+  "aliases": [
+   "zadem",
+   "pupą",
+   "tyłek"
+  ],
+  "decoys": [
+   "łbem",
+   "grzbietem",
+   "ogonem"
+  ]
+ },
+ {
+  "id": "s318",
+  "prompt": "Wiewiórki zakopują orzechy i zapominają o wielu z nich, przez co sadzą ____.",
+  "answer": "drzewa",
+  "aliases": [
+   "drzewo",
+   "lasy"
+  ],
+  "decoys": [
+   "grzyby",
+   "krzewy róż",
+   "kwiaty"
+  ]
+ },
+ {
+  "id": "s320",
+  "prompt": "Język żyrafy ma kolor ____.",
+  "answer": "ciemnofioletowy",
+  "aliases": [
+   "fioletowy",
+   "granatowy",
+   "czarny"
+  ],
+  "decoys": [
+   "różowy",
+   "zielony",
+   "żółty"
+  ]
+ },
+ {
+  "id": "s321",
+  "prompt": "Pod wodą wydry trzymają ulubione kamienie w kieszonkach ____.",
+  "answer": "pod pachami",
+  "aliases": [
+   "pod pachą",
+   "pachach"
+  ],
+  "decoys": [
+   "w policzkach",
+   "na brzuchu",
+   "za uszami"
+  ]
+ },
+ {
+  "id": "s322",
+  "prompt": "Dziobaki świecą w świetle ultrafioletowym na ____.",
+  "answer": "niebiesko-zielono",
+  "aliases": [
+   "zielono",
+   "niebiesko"
+  ],
+  "decoys": [
+   "czerwono",
+   "złoto",
+   "różowo"
+  ]
+ },
+ {
+  "id": "s323",
+  "prompt": "Owce potrafią rozpoznać na zdjęciach twarze ____.",
+  "answer": "ludzi",
+  "aliases": [
+   "ludzkie",
+   "człowieka"
+  ],
+  "decoys": [
+   "innych owiec tylko",
+   "psów",
+   "wilków"
+  ]
+ },
+ {
+  "id": "s324",
+  "prompt": "Jeżozwierze potrafią ____.",
+  "answer": "pływać",
+  "aliases": [
+   "pływanie"
+  ],
+  "decoys": [
+   "latać",
+   "szczekać",
+   "wspinać się po szkle"
+  ]
+ },
+ {
+  "id": "s325",
+  "prompt": "Truskawka nie jest jagodą, ale jest nią ____.",
+  "answer": "banan",
+  "aliases": [
+   "bananem",
+   "arbuz"
+  ],
+  "decoys": [
+   "wiśnia",
+   "malina",
+   "śliwka"
+  ]
+ },
+ {
+  "id": "s326",
+  "prompt": "Orzeszki ziemne nie są orzechami, tylko roślinami ____.",
+  "answer": "strączkowymi",
+  "aliases": [
+   "strączkowe",
+   "strączki",
+   "fasolą"
+  ],
+  "decoys": [
+   "cytrusowymi",
+   "zbożowymi",
+   "kapustnymi"
+  ]
+ },
+ {
+  "id": "s327",
+  "prompt": "Miód znaleziony w egipskich grobowcach nadal nadawał się do ____.",
+  "answer": "jedzenia",
+  "aliases": [
+   "zjedzenia",
+   "spożycia"
+  ],
+  "decoys": [
+   "malowania",
+   "sprzedaży",
+   "pędzenia bimbru"
+  ]
+ },
+ {
+  "id": "s328",
+  "prompt": "Marchewki pomarańczowe spopularyzowali ____.",
+  "answer": "Holendrzy",
+  "aliases": [
+   "Holandia",
+   "holendrzy"
+  ],
+  "decoys": [
+   "Francuzi",
+   "Włosi",
+   "Hiszpanie"
+  ]
+ },
+ {
+  "id": "s329",
+  "prompt": "Pomidor przez wiele lat uważano w Europie za ____.",
+  "answer": "trujący",
+  "aliases": [
+   "truciznę",
+   "trujące"
+  ],
+  "decoys": [
+   "afrodyzjak",
+   "lekarstwo",
+   "chwast"
+  ]
+ },
+ {
+  "id": "s330",
+  "prompt": "Arbuzy w Japonii hoduje się w kształcie ____.",
+  "answer": "sześcianu",
+  "aliases": [
+   "sześcianów",
+   "kostki",
+   "kwadratu"
+  ],
+  "decoys": [
+   "serca",
+   "piramidy",
+   "gwiazdy"
+  ]
+ },
+ {
+  "id": "s331",
+  "prompt": "Wanilia to owoc pewnego gatunku ____.",
+  "answer": "storczyka",
+  "aliases": [
+   "orchidei",
+   "storczyk"
+  ],
+  "decoys": [
+   "palmy",
+   "kaktusa",
+   "dębu"
+  ]
+ },
+ {
+  "id": "s332",
+  "prompt": "Kawa to w rzeczywistości pestki ____.",
+  "answer": "owocu",
+  "aliases": [
+   "owoców",
+   "wiśni kawowej"
+  ],
+  "decoys": [
+   "grzyba",
+   "orzecha",
+   "kłącza"
+  ]
+ },
+ {
+  "id": "s333",
+  "prompt": "Ser roquefort dojrzewa we francuskich ____.",
+  "answer": "jaskiniach",
+  "aliases": [
+   "jaskini",
+   "grotach"
+  ],
+  "decoys": [
+   "beczkach",
+   "klasztorach",
+   "piwnicach wina"
+  ]
+ },
+ {
+  "id": "s335",
+  "prompt": "Żelki misie wymyślił w Niemczech Hans Riegel, założyciel firmy ____.",
+  "answer": "Haribo",
+  "aliases": [
+   "haribo"
+  ],
+  "decoys": [
+   "Milka",
+   "Knorr",
+   "Dr. Oetker"
+  ]
+ },
+ {
+  "id": "s336",
+  "prompt": "Nutella powstała, bo w czasie wojny brakowało ____.",
+  "answer": "kakao",
+  "aliases": [
+   "czekolady"
+  ],
+  "decoys": [
+   "cukru",
+   "masła",
+   "mleka"
+  ]
+ },
+ {
+  "id": "s337",
+  "prompt": "Chipsy według legendy wymyślił kucharz, który chciał zrobić na złość ____.",
+  "answer": "klientowi",
+  "aliases": [
+   "gościowi",
+   "marudzie"
+  ],
+  "decoys": [
+   "szefowi",
+   "żonie",
+   "konkurencji"
+  ]
+ },
+ {
+  "id": "s338",
+  "prompt": "Popcorn wybucha, bo w ziarnie paruje ____.",
+  "answer": "woda",
+  "aliases": [
+   "wilgoć",
+   "wody"
+  ],
+  "decoys": [
+   "olej",
+   "tłuszcz",
+   "powietrze"
+  ]
+ },
+ {
+  "id": "s340",
+  "prompt": "Croissant mimo francuskiej sławy wywodzi się z ____.",
+  "answer": "Austrii",
+  "aliases": [
+   "Wiednia",
+   "wiedeńskiego kipferla"
+  ],
+  "decoys": [
+   "Turcji",
+   "Belgii",
+   "Szwajcarii"
+  ]
+ },
+ {
+  "id": "s342",
+  "prompt": "Wieża Eiffla miała stać tylko ____.",
+  "answer": "dwadzieścia lat",
+  "aliases": [
+   "20 lat"
+  ],
+  "decoys": [
+   "rok",
+   "pięć lat",
+   "sto lat"
+  ]
+ },
+ {
+  "id": "s343",
+  "prompt": "Statua Wolności była pierwotnie koloru ____.",
+  "answer": "miedzianego",
+  "aliases": [
+   "brązowego",
+   "rudego",
+   "miedzi"
+  ],
+  "decoys": [
+   "złotego",
+   "białego",
+   "srebrnego"
+  ]
+ },
+ {
+  "id": "s344",
+  "prompt": "W Wenecji zamiast karetek po mieście pływają ____.",
+  "answer": "łodzie",
+  "aliases": [
+   "motorówki",
+   "łódki",
+   "karetki wodne"
+  ],
+  "decoys": [
+   "gondole z syreną",
+   "amfibie",
+   "skutery wodne"
+  ]
+ },
+ {
+  "id": "s345",
+  "prompt": "Australia jest szersza niż ____.",
+  "answer": "Księżyc",
+  "aliases": [
+   "księżyc"
+  ],
+  "decoys": [
+   "Ameryka Północna",
+   "Afryka",
+   "Rosja"
+  ]
+ },
+ {
+  "id": "s346",
+  "prompt": "Kanada ma więcej ____ niż reszta świata razem.",
+  "answer": "jezior",
+  "aliases": [
+   "jeziora"
+  ],
+  "decoys": [
+   "łosi",
+   "klonów",
+   "fok"
+  ]
+ },
+ {
+  "id": "s347",
+  "prompt": "Na Alasce w mieście Whittier prawie wszyscy mieszkają w jednym ____.",
+  "answer": "budynku",
+  "aliases": [
+   "bloku",
+   "wieżowcu"
+  ],
+  "decoys": [
+   "igloo",
+   "statku",
+   "hotelu z lat 70."
+  ]
+ },
+ {
+  "id": "s349",
+  "prompt": "Najdłuższy lot kury w historii trwał około ____.",
+  "answer": "13 sekund",
+  "aliases": [
+   "trzynaście sekund",
+   "kilkanaście sekund"
+  ],
+  "decoys": [
+   "minuty",
+   "trzech sekund",
+   "pół godziny"
+  ]
+ },
+ {
+  "id": "s354",
+  "prompt": "W kosmosie astronauci rosną o kilka ____.",
+  "answer": "centymetrów",
+  "aliases": [
+   "cm",
+   "centymetry"
+  ],
+  "decoys": [
+   "milimetrów",
+   "metrów",
+   "kilogramów"
+  ]
+ },
+ {
+  "id": "s355",
+  "prompt": "Ślad stopy na Księżycu może przetrwać ____.",
+  "answer": "miliony lat",
+  "aliases": [
+   "miliony",
+   "wieki"
+  ],
+  "decoys": [
+   "tydzień",
+   "dziesięć lat",
+   "sto lat"
+  ]
+ },
+ {
+  "id": "s356",
+  "prompt": "Kosmos według astronautów pachnie jak ____.",
+  "answer": "spalony stek",
+  "aliases": [
+   "stek",
+   "przypalony befsztyk",
+   "spalone mięso"
+  ],
+  "decoys": [
+   "wanilia",
+   "chlor",
+   "świeże pranie"
+  ]
+ },
+ {
+  "id": "s357",
+  "prompt": "Na Neptunie wieją wiatry szybsze niż ____.",
+  "answer": "dźwięk",
+  "aliases": [
+   "dźwięku",
+   "prędkość dźwięku"
+  ],
+  "decoys": [
+   "samolot odrzutowy",
+   "światło",
+   "rakieta"
+  ]
+ },
+ {
+  "id": "s358",
+  "prompt": "Jeden dzień na Merkurym trwa około ____ ziemskich dni.",
+  "answer": "176",
+  "aliases": [
+   "sto siedemdziesiąt sześć"
+  ],
+  "decoys": [
+   "10",
+   "2",
+   "5000"
+  ]
+ },
+ {
+  "id": "s359",
+  "prompt": "Dźwięk z Ziemi nie dotrze na Księżyc, bo w kosmosie nie ma ____.",
+  "answer": "powietrza",
+  "aliases": [
+   "powietrze",
+   "atmosfery"
+  ],
+  "decoys": [
+   "grawitacji",
+   "światła",
+   "tlenu w puszkach"
+  ]
+ },
+ {
+  "id": "s360",
+  "prompt": "Człowiek na Marsie ważyłby mniej więcej ____ ziemskiej wagi.",
+  "answer": "jedną trzecią",
+  "aliases": [
+   "1/3",
+   "trzecią część",
+   "trzecią"
+  ],
+  "decoys": [
+   "połowę",
+   "dwa razy więcej",
+   "jedną dziesiątą"
+  ]
+ },
+ {
+  "id": "s361",
+  "prompt": "Ludzkie oko potrafi rozróżnić około ____ kolorów.",
+  "answer": "miliona",
+  "aliases": [
+   "milion",
+   "miliony"
+  ],
+  "decoys": [
+   "tysiąca",
+   "stu",
+   "miliarda"
+  ]
+ },
+ {
+  "id": "s362",
+  "prompt": "Człowiek mruga przeciętnie około ____ razy na minutę.",
+  "answer": "piętnastu",
+  "aliases": [
+   "15",
+   "15-20",
+   "kilkunastu"
+  ],
+  "decoys": [
+   "dwóch",
+   "stu",
+   "pięćdziesięciu"
+  ]
+ },
+ {
+  "id": "s363",
+  "prompt": "Kość udowa człowieka jest mocniejsza niż ____.",
+  "answer": "beton",
+  "aliases": [
+   "betonu"
+  ],
+  "decoys": [
+   "stal",
+   "diament",
+   "kamień"
+  ]
+ },
+ {
+  "id": "s364",
+  "prompt": "Ludzie dzielą około 60 procent DNA z ____.",
+  "answer": "bananem",
+  "aliases": [
+   "bananami",
+   "bananów"
+  ],
+  "decoys": [
+   "ślimakiem",
+   "dębem",
+   "truskawką"
+  ]
+ },
+ {
+  "id": "s366",
+  "prompt": "Żołądek wymienia wyściółkę co kilka ____.",
+  "answer": "dni",
+  "aliases": [
+   "dni",
+   "doby"
+  ],
+  "decoys": [
+   "lat",
+   "minut",
+   "miesięcy"
+  ]
+ },
+ {
+  "id": "s367",
+  "prompt": "Ludzie to jedyne zwierzęta, które ____ ze wstydu.",
+  "answer": "rumienią się",
+  "aliases": [
+   "czerwienią",
+   "rumienią"
+  ],
+  "decoys": [
+   "płaczą",
+   "pocą",
+   "chowają"
+  ]
+ },
+ {
+  "id": "s368",
+  "prompt": "Odciski palców mają też ____.",
+  "answer": "koale",
+  "aliases": [
+   "koala",
+   "misie koala"
+  ],
+  "decoys": [
+   "psy",
+   "żółwie",
+   "delfiny"
+  ]
+ },
+ {
+  "id": "s369",
+  "prompt": "Zęby to jedyna część ciała, która nie potrafi się ____.",
+  "answer": "zregenerować",
+  "aliases": [
+   "regenerować",
+   "odnowić",
+   "goić"
+  ],
+  "decoys": [
+   "zgiąć",
+   "rozgrzać",
+   "ruszać"
+  ]
+ },
+ {
+  "id": "s370",
+  "prompt": "Serce kolibra bije nawet ____ razy na minutę.",
+  "answer": "tysiąc dwieście",
+  "aliases": [
+   "1200",
+   "ponad tysiąc",
+   "1000"
+  ],
+  "decoys": [
+   "sto",
+   "trzysta",
+   "dziesięć tysięcy"
+  ]
+ },
+ {
+  "id": "s371",
+  "prompt": "Szkło to formalnie ____ o nieuporządkowanej budowie.",
+  "answer": "ciało stałe",
+  "aliases": [
+   "ciało stałe amorficzne"
+  ],
+  "decoys": [
+   "ciecz",
+   "gaz",
+   "plazma"
+  ]
+ },
+ {
+  "id": "s372",
+  "prompt": "Diament i grafit w ołówku są zrobione z ____.",
+  "answer": "węgla",
+  "aliases": [
+   "węgiel"
+  ],
+  "decoys": [
+   "krzemu",
+   "żelaza",
+   "kwarcu"
+  ]
+ },
+ {
+  "id": "s373",
+  "prompt": "Gorąca woda zamarza czasem szybciej niż zimna. To zjawisko nazywa się efektem ____.",
+  "answer": "Mpemby",
+  "aliases": [
+   "Mpemba",
+   "mpemby"
+  ],
+  "decoys": [
+   "Dopplera",
+   "motyla",
+   "cieplarnianym"
+  ]
+ },
+ {
+  "id": "s374",
+  "prompt": "Piorun jest kilka razy gorętszy od powierzchni ____.",
+  "answer": "Słońca",
+  "aliases": [
+   "słońca",
+   "słońce"
+  ],
+  "decoys": [
+   "Marsa",
+   "lawy",
+   "Księżyca"
+  ]
+ },
+ {
+  "id": "s375",
+  "prompt": "Banknoty euro są drukowane na ____, a nie na papierze z drewna.",
+  "answer": "bawełnie",
+  "aliases": [
+   "bawełna",
+   "bawełnianym papierze"
+  ],
+  "decoys": [
+   "plastiku",
+   "lnie",
+   "jedwabiu"
+  ]
+ },
+ {
+  "id": "s377",
+  "prompt": "Klawiatura QWERTY powstała między innymi po to, żeby nie zacinały się ____.",
+  "answer": "maszyny do pisania",
+  "aliases": [
+   "czcionki",
+   "dźwignie",
+   "maszyna do pisania"
+  ],
+  "decoys": [
+   "telefony",
+   "telegrafy",
+   "komputery"
+  ]
+ },
+ {
+  "id": "s378",
+  "prompt": "Symbol @ po polsku nazywa się ____.",
+  "answer": "małpa",
+  "aliases": [
+   "małpą",
+   "małpka",
+   "małpką"
+  ],
+  "decoys": [
+   "ślimak",
+   "świnka",
+   "kotek"
+  ]
+ },
+ {
+  "id": "s379",
+  "prompt": "Pierwsza strona internetowa w historii dotyczyła ____.",
+  "answer": "internetu",
+  "aliases": [
+   "samego internetu",
+   "projektu WWW",
+   "WWW"
+  ],
+  "decoys": [
+   "kotów",
+   "pogody",
+   "przepisów kulinarnych"
+  ]
+ },
+ {
+  "id": "s382",
+  "prompt": "Gra „Tetris” powstała w ____.",
+  "answer": "ZSRR",
+  "aliases": [
+   "Związku Radzieckim",
+   "Rosji",
+   "Moskwie"
+  ],
+  "decoys": [
+   "Japonii",
+   "USA",
+   "Finlandii"
+  ]
+ },
+ {
+  "id": "s383",
+  "prompt": "Pierwszą reklamę w kosmosie wyświetliła sieć ____.",
+  "answer": "Pizza Hut",
+  "aliases": [
+   "pizza hut",
+   "pizzerii"
+  ],
+  "decoys": [
+   "McDonald’s",
+   "Coca-Cola",
+   "Pepsi"
+  ]
+ },
+ {
+  "id": "s384",
+  "prompt": "Logo Apple w pierwszej wersji przedstawiało ____.",
+  "answer": "Newtona pod jabłonią",
+  "aliases": [
+   "Newtona",
+   "Isaaca Newtona"
+  ],
+  "decoys": [
+   "nadgryzioną gruszkę",
+   "tęczę",
+   "Adama i Ewę"
+  ]
+ },
+ {
+  "id": "s385",
+  "prompt": "Nazwa Google pochodzi od słowa oznaczającego jedynkę i sto ____.",
+  "answer": "zer",
+  "aliases": [
+   "zero",
+   "zerami"
+  ],
+  "decoys": [
+   "jedynek",
+   "milionów",
+   "liter"
+  ]
+ },
+ {
+  "id": "s386",
+  "prompt": "Zanim wymyślono Facebooka, Zuckerberg zrobił stronę do oceniania ____.",
+  "answer": "zdjęć studentów",
+  "aliases": [
+   "studentów",
+   "twarzy",
+   "atrakcyjności"
+  ],
+  "decoys": [
+   "kotów",
+   "wykładowców",
+   "pizzy"
+  ]
+ },
+ {
+  "id": "s388",
+  "prompt": "Pomnik Syrenki w Warszawie trzyma ____.",
+  "answer": "miecz",
+  "aliases": [
+   "szablę",
+   "miecz i tarczę"
+  ],
+  "decoys": [
+   "trójząb",
+   "pióro",
+   "bursztyn"
+  ]
+ },
+ {
+  "id": "s389",
+  "prompt": "Wawelski smok zginął według legendy, zjadając ____.",
+  "answer": "barana z siarką",
+  "aliases": [
+   "barana",
+   "owcę z siarką",
+   "baranka"
+  ],
+  "decoys": [
+   "kozę z pieprzem",
+   "rycerza",
+   "dziewicę"
+  ]
+ },
+ {
+  "id": "s390",
+  "prompt": "Kopiec Kościuszki usypano w ____.",
+  "answer": "Krakowie",
+  "aliases": [
+   "krakowie"
+  ],
+  "decoys": [
+   "Warszawie",
+   "Poznaniu",
+   "Łodzi"
+  ]
+ },
+ {
+  "id": "s391",
+  "prompt": "Najdłuższy drewniany molo w Europie jest w ____.",
+  "answer": "Sopocie",
+  "aliases": [
+   "sopot"
+  ],
+  "decoys": [
+   "Gdyni",
+   "Kołobrzegu",
+   "Międzyzdrojach"
+  ]
+ },
+ {
+  "id": "s392",
+  "prompt": "W Toruniu oprócz pierników urodził się ____.",
+  "answer": "Mikołaj Kopernik",
+  "aliases": [
+   "Kopernik",
+   "kopernik"
+  ],
+  "decoys": [
+   "Fryderyk Chopin",
+   "Adam Mickiewicz",
+   "Jan Matejko"
+  ]
+ },
+ {
+  "id": "s393",
+  "prompt": "Koziołki na ratuszu w Poznaniu trykają się w południe ____.",
+  "answer": "dwanaście razy",
+  "aliases": [
+   "12 razy",
+   "12"
+  ],
+  "decoys": [
+   "trzy razy",
+   "raz",
+   "sto razy"
+  ]
+ },
+ {
+  "id": "s394",
+  "prompt": "Hejnał mariacki urywa się, bo według legendy trębacza trafiła ____.",
+  "answer": "strzała",
+  "aliases": [
+   "strzała tatarska",
+   "strzała tatarów"
+  ],
+  "decoys": [
+   "kula",
+   "cegła",
+   "jaskółka"
+  ]
+ },
+ {
+  "id": "s396",
+  "prompt": "Ziemniaki w gwarze poznańskiej to ____.",
+  "answer": "pyry",
+  "aliases": [
+   "pyrki"
+  ],
+  "decoys": [
+   "grule",
+   "kartofle",
+   "bulwy"
+  ]
+ },
+ {
+  "id": "s397",
+  "prompt": "Słowo „robot” wymyślił czeski pisarz Karel ____.",
+  "answer": "Čapek",
+  "aliases": [
+   "Capek",
+   "Czapek"
+  ],
+  "decoys": [
+   "Gott",
+   "Hašek",
+   "Kafka"
+  ]
+ },
+ {
+  "id": "s398",
+  "prompt": "Chopin w testamencie poprosił, żeby jego ____ wrócił do Polski.",
+  "answer": "serce",
+  "aliases": [
+   "serca"
+  ],
+  "decoys": [
+   "fortepian",
+   "nuty",
+   "pierścień"
+  ]
+ },
+ {
+  "id": "s399",
+  "prompt": "Maria Skłodowska-Curie do dziś ma notatki tak radioaktywne, że trzyma się je w ____.",
+  "answer": "ołowianych skrzynkach",
+  "aliases": [
+   "ołowiu",
+   "ołowianych pudłach"
+  ],
+  "decoys": [
+   "lodówce",
+   "sejfie bankowym",
+   "słoikach"
+  ]
+ },
+ {
+  "id": "s400",
+  "prompt": "Pierwsza kobieta z Nagrodą Nobla to ____.",
+  "answer": "Maria Skłodowska-Curie",
+  "aliases": [
+   "Skłodowska",
+   "Maria Curie",
+   "Skłodowska-Curie"
+  ],
+  "decoys": [
+   "Wisława Szymborska",
+   "Olga Tokarczuk",
+   "Marie Antoinette"
+  ]
  }
 ]

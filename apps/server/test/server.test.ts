@@ -1,5 +1,5 @@
 import type { AddressInfo } from "node:net";
-import type { ClientToServer, PlayerState, ScreenState, ServerToClient } from "@imprezownia/shared";
+import { AVATAR_IDS, type ClientToServer, PlayerState, ScreenState, ServerToClient } from "@imprezownia/shared";
 import { io, type Socket } from "socket.io-client";
 import { afterEach, beforeEach, expect, it } from "vitest";
 import { rankResults } from "../src/rooms/Room";
@@ -19,6 +19,7 @@ beforeEach(async () => {
   await new Promise<void>((r) => server.http.listen(0, r));
   url = `http://localhost:${(server.http.address() as AddressInfo).port}`;
   clients = [];
+  seat = 0;
 });
 afterEach(async () => {
   clients.forEach((c) => c.close());
@@ -45,9 +46,11 @@ async function open() {
   if (!r.ok) throw new Error(r.error);
   return { screen, ...r };
 }
+let seat = 0;
 async function join(code: string, name: string) {
   const c = connect();
-  const r = await c.emitWithAck("player:join", { code, name, avatar: "radio" });
+  const avatar = AVATAR_IDS[seat++ % AVATAR_IDS.length]!;
+  const r = await c.emitWithAck("player:join", { code, name, avatar });
   if (!r.ok) throw new Error(r.error);
   await until(() => c.last);
   return { c, token: r.token, id: (c.last as PlayerState).me };
@@ -89,6 +92,10 @@ it("odrzuca zły kod, zajętą ksywkę i śmieciowe dane", async () => {
   await join(code, "Łukasz");
   const c = connect();
   const avatar = "radio" as const;
+  expect(AVATAR_IDS[0]).not.toBe(avatar);
+  expect(await c.emitWithAck("player:join", { code, name: "Ola", avatar: AVATAR_IDS[0] })).toMatchObject({
+    error: "avatar-taken",
+  });
   expect(await c.emitWithAck("player:join", { code, name: "lukasz", avatar })).toMatchObject({
     error: "name-taken",
   });
@@ -101,7 +108,7 @@ it("odrzuca zły kod, zajętą ksywkę i śmieciowe dane", async () => {
   (c as unknown as { emit: (...a: unknown[]) => void }).emit("player:join", null);
   expect(await c.emitWithAck("room:check", { code })).toEqual({
     ok: true,
-    takenAvatars: ["radio"],
+    takenAvatars: [AVATAR_IDS[0]],
   });
 });
 

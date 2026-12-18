@@ -3298,5 +3298,4196 @@
    "Janusz Gajos",
    "Jan Kobuszewski"
   ]
+ },
+ {
+  "id": "q301",
+  "category": "Geografia",
+  "question": "Jaka jest stolica Norwegii?",
+  "answers": [
+   "Oslo",
+   "Bergen",
+   "Sztokholm",
+   "Helsinki"
+  ]
+ },
+ {
+  "id": "q302",
+  "category": "Geografia",
+  "question": "Jaka jest stolica Argentyny?",
+  "answers": [
+   "Buenos Aires",
+   "Santiago",
+   "Montevideo",
+   "Lima"
+  ]
+ },
+ {
+  "id": "q303",
+  "category": "Geografia",
+  "question": "Jaka jest stolica Egiptu?",
+  "answers": [
+   "Kair",
+   "Aleksandria",
+   "Luksor",
+   "Tunis"
+  ]
+ },
+ {
+  "id": "q304",
+  "category": "Geografia",
+  "question": "Jaka jest stolica Japonii?",
+  "answers": [
+   "Tokio",
+   "Osaka",
+   "Kioto",
+   "Seul"
+  ]
+ },
+ {
+  "id": "q305",
+  "category": "Geografia",
+  "question": "Jaka jest stolica Korei Południowej?",
+  "answers": [
+   "Seul",
+   "Pusan",
+   "Pjongjang",
+   "Tokio"
+  ]
+ },
+ {
+  "id": "q306",
+  "category": "Geografia",
+  "question": "Jaka jest stolica Litwy?",
+  "answers": [
+   "Wilno",
+   "Kowno",
+   "Ryga",
+   "Mińsk"
+  ]
+ },
+ {
+  "id": "q307",
+  "category": "Geografia",
+  "question": "Jaka jest stolica Łotwy?",
+  "answers": [
+   "Ryga",
+   "Tallinn",
+   "Wilno",
+   "Kłajpeda"
+  ]
+ },
+ {
+  "id": "q308",
+  "category": "Geografia",
+  "question": "Jaka jest stolica Węgier?",
+  "answers": [
+   "Budapeszt",
+   "Debreczyn",
+   "Bratysława",
+   "Wiedeń"
+  ]
+ },
+ {
+  "id": "q309",
+  "category": "Geografia",
+  "question": "Jaka jest stolica Rumunii?",
+  "answers": [
+   "Bukareszt",
+   "Kluż-Napoka",
+   "Sofia",
+   "Belgrad"
+  ]
+ },
+ {
+  "id": "q310",
+  "category": "Geografia",
+  "question": "Jaka jest stolica Bułgarii?",
+  "answers": [
+   "Sofia",
+   "Warna",
+   "Bukareszt",
+   "Skopje"
+  ]
+ },
+ {
+  "id": "q311",
+  "category": "Geografia",
+  "question": "Jaka jest stolica Chorwacji?",
+  "answers": [
+   "Zagrzeb",
+   "Split",
+   "Dubrownik",
+   "Lublana"
+  ]
+ },
+ {
+  "id": "q312",
+  "category": "Geografia",
+  "question": "Jaka jest stolica Grecji?",
+  "answers": [
+   "Ateny",
+   "Saloniki",
+   "Patras",
+   "Nikozja"
+  ]
+ },
+ {
+  "id": "q313",
+  "category": "Geografia",
+  "question": "Jaka jest stolica Irlandii?",
+  "answers": [
+   "Dublin",
+   "Cork",
+   "Belfast",
+   "Galway"
+  ]
+ },
+ {
+  "id": "q314",
+  "category": "Geografia",
+  "question": "Jaka jest stolica Finlandii?",
+  "answers": [
+   "Helsinki",
+   "Turku",
+   "Tampere",
+   "Tallinn"
+  ]
+ },
+ {
+  "id": "q315",
+  "category": "Geografia",
+  "question": "Jaka jest stolica Danii?",
+  "answers": [
+   "Kopenhaga",
+   "Aarhus",
+   "Oslo",
+   "Malmö"
+  ]
+ },
+ {
+  "id": "q316",
+  "category": "Geografia",
+  "question": "Jaka jest stolica Belgii?",
+  "answers": [
+   "Bruksela",
+   "Antwerpia",
+   "Brugia",
+   "Liège"
+  ]
+ },
+ {
+  "id": "q317",
+  "category": "Geografia",
+  "question": "Jaka jest stolica Holandii?",
+  "answers": [
+   "Amsterdam",
+   "Rotterdam",
+   "Haga",
+   "Utrecht"
+  ]
+ },
+ {
+  "id": "q318",
+  "category": "Geografia",
+  "question": "Jaka jest stolica Indii?",
+  "answers": [
+   "Nowe Delhi",
+   "Mumbaj",
+   "Kalkuta",
+   "Bangalur"
+  ]
+ },
+ {
+  "id": "q319",
+  "category": "Geografia",
+  "question": "Jaka jest stolica Tajlandii?",
+  "answers": [
+   "Bangkok",
+   "Phuket",
+   "Hanoi",
+   "Pattaya"
+  ]
+ },
+ {
+  "id": "q320",
+  "category": "Geografia",
+  "question": "Jaka jest stolica Meksyku?",
+  "answers": [
+   "Meksyk",
+   "Cancún",
+   "Guadalajara",
+   "Monterrey"
+  ]
+ },
+ {
+  "id": "q321",
+  "category": "Geografia",
+  "question": "Jaka jest stolica Kolumbii?",
+  "answers": [
+   "Bogota",
+   "Medellín",
+   "Caracas",
+   "Quito"
+  ]
+ },
+ {
+  "id": "q322",
+  "category": "Geografia",
+  "question": "Jaka jest stolica Chile?",
+  "answers": [
+   "Santiago",
+   "Valparaíso",
+   "Buenos Aires",
+   "La Paz"
+  ]
+ },
+ {
+  "id": "q323",
+  "category": "Geografia",
+  "question": "Jaka jest stolica Ukrainy?",
+  "answers": [
+   "Kijów",
+   "Lwów",
+   "Odessa",
+   "Charków"
+  ]
+ },
+ {
+  "id": "q324",
+  "category": "Geografia",
+  "question": "Jaka jest stolica Gruzji?",
+  "answers": [
+   "Tbilisi",
+   "Batumi",
+   "Erywań",
+   "Baku"
+  ]
+ },
+ {
+  "id": "q325",
+  "category": "Geografia",
+  "question": "Jaka jest stolica Słowacji?",
+  "answers": [
+   "Bratysława",
+   "Koszyce",
+   "Żylina",
+   "Brno"
+  ]
+ },
+ {
+  "id": "q326",
+  "category": "Geografia",
+  "question": "Jaka jest stolica Nigerii?",
+  "answers": [
+   "Abudża",
+   "Lagos",
+   "Akra",
+   "Nairobi"
+  ]
+ },
+ {
+  "id": "q327",
+  "category": "Geografia",
+  "question": "Jaka jest stolica RPA, w której urzęduje rząd?",
+  "answers": [
+   "Pretoria",
+   "Johannesburg",
+   "Durban",
+   "Kapsztad"
+  ]
+ },
+ {
+  "id": "q328",
+  "category": "Geografia",
+  "question": "Jaka jest stolica Kuby?",
+  "answers": [
+   "Hawana",
+   "Santiago de Cuba",
+   "San Juan",
+   "Kingston"
+  ]
+ },
+ {
+  "id": "q329",
+  "category": "Geografia",
+  "question": "Jaka jest stolica Mongolii?",
+  "answers": [
+   "Ułan Bator",
+   "Astana",
+   "Pekin",
+   "Taszkent"
+  ]
+ },
+ {
+  "id": "q330",
+  "category": "Geografia",
+  "question": "Jaka jest stolica Kazachstanu?",
+  "answers": [
+   "Astana",
+   "Ałmaty",
+   "Biszkek",
+   "Taszkent"
+  ]
+ },
+ {
+  "id": "q331",
+  "category": "Geografia",
+  "question": "Jaka jest najdłuższa rzeka Europy?",
+  "answers": [
+   "Wołga",
+   "Dunaj",
+   "Ren",
+   "Dniepr"
+  ]
+ },
+ {
+  "id": "q332",
+  "category": "Geografia",
+  "question": "Przez ile stolic europejskich przepływa Dunaj?",
+  "answers": [
+   "4",
+   "2",
+   "3",
+   "6"
+  ]
+ },
+ {
+  "id": "q333",
+  "category": "Geografia",
+  "question": "W którym państwie leży Wodospad Niagara po stronie „podkowy”?",
+  "answers": [
+   "Kanada",
+   "USA",
+   "Meksyk",
+   "Kuba"
+  ]
+ },
+ {
+  "id": "q334",
+  "category": "Geografia",
+  "question": "Jaki jest najwyższy szczyt świata?",
+  "answers": [
+   "Mount Everest",
+   "K2",
+   "Kangczendzonga",
+   "Mont Blanc"
+  ]
+ },
+ {
+  "id": "q335",
+  "category": "Geografia",
+  "question": "Jaki jest najwyższy szczyt Alp?",
+  "answers": [
+   "Mont Blanc",
+   "Matterhorn",
+   "Großglockner",
+   "Zugspitze"
+  ]
+ },
+ {
+  "id": "q336",
+  "category": "Geografia",
+  "question": "Jakie morze jest najbardziej zasolone i leży najniżej na Ziemi?",
+  "answers": [
+   "Morze Martwe",
+   "Morze Czerwone",
+   "Morze Kaspijskie",
+   "Morze Aralskie"
+  ]
+ },
+ {
+  "id": "q337",
+  "category": "Geografia",
+  "question": "Jakie jest największe jezioro na świecie pod względem powierzchni?",
+  "answers": [
+   "Morze Kaspijskie",
+   "Jezioro Górne",
+   "Bajkał",
+   "Wiktorii"
+  ]
+ },
+ {
+  "id": "q338",
+  "category": "Geografia",
+  "question": "Jaka jest największa wyspa świata?",
+  "answers": [
+   "Grenlandia",
+   "Nowa Gwinea",
+   "Borneo",
+   "Madagaskar"
+  ]
+ },
+ {
+  "id": "q339",
+  "category": "Geografia",
+  "question": "Jaka jest największa pustynia gorąca na świecie?",
+  "answers": [
+   "Sahara",
+   "Gobi",
+   "Kalahari",
+   "Atakama"
+  ]
+ },
+ {
+  "id": "q340",
+  "category": "Geografia",
+  "question": "Na jakim kontynencie leży Mongolia?",
+  "answers": [
+   "Azja",
+   "Europa",
+   "Afryka",
+   "Australia"
+  ]
+ },
+ {
+  "id": "q341",
+  "category": "Geografia",
+  "question": "Które państwo ma kształt buta?",
+  "answers": [
+   "Włochy",
+   "Chile",
+   "Grecja",
+   "Portugalia"
+  ]
+ },
+ {
+  "id": "q342",
+  "category": "Geografia",
+  "question": "W jakim państwie leży Kraków?",
+  "answers": [
+   "Polska",
+   "Czechy",
+   "Słowacja",
+   "Węgry"
+  ]
+ },
+ {
+  "id": "q343",
+  "category": "Geografia",
+  "question": "Które miasto jest stolicą województwa podlaskiego?",
+  "answers": [
+   "Białystok",
+   "Suwałki",
+   "Łomża",
+   "Olsztyn"
+  ]
+ },
+ {
+  "id": "q344",
+  "category": "Geografia",
+  "question": "Które miasto jest stolicą województwa lubuskiego, obok Zielonej Góry?",
+  "answers": [
+   "Gorzów Wielkopolski",
+   "Słubice",
+   "Żary",
+   "Świebodzin"
+  ]
+ },
+ {
+  "id": "q345",
+  "category": "Geografia",
+  "question": "Które miasto jest stolicą województwa świętokrzyskiego?",
+  "answers": [
+   "Kielce",
+   "Radom",
+   "Sandomierz",
+   "Ostrowiec"
+  ]
+ },
+ {
+  "id": "q346",
+  "category": "Geografia",
+  "question": "Które miasto jest stolicą województwa podkarpackiego?",
+  "answers": [
+   "Rzeszów",
+   "Przemyśl",
+   "Krosno",
+   "Tarnów"
+  ]
+ },
+ {
+  "id": "q347",
+  "category": "Geografia",
+  "question": "Które miasto jest stolicą województwa zachodniopomorskiego?",
+  "answers": [
+   "Szczecin",
+   "Koszalin",
+   "Kołobrzeg",
+   "Świnoujście"
+  ]
+ },
+ {
+  "id": "q348",
+  "category": "Geografia",
+  "question": "Które miasto jest stolicą województwa kujawsko-pomorskiego, obok Torunia?",
+  "answers": [
+   "Bydgoszcz",
+   "Włocławek",
+   "Grudziądz",
+   "Inowrocław"
+  ]
+ },
+ {
+  "id": "q349",
+  "category": "Geografia",
+  "question": "Na jakiej wyspie leży Świnoujście w większej części?",
+  "answers": [
+   "Uznam",
+   "Wolin",
+   "Rugia",
+   "Bornholm"
+  ]
+ },
+ {
+  "id": "q350",
+  "category": "Geografia",
+  "question": "Jak nazywa się półwysep, na którego końcu leży Hel?",
+  "answers": [
+   "Hel",
+   "Mierzeja Wiślana",
+   "Rozewie",
+   "Półwysep Sambijski"
+  ]
+ },
+ {
+  "id": "q351",
+  "category": "Geografia",
+  "question": "Która rzeka płynie przez Kraków?",
+  "answers": [
+   "Wisła",
+   "Odra",
+   "Warta",
+   "San"
+  ]
+ },
+ {
+  "id": "q352",
+  "category": "Geografia",
+  "question": "Nad jaką rzeką leży Bydgoszcz?",
+  "answers": [
+   "Brda",
+   "Warta",
+   "Noteć",
+   "Drwęca"
+  ]
+ },
+ {
+  "id": "q353",
+  "category": "Geografia",
+  "question": "Jakie góry oddzielają Europę od Azji?",
+  "answers": [
+   "Ural",
+   "Kaukaz",
+   "Karpaty",
+   "Ałtaj"
+  ]
+ },
+ {
+  "id": "q354",
+  "category": "Geografia",
+  "question": "Jak nazywa się najwyższy wodospad świata?",
+  "answers": [
+   "Salto Angel",
+   "Niagara",
+   "Wiktorii",
+   "Iguazú"
+  ]
+ },
+ {
+  "id": "q355",
+  "category": "Geografia",
+  "question": "W którym państwie leży Stonehenge?",
+  "answers": [
+   "Wielka Brytania",
+   "Irlandia",
+   "Francja",
+   "Norwegia"
+  ]
+ },
+ {
+  "id": "q356",
+  "category": "Geografia",
+  "question": "W którym mieście stoi Statua Wolności?",
+  "answers": [
+   "Nowy Jork",
+   "Waszyngton",
+   "Boston",
+   "Filadelfia"
+  ]
+ },
+ {
+  "id": "q357",
+  "category": "Geografia",
+  "question": "W którym mieście znajduje się Sagrada Família?",
+  "answers": [
+   "Barcelona",
+   "Madryt",
+   "Walencja",
+   "Sewilla"
+  ]
+ },
+ {
+  "id": "q358",
+  "category": "Geografia",
+  "question": "W którym mieście jest Krzywa Wieża?",
+  "answers": [
+   "Piza",
+   "Florencja",
+   "Bolonia",
+   "Wenecja"
+  ]
+ },
+ {
+  "id": "q359",
+  "category": "Geografia",
+  "question": "Gdzie stoi pomnik Chrystusa Zbawiciela z rozpostartymi ramionami?",
+  "answers": [
+   "Rio de Janeiro",
+   "Lizbona",
+   "São Paulo",
+   "Buenos Aires"
+  ]
+ },
+ {
+  "id": "q360",
+  "category": "Geografia",
+  "question": "Jaką walutą płaci się w Wielkiej Brytanii?",
+  "answers": [
+   "funt szterling",
+   "euro",
+   "dolar",
+   "frank"
+  ]
+ },
+ {
+  "id": "q361",
+  "category": "Geografia",
+  "question": "Jaką walutą płaci się w Japonii?",
+  "answers": [
+   "jen",
+   "juan",
+   "won",
+   "rupia"
+  ]
+ },
+ {
+  "id": "q362",
+  "category": "Geografia",
+  "question": "Jaką walutą płaci się w Szwajcarii?",
+  "answers": [
+   "frank szwajcarski",
+   "euro",
+   "korona",
+   "funt"
+  ]
+ },
+ {
+  "id": "q363",
+  "category": "Geografia",
+  "question": "Jaką walutą płaci się w Czechach?",
+  "answers": [
+   "korona czeska",
+   "euro",
+   "złoty",
+   "forint"
+  ]
+ },
+ {
+  "id": "q364",
+  "category": "Geografia",
+  "question": "Jaką walutą płaci się na Węgrzech?",
+  "answers": [
+   "forint",
+   "korona",
+   "lej",
+   "euro"
+  ]
+ },
+ {
+  "id": "q365",
+  "category": "Geografia",
+  "question": "Z ilu mniej więcej wysp składa się Japonia?",
+  "answers": [
+   "kilkunastu tysięcy",
+   "czterech",
+   "około stu",
+   "dwudziestu"
+  ]
+ },
+ {
+  "id": "q366",
+  "category": "Geografia",
+  "question": "Które państwo ma najwięcej mieszkańców na świecie od 2023 roku?",
+  "answers": [
+   "Indie",
+   "Chiny",
+   "USA",
+   "Indonezja"
+  ]
+ },
+ {
+  "id": "q367",
+  "category": "Geografia",
+  "question": "W którym kraju leży Transylwania?",
+  "answers": [
+   "Rumunia",
+   "Węgry",
+   "Bułgaria",
+   "Mołdawia"
+  ]
+ },
+ {
+  "id": "q368",
+  "category": "Geografia",
+  "question": "Na jakiej wyspie leży Reykjavik?",
+  "answers": [
+   "Islandia",
+   "Grenlandia",
+   "Wyspy Owcze",
+   "Irlandia"
+  ]
+ },
+ {
+  "id": "q369",
+  "category": "Geografia",
+  "question": "Które państwo graniczy z Polską od północy przez obwód kaliningradzki?",
+  "answers": [
+   "Rosja",
+   "Litwa",
+   "Łotwa",
+   "Białoruś"
+  ]
+ },
+ {
+  "id": "q370",
+  "category": "Geografia",
+  "question": "Jakie jezioro nazywa się „Morzem Galilejskim”?",
+  "answers": [
+   "Jezioro Tyberiadzkie",
+   "Morze Martwe",
+   "Jezioro Genewskie",
+   "Jezioro Wan"
+  ]
+ },
+ {
+  "id": "q371",
+  "category": "Geografia",
+  "question": "W którym państwie są fiordy Geiranger?",
+  "answers": [
+   "Norwegia",
+   "Szwecja",
+   "Islandia",
+   "Finlandia"
+  ]
+ },
+ {
+  "id": "q372",
+  "category": "Geografia",
+  "question": "Jakie państwo leży w całości w Himalajach i ma flagę z dwóch trójkątów?",
+  "answers": [
+   "Nepal",
+   "Bhutan",
+   "Tybet",
+   "Laos"
+  ]
+ },
+ {
+  "id": "q373",
+  "category": "Kultura",
+  "question": "Kto napisał „Krzyżaków”?",
+  "answers": [
+   "Henryk Sienkiewicz",
+   "Bolesław Prus",
+   "Stefan Żeromski",
+   "Józef Ignacy Kraszewski"
+  ]
+ },
+ {
+  "id": "q374",
+  "category": "Kultura",
+  "question": "Kto napisał „Przedwiośnie”?",
+  "answers": [
+   "Stefan Żeromski",
+   "Bolesław Prus",
+   "Władysław Reymont",
+   "Henryk Sienkiewicz"
+  ]
+ },
+ {
+  "id": "q375",
+  "category": "Kultura",
+  "question": "Kto napisał „Ferdydurke”?",
+  "answers": [
+   "Witold Gombrowicz",
+   "Bruno Schulz",
+   "Stanisław Ignacy Witkiewicz",
+   "Sławomir Mrożek"
+  ]
+ },
+ {
+  "id": "q376",
+  "category": "Kultura",
+  "question": "Kto napisał „Tango”?",
+  "answers": [
+   "Sławomir Mrożek",
+   "Witold Gombrowicz",
+   "Tadeusz Różewicz",
+   "Aleksander Fredro"
+  ]
+ },
+ {
+  "id": "q377",
+  "category": "Kultura",
+  "question": "Kto napisał „Dziady”?",
+  "answers": [
+   "Adam Mickiewicz",
+   "Juliusz Słowacki",
+   "Zygmunt Krasiński",
+   "Cyprian Norwid"
+  ]
+ },
+ {
+  "id": "q378",
+  "category": "Kultura",
+  "question": "Kto napisał „Kordiana”?",
+  "answers": [
+   "Juliusz Słowacki",
+   "Adam Mickiewicz",
+   "Zygmunt Krasiński",
+   "Stanisław Wyspiański"
+  ]
+ },
+ {
+  "id": "q379",
+  "category": "Kultura",
+  "question": "Kto napisał „Balladynę”?",
+  "answers": [
+   "Juliusz Słowacki",
+   "Adam Mickiewicz",
+   "Aleksander Fredro",
+   "Maria Konopnicka"
+  ]
+ },
+ {
+  "id": "q380",
+  "category": "Kultura",
+  "question": "Kto napisał „Rotę”?",
+  "answers": [
+   "Maria Konopnicka",
+   "Eliza Orzeszkowa",
+   "Adam Mickiewicz",
+   "Wisława Szymborska"
+  ]
+ },
+ {
+  "id": "q381",
+  "category": "Kultura",
+  "question": "Kto napisał „Nad Niemnem”?",
+  "answers": [
+   "Eliza Orzeszkowa",
+   "Maria Konopnicka",
+   "Bolesław Prus",
+   "Gabriela Zapolska"
+  ]
+ },
+ {
+  "id": "q382",
+  "category": "Kultura",
+  "question": "Kto napisał „Moralność pani Dulskiej”?",
+  "answers": [
+   "Gabriela Zapolska",
+   "Eliza Orzeszkowa",
+   "Maria Dąbrowska",
+   "Zofia Nałkowska"
+  ]
+ },
+ {
+  "id": "q383",
+  "category": "Kultura",
+  "question": "Kto napisał „Kamienie na szaniec”?",
+  "answers": [
+   "Aleksander Kamiński",
+   "Jan Twardowski",
+   "Melchior Wańkowicz",
+   "Tadeusz Borowski"
+  ]
+ },
+ {
+  "id": "q384",
+  "category": "Kultura",
+  "question": "Kto napisał „Mistrza i Małgorzatę”?",
+  "answers": [
+   "Michaił Bułhakow",
+   "Lew Tołstoj",
+   "Fiodor Dostojewski",
+   "Antoni Czechow"
+  ]
+ },
+ {
+  "id": "q385",
+  "category": "Kultura",
+  "question": "Kto napisał „Zbrodnię i karę”?",
+  "answers": [
+   "Fiodor Dostojewski",
+   "Lew Tołstoj",
+   "Michaił Bułhakow",
+   "Iwan Turgieniew"
+  ]
+ },
+ {
+  "id": "q386",
+  "category": "Kultura",
+  "question": "Kto napisał „Don Kichota”?",
+  "answers": [
+   "Miguel de Cervantes",
+   "Lope de Vega",
+   "Gabriel García Márquez",
+   "Dante Alighieri"
+  ]
+ },
+ {
+  "id": "q387",
+  "category": "Kultura",
+  "question": "Kto napisał „Sto lat samotności”?",
+  "answers": [
+   "Gabriel García Márquez",
+   "Jorge Luis Borges",
+   "Paulo Coelho",
+   "Mario Vargas Llosa"
+  ]
+ },
+ {
+  "id": "q388",
+  "category": "Kultura",
+  "question": "Kto napisał „Rok 1984”?",
+  "answers": [
+   "George Orwell",
+   "Aldous Huxley",
+   "Ray Bradbury",
+   "H.G. Wells"
+  ]
+ },
+ {
+  "id": "q389",
+  "category": "Kultura",
+  "question": "Kto stworzył Sherlocka Holmesa?",
+  "answers": [
+   "Arthur Conan Doyle",
+   "Agatha Christie",
+   "Edgar Allan Poe",
+   "Charles Dickens"
+  ]
+ },
+ {
+  "id": "q390",
+  "category": "Kultura",
+  "question": "Jak nazywa się detektyw Agathy Christie z wąsikiem?",
+  "answers": [
+   "Herkules Poirot",
+   "Sherlock Holmes",
+   "Philip Marlowe",
+   "komisarz Maigret"
+  ]
+ },
+ {
+  "id": "q391",
+  "category": "Kultura",
+  "question": "Kto napisał „Opowieść wigilijną”?",
+  "answers": [
+   "Charles Dickens",
+   "Mark Twain",
+   "Oscar Wilde",
+   "Lewis Carroll"
+  ]
+ },
+ {
+  "id": "q392",
+  "category": "Kultura",
+  "question": "Kto napisał „Alicję w Krainie Czarów”?",
+  "answers": [
+   "Lewis Carroll",
+   "J.M. Barrie",
+   "Roald Dahl",
+   "C.S. Lewis"
+  ]
+ },
+ {
+  "id": "q393",
+  "category": "Kultura",
+  "question": "Jak nazywa się chłopiec, który nie chciał dorosnąć?",
+  "answers": [
+   "Piotruś Pan",
+   "Pinokio",
+   "Kajtuś",
+   "Tomek Sawyer"
+  ]
+ },
+ {
+  "id": "q394",
+  "category": "Kultura",
+  "question": "Kto napisał „Przygody Tomka Sawyera”?",
+  "answers": [
+   "Mark Twain",
+   "Jack London",
+   "Charles Dickens",
+   "Herman Melville"
+  ]
+ },
+ {
+  "id": "q395",
+  "category": "Kultura",
+  "question": "Kto napisał „Moby Dicka”?",
+  "answers": [
+   "Herman Melville",
+   "Jack London",
+   "Ernest Hemingway",
+   "Mark Twain"
+  ]
+ },
+ {
+  "id": "q396",
+  "category": "Kultura",
+  "question": "Kto napisał „Starego człowieka i morze”?",
+  "answers": [
+   "Ernest Hemingway",
+   "John Steinbeck",
+   "William Faulkner",
+   "Jack London"
+  ]
+ },
+ {
+  "id": "q397",
+  "category": "Kultura",
+  "question": "Kto stworzył Muminki?",
+  "answers": [
+   "Tove Jansson",
+   "Astrid Lindgren",
+   "Selma Lagerlöf",
+   "Hans Christian Andersen"
+  ]
+ },
+ {
+  "id": "q398",
+  "category": "Kultura",
+  "question": "Kto napisał „Pippi Pończoszankę”?",
+  "answers": [
+   "Astrid Lindgren",
+   "Tove Jansson",
+   "Selma Lagerlöf",
+   "Roald Dahl"
+  ]
+ },
+ {
+  "id": "q399",
+  "category": "Kultura",
+  "question": "Kto napisał „Brzydkie kaczątko”?",
+  "answers": [
+   "Hans Christian Andersen",
+   "bracia Grimm",
+   "Charles Perrault",
+   "Ezop"
+  ]
+ },
+ {
+  "id": "q400",
+  "category": "Kultura",
+  "question": "Kto napisał „Kubusia Puchatka”?",
+  "answers": [
+   "A.A. Milne",
+   "Lewis Carroll",
+   "Beatrix Potter",
+   "Roald Dahl"
+  ]
+ },
+ {
+  "id": "q401",
+  "category": "Kultura",
+  "question": "Kto napisał „Hobbita”?",
+  "answers": [
+   "J.R.R. Tolkien",
+   "C.S. Lewis",
+   "George R.R. Martin",
+   "Terry Pratchett"
+  ]
+ },
+ {
+  "id": "q402",
+  "category": "Kultura",
+  "question": "Kto napisał „Opowieści z Narnii”?",
+  "answers": [
+   "C.S. Lewis",
+   "J.R.R. Tolkien",
+   "Philip Pullman",
+   "J.K. Rowling"
+  ]
+ },
+ {
+  "id": "q403",
+  "category": "Kultura",
+  "question": "Kto napisał „Grę o tron”?",
+  "answers": [
+   "George R.R. Martin",
+   "J.R.R. Tolkien",
+   "Andrzej Sapkowski",
+   "Stephen King"
+  ]
+ },
+ {
+  "id": "q404",
+  "category": "Kultura",
+  "question": "Kto napisał „Lśnienie”?",
+  "answers": [
+   "Stephen King",
+   "Dean Koontz",
+   "Edgar Allan Poe",
+   "H.P. Lovecraft"
+  ]
+ },
+ {
+  "id": "q405",
+  "category": "Kultura",
+  "question": "Kto dostał literackiego Nobla w 2018 roku, ogłoszonego rok później?",
+  "answers": [
+   "Olga Tokarczuk",
+   "Wisława Szymborska",
+   "Czesław Miłosz",
+   "Herta Müller"
+  ]
+ },
+ {
+  "id": "q406",
+  "category": "Kultura",
+  "question": "Kto dostał literackiego Nobla w 1980 roku?",
+  "answers": [
+   "Czesław Miłosz",
+   "Wisława Szymborska",
+   "Zbigniew Herbert",
+   "Tadeusz Różewicz"
+  ]
+ },
+ {
+  "id": "q407",
+  "category": "Kultura",
+  "question": "Kto napisał „Bieguni”?",
+  "answers": [
+   "Olga Tokarczuk",
+   "Dorota Masłowska",
+   "Wisława Szymborska",
+   "Joanna Bator"
+  ]
+ },
+ {
+  "id": "q408",
+  "category": "Kultura",
+  "question": "Kto stworzył postać pana Cogito?",
+  "answers": [
+   "Zbigniew Herbert",
+   "Czesław Miłosz",
+   "Tadeusz Różewicz",
+   "Stanisław Barańczak"
+  ]
+ },
+ {
+  "id": "q409",
+  "category": "Kultura",
+  "question": "Kto wyreżyserował „Krótki film o zabijaniu”?",
+  "answers": [
+   "Krzysztof Kieślowski",
+   "Andrzej Wajda",
+   "Roman Polański",
+   "Krzysztof Zanussi"
+  ]
+ },
+ {
+  "id": "q410",
+  "category": "Kultura",
+  "question": "Kto wyreżyserował „Pianistę”?",
+  "answers": [
+   "Roman Polański",
+   "Andrzej Wajda",
+   "Agnieszka Holland",
+   "Jerzy Hoffman"
+  ]
+ },
+ {
+  "id": "q411",
+  "category": "Kultura",
+  "question": "Za który film Paweł Pawlikowski dostał Oscara?",
+  "answers": [
+   "Ida",
+   "Zimna wojna",
+   "Boże Ciało",
+   "Pianista"
+  ]
+ },
+ {
+  "id": "q412",
+  "category": "Kultura",
+  "question": "Kto wyreżyserował „Potop” z 1974 roku?",
+  "answers": [
+   "Jerzy Hoffman",
+   "Andrzej Wajda",
+   "Jerzy Kawalerowicz",
+   "Sylwester Chęciński"
+  ]
+ },
+ {
+  "id": "q413",
+  "category": "Kultura",
+  "question": "Kto wyreżyserował „Ziemię obiecaną”?",
+  "answers": [
+   "Andrzej Wajda",
+   "Krzysztof Kieślowski",
+   "Jerzy Hoffman",
+   "Kazimierz Kutz"
+  ]
+ },
+ {
+  "id": "q414",
+  "category": "Kultura",
+  "question": "W którym filmie pada zdanie „Ty wiesz, kto ja jestem?”, a bohater nazywa się Kargul?",
+  "answers": [
+   "Sami swoi",
+   "Rejs",
+   "Miś",
+   "Kogel-mogel"
+  ]
+ },
+ {
+  "id": "q415",
+  "category": "Kultura",
+  "question": "Jak nazywał się bohater serialu „Czterdziestolatek”?",
+  "answers": [
+   "Stefan Karwowski",
+   "Stanisław Anioł",
+   "Jan Kos",
+   "Franek Dolas"
+  ]
+ },
+ {
+  "id": "q416",
+  "category": "Kultura",
+  "question": "W jakim serialu występuje Ranczo w Wilkowyjach?",
+  "answers": [
+   "Ranczo",
+   "Plebania",
+   "Złotopolscy",
+   "Klan"
+  ]
+ },
+ {
+  "id": "q417",
+  "category": "Kultura",
+  "question": "Jak nazywa się miasteczko z serialu „Ojciec Mateusz”?",
+  "answers": [
+   "Sandomierz",
+   "Kazimierz Dolny",
+   "Pułtusk",
+   "Lublin"
+  ]
+ },
+ {
+  "id": "q418",
+  "category": "Kultura",
+  "question": "Kto zagrał Jamesa Bonda jako pierwszy w kinowej serii?",
+  "answers": [
+   "Sean Connery",
+   "Roger Moore",
+   "Daniel Craig",
+   "Pierce Brosnan"
+  ]
+ },
+ {
+  "id": "q419",
+  "category": "Kultura",
+  "question": "Jak nazywa się zielony stwór z bagien w filmie animowanym DreamWorks?",
+  "answers": [
+   "Shrek",
+   "Grinch",
+   "Hulk",
+   "Yoda"
+  ]
+ },
+ {
+  "id": "q420",
+  "category": "Kultura",
+  "question": "Jak nazywa się mistrz Jedi, który mówi z szykiem przestawnym?",
+  "answers": [
+   "Yoda",
+   "Obi-Wan",
+   "Luke",
+   "Mace Windu"
+  ]
+ },
+ {
+  "id": "q421",
+  "category": "Kultura",
+  "question": "Kto jest ojcem Luke’a Skywalkera?",
+  "answers": [
+   "Darth Vader",
+   "Obi-Wan Kenobi",
+   "Han Solo",
+   "Imperator"
+  ]
+ },
+ {
+  "id": "q422",
+  "category": "Kultura",
+  "question": "Jak nazywa się kowboj z „Toy Story”?",
+  "answers": [
+   "Chudy",
+   "Buzz",
+   "Pan Bulwa",
+   "Rex"
+  ]
+ },
+ {
+  "id": "q423",
+  "category": "Kultura",
+  "question": "Jak nazywa się królowa lodu z „Krainy lodu”?",
+  "answers": [
+   "Elsa",
+   "Anna",
+   "Roszpunka",
+   "Aurora"
+  ]
+ },
+ {
+  "id": "q424",
+  "category": "Kultura",
+  "question": "Jakim zwierzęciem jest Nemo?",
+  "answers": [
+   "błazenek",
+   "skalar",
+   "rekin",
+   "ośmiornica"
+  ]
+ },
+ {
+  "id": "q425",
+  "category": "Kultura",
+  "question": "Kto zagrał Forresta Gumpa?",
+  "answers": [
+   "Tom Hanks",
+   "Tom Cruise",
+   "Kevin Costner",
+   "Robin Williams"
+  ]
+ },
+ {
+  "id": "q426",
+  "category": "Kultura",
+  "question": "Który film opowiada o rekinie atakującym plażowiczów?",
+  "answers": [
+   "Szczęki",
+   "Głębia",
+   "Orka",
+   "Titanic"
+  ]
+ },
+ {
+  "id": "q427",
+  "category": "Kultura",
+  "question": "Jak nazywa się kot ścigający mysz Jerry’ego?",
+  "answers": [
+   "Tom",
+   "Sylwester",
+   "Garfield",
+   "Filemon"
+  ]
+ },
+ {
+  "id": "q428",
+  "category": "Kultura",
+  "question": "Jak miał na imię stary, mądry kot, przyjaciel Filemona?",
+  "answers": [
+   "Bonifacy",
+   "Mruczek",
+   "Filip",
+   "Kleks"
+  ]
+ },
+ {
+  "id": "q429",
+  "category": "Kultura",
+  "question": "Jak nazywa się zespół, w którym śpiewał Grzegorz Ciechowski?",
+  "answers": [
+   "Republika",
+   "Lady Pank",
+   "Perfect",
+   "Kult"
+  ]
+ },
+ {
+  "id": "q430",
+  "category": "Kultura",
+  "question": "Kto jest liderem zespołu Kult?",
+  "answers": [
+   "Kazik Staszewski",
+   "Muniek Staszczyk",
+   "Grzegorz Markowski",
+   "Jan Borysewicz"
+  ]
+ },
+ {
+  "id": "q431",
+  "category": "Kultura",
+  "question": "Kto śpiewał w zespole Perfect?",
+  "answers": [
+   "Grzegorz Markowski",
+   "Zbigniew Hołdys",
+   "Janusz Panasewicz",
+   "Kazik Staszewski"
+  ]
+ },
+ {
+  "id": "q432",
+  "category": "Kultura",
+  "question": "Kto napisał przebój „Jolka, Jolka pamiętasz”?",
+  "answers": [
+   "Budka Suflera",
+   "Lady Pank",
+   "Perfect",
+   "Kombi"
+  ]
+ },
+ {
+  "id": "q433",
+  "category": "Kultura",
+  "question": "Który zespół śpiewał „Mniej niż zero”?",
+  "answers": [
+   "Lady Pank",
+   "Perfect",
+   "Republika",
+   "Maanam"
+  ]
+ },
+ {
+  "id": "q434",
+  "category": "Kultura",
+  "question": "Kto śpiewał w zespole Maanam?",
+  "answers": [
+   "Kora",
+   "Kasia Kowalska",
+   "Edyta Bartosiewicz",
+   "Małgorzata Ostrowska"
+  ]
+ },
+ {
+  "id": "q435",
+  "category": "Kultura",
+  "question": "Kto skomponował „Bolero”?",
+  "answers": [
+   "Maurice Ravel",
+   "Claude Debussy",
+   "Johann Strauss",
+   "Antonín Dvořák"
+  ]
+ },
+ {
+  "id": "q436",
+  "category": "Kultura",
+  "question": "Kto skomponował „Dla Elizy”?",
+  "answers": [
+   "Ludwig van Beethoven",
+   "Wolfgang Amadeus Mozart",
+   "Fryderyk Chopin",
+   "Franz Schubert"
+  ]
+ },
+ {
+  "id": "q437",
+  "category": "Kultura",
+  "question": "Kto skomponował operę „Straszny dwór”?",
+  "answers": [
+   "Stanisław Moniuszko",
+   "Karol Szymanowski",
+   "Fryderyk Chopin",
+   "Henryk Wieniawski"
+  ]
+ },
+ {
+  "id": "q438",
+  "category": "Kultura",
+  "question": "Kto skomponował „Czarodziejski flet”?",
+  "answers": [
+   "Wolfgang Amadeus Mozart",
+   "Joseph Haydn",
+   "Ludwig van Beethoven",
+   "Richard Wagner"
+  ]
+ },
+ {
+  "id": "q439",
+  "category": "Kultura",
+  "question": "Ile symfonii skomponował Beethoven?",
+  "answers": [
+   "9",
+   "5",
+   "12",
+   "21"
+  ]
+ },
+ {
+  "id": "q440",
+  "category": "Kultura",
+  "question": "Kto wyrzeźbił Dawida, który stoi we Florencji?",
+  "answers": [
+   "Michał Anioł",
+   "Donatello",
+   "Leonardo da Vinci",
+   "Rafael"
+  ]
+ },
+ {
+  "id": "q441",
+  "category": "Kultura",
+  "question": "Kto namalował sufit Kaplicy Sykstyńskiej?",
+  "answers": [
+   "Michał Anioł",
+   "Rafael",
+   "Leonardo da Vinci",
+   "Botticelli"
+  ]
+ },
+ {
+  "id": "q442",
+  "category": "Kultura",
+  "question": "Kto namalował „Narodziny Wenus”?",
+  "answers": [
+   "Sandro Botticelli",
+   "Tycjan",
+   "Rafael",
+   "Caravaggio"
+  ]
+ },
+ {
+  "id": "q443",
+  "category": "Kultura",
+  "question": "Kto namalował „Słoneczniki”?",
+  "answers": [
+   "Vincent van Gogh",
+   "Claude Monet",
+   "Paul Cézanne",
+   "Paul Gauguin"
+  ]
+ },
+ {
+  "id": "q444",
+  "category": "Kultura",
+  "question": "Kto namalował „Dziewczynę z perłą”?",
+  "answers": [
+   "Jan Vermeer",
+   "Rembrandt",
+   "Rubens",
+   "Frans Hals"
+  ]
+ },
+ {
+  "id": "q445",
+  "category": "Kultura",
+  "question": "Kto namalował „Guernikę”?",
+  "answers": [
+   "Pablo Picasso",
+   "Salvador Dalí",
+   "Joan Miró",
+   "Francisco Goya"
+  ]
+ },
+ {
+  "id": "q446",
+  "category": "Kultura",
+  "question": "Kto namalował miękkie, cieknące zegary?",
+  "answers": [
+   "Salvador Dalí",
+   "René Magritte",
+   "Pablo Picasso",
+   "Max Ernst"
+  ]
+ },
+ {
+  "id": "q447",
+  "category": "Kultura",
+  "question": "Kto namalował „Hołd pruski”?",
+  "answers": [
+   "Jan Matejko",
+   "Józef Chełmoński",
+   "Jacek Malczewski",
+   "Artur Grottger"
+  ]
+ },
+ {
+  "id": "q448",
+  "category": "Kultura",
+  "question": "Kto namalował „Babie lato” i „Czwórkę”?",
+  "answers": [
+   "Józef Chełmoński",
+   "Jan Matejko",
+   "Józef Brandt",
+   "Julian Fałat"
+  ]
+ },
+ {
+  "id": "q449",
+  "category": "Kultura",
+  "question": "Którego malarza nazywano Witkacym?",
+  "answers": [
+   "Stanisław Ignacy Witkiewicz",
+   "Stanisław Wyspiański",
+   "Jacek Malczewski",
+   "Tadeusz Kantor"
+  ]
+ },
+ {
+  "id": "q450",
+  "category": "Kultura",
+  "question": "Kto stworzył obrazy z dziwnymi, apokaliptycznymi pejzażami i pochodził z Sanoka?",
+  "answers": [
+   "Zdzisław Beksiński",
+   "Jerzy Duda-Gracz",
+   "Tamara Łempicka",
+   "Edward Dwurnik"
+  ]
+ },
+ {
+  "id": "q451",
+  "category": "Przyroda",
+  "question": "Jak nazywa się młode konia?",
+  "answers": [
+   "źrebię",
+   "cielę",
+   "koźlę",
+   "prosię"
+  ]
+ },
+ {
+  "id": "q452",
+  "category": "Przyroda",
+  "question": "Jak nazywa się młode kozy?",
+  "answers": [
+   "koźlę",
+   "jagnię",
+   "cielę",
+   "źrebię"
+  ]
+ },
+ {
+  "id": "q453",
+  "category": "Przyroda",
+  "question": "Jak nazywa się samiec indyka?",
+  "answers": [
+   "indor",
+   "gąsior",
+   "kogut",
+   "kaczor"
+  ]
+ },
+ {
+  "id": "q454",
+  "category": "Przyroda",
+  "question": "Jak nazywa się samiec gęsi?",
+  "answers": [
+   "gąsior",
+   "kaczor",
+   "indor",
+   "kapłon"
+  ]
+ },
+ {
+  "id": "q455",
+  "category": "Przyroda",
+  "question": "Jak nazywa się samica jelenia?",
+  "answers": [
+   "łania",
+   "sarna",
+   "klempa",
+   "locha"
+  ]
+ },
+ {
+  "id": "q456",
+  "category": "Przyroda",
+  "question": "Jak nazywa się samica łosia?",
+  "answers": [
+   "klempa",
+   "łania",
+   "locha",
+   "wadera"
+  ]
+ },
+ {
+  "id": "q457",
+  "category": "Przyroda",
+  "question": "Jak nazywa się samica wilka?",
+  "answers": [
+   "wadera",
+   "lisica",
+   "klempa",
+   "locha"
+  ]
+ },
+ {
+  "id": "q458",
+  "category": "Przyroda",
+  "question": "Jak myśliwi nazywają ogon zająca?",
+  "answers": [
+   "omyk",
+   "kita",
+   "chwost",
+   "pióro"
+  ]
+ },
+ {
+  "id": "q459",
+  "category": "Przyroda",
+  "question": "Jak myśliwi nazywają ogon lisa?",
+  "answers": [
+   "kita",
+   "omyk",
+   "szczotka",
+   "pędzel"
+  ]
+ },
+ {
+  "id": "q460",
+  "category": "Przyroda",
+  "question": "Który ptak jest symbolem pokoju?",
+  "answers": [
+   "gołąb",
+   "bocian",
+   "łabędź",
+   "wróbel"
+  ]
+ },
+ {
+  "id": "q461",
+  "category": "Przyroda",
+  "question": "Który ptak potrafi latać do tyłu?",
+  "answers": [
+   "koliber",
+   "jaskółka",
+   "sokół",
+   "jerzyk"
+  ]
+ },
+ {
+  "id": "q462",
+  "category": "Przyroda",
+  "question": "Który ptak ma największą rozpiętość skrzydeł?",
+  "answers": [
+   "albatros wędrowny",
+   "kondor",
+   "orzeł przedni",
+   "pelikan"
+  ]
+ },
+ {
+  "id": "q463",
+  "category": "Przyroda",
+  "question": "Który ptak nurkuje najszybciej, pikując na ofiarę?",
+  "answers": [
+   "sokół wędrowny",
+   "orzeł bielik",
+   "jastrząb",
+   "myszołów"
+  ]
+ },
+ {
+  "id": "q464",
+  "category": "Przyroda",
+  "question": "Dokąd odlatują na zimę polskie bociany?",
+  "answers": [
+   "do Afryki",
+   "do Hiszpanii",
+   "do Azji",
+   "nie odlatują"
+  ]
+ },
+ {
+  "id": "q465",
+  "category": "Przyroda",
+  "question": "Ile skrzydeł ma pszczoła?",
+  "answers": [
+   "4",
+   "2",
+   "6",
+   "8"
+  ]
+ },
+ {
+  "id": "q466",
+  "category": "Przyroda",
+  "question": "Ile oczu ma zwykle pająk?",
+  "answers": [
+   "8",
+   "2",
+   "4",
+   "6"
+  ]
+ },
+ {
+  "id": "q467",
+  "category": "Przyroda",
+  "question": "Które zwierzę lądowe ma najdłuższą ciążę, prawie dwa lata?",
+  "answers": [
+   "słoń",
+   "żyrafa",
+   "nosorożec",
+   "wielbłąd"
+  ]
+ },
+ {
+  "id": "q468",
+  "category": "Przyroda",
+  "question": "Jakiego koloru jest skóra niedźwiedzia polarnego?",
+  "answers": [
+   "czarna",
+   "biała",
+   "różowa",
+   "szara"
+  ]
+ },
+ {
+  "id": "q469",
+  "category": "Przyroda",
+  "question": "Z czego słynie aksolotl?",
+  "answers": [
+   "odtwarza utracone kończyny",
+   "zmienia kolor",
+   "świeci w ciemności",
+   "lata"
+  ]
+ },
+ {
+  "id": "q470",
+  "category": "Przyroda",
+  "question": "Które zwierzę ma niepowtarzalny wzór na nosie, jak linie papilarne?",
+  "answers": [
+   "pies",
+   "kot",
+   "koń",
+   "kura"
+  ]
+ },
+ {
+  "id": "q471",
+  "category": "Przyroda",
+  "question": "Jakie zwierzę jest w logo WWF?",
+  "answers": [
+   "panda wielka",
+   "tygrys",
+   "słoń",
+   "koala"
+  ]
+ },
+ {
+  "id": "q472",
+  "category": "Przyroda",
+  "question": "Które zwierzę przesypia nawet 20 godzin na dobę?",
+  "answers": [
+   "koala",
+   "żyrafa",
+   "koń",
+   "wiewiórka"
+  ]
+ },
+ {
+  "id": "q473",
+  "category": "Przyroda",
+  "question": "Jak nazywa się larwa żaby?",
+  "answers": [
+   "kijanka",
+   "poczwarka",
+   "gąsienica",
+   "czerw"
+  ]
+ },
+ {
+  "id": "q474",
+  "category": "Przyroda",
+  "question": "Jak nazywa się larwa motyla?",
+  "answers": [
+   "gąsienica",
+   "kijanka",
+   "pędrak",
+   "narybek"
+  ]
+ },
+ {
+  "id": "q475",
+  "category": "Przyroda",
+  "question": "Jaki jest największy ssak lądowy?",
+  "answers": [
+   "słoń afrykański",
+   "nosorożec biały",
+   "hipopotam",
+   "żyrafa"
+  ]
+ },
+ {
+  "id": "q476",
+  "category": "Przyroda",
+  "question": "Który ssak ma dziób i składa jaja?",
+  "answers": [
+   "dziobak",
+   "pancernik",
+   "mrówkojad",
+   "wydra"
+  ]
+ },
+ {
+  "id": "q477",
+  "category": "Przyroda",
+  "question": "Czym żywią się głównie mrówkojady?",
+  "answers": [
+   "mrówkami i termitami",
+   "liśćmi",
+   "rybami",
+   "owocami"
+  ]
+ },
+ {
+  "id": "q478",
+  "category": "Przyroda",
+  "question": "Który liść jest na fladze Kanady?",
+  "answers": [
+   "klonu",
+   "dębu",
+   "brzozy",
+   "lipy"
+  ]
+ },
+ {
+  "id": "q479",
+  "category": "Przyroda",
+  "question": "Który kwiat kojarzy się z Holandią?",
+  "answers": [
+   "tulipan",
+   "róża",
+   "słonecznik",
+   "stokrotka"
+  ]
+ },
+ {
+  "id": "q480",
+  "category": "Przyroda",
+  "question": "Jaki kwiat według legendy kwitnie w noc świętojańską?",
+  "answers": [
+   "kwiat paproci",
+   "lilia",
+   "róża",
+   "mak"
+  ]
+ },
+ {
+  "id": "q481",
+  "category": "Przyroda",
+  "question": "Które warzywo botanicznie jest owocem?",
+  "answers": [
+   "pomidor",
+   "marchewka",
+   "ziemniak",
+   "seler"
+  ]
+ },
+ {
+  "id": "q482",
+  "category": "Przyroda",
+  "question": "Jak nazywa się największy pojedynczy kwiat świata?",
+  "answers": [
+   "bukietnica Arnolda",
+   "lotos",
+   "słonecznik",
+   "storczyk"
+  ]
+ },
+ {
+  "id": "q483",
+  "category": "Przyroda",
+  "question": "Jaki grzyb nazywa się też prawdziwkiem?",
+  "answers": [
+   "borowik szlachetny",
+   "podgrzybek",
+   "kurka",
+   "maślak"
+  ]
+ },
+ {
+  "id": "q484",
+  "category": "Przyroda",
+  "question": "Który grzyb ma czerwony kapelusz w białe kropki?",
+  "answers": [
+   "muchomor czerwony",
+   "kania",
+   "koźlarz",
+   "gąska"
+  ]
+ },
+ {
+  "id": "q485",
+  "category": "Przyroda",
+  "question": "Ile lat może żyć żółw olbrzymi?",
+  "answers": [
+   "ponad 150",
+   "około 20",
+   "około 50",
+   "około 10"
+  ]
+ },
+ {
+  "id": "q486",
+  "category": "Przyroda",
+  "question": "Które zwierzę zmienia sierść na zimę na białą?",
+  "answers": [
+   "gronostaj",
+   "lis",
+   "borsuk",
+   "kuna"
+  ]
+ },
+ {
+  "id": "q487",
+  "category": "Przyroda",
+  "question": "Które z tych zwierząt zapada w sen zimowy?",
+  "answers": [
+   "jeż",
+   "wiewiórka",
+   "lis",
+   "zając"
+  ]
+ },
+ {
+  "id": "q488",
+  "category": "Przyroda",
+  "question": "Który ssak morski ma długie kły?",
+  "answers": [
+   "mors",
+   "foka",
+   "delfin",
+   "manat"
+  ]
+ },
+ {
+  "id": "q489",
+  "category": "Przyroda",
+  "question": "Jakiego koloru krew ma ośmiornica?",
+  "answers": [
+   "niebieskiego",
+   "czerwonego",
+   "zielonego",
+   "żółtego"
+  ]
+ },
+ {
+  "id": "q490",
+  "category": "Nauka",
+  "question": "Ile wynosi pierwiastek kwadratowy ze 144?",
+  "answers": [
+   "12",
+   "14",
+   "11",
+   "16"
+  ]
+ },
+ {
+  "id": "q491",
+  "category": "Nauka",
+  "question": "Ile to jest 7 razy 8?",
+  "answers": [
+   "56",
+   "54",
+   "48",
+   "64"
+  ]
+ },
+ {
+  "id": "q492",
+  "category": "Nauka",
+  "question": "Ile minut ma doba?",
+  "answers": [
+   "1440",
+   "1240",
+   "1400",
+   "1600"
+  ]
+ },
+ {
+  "id": "q493",
+  "category": "Nauka",
+  "question": "Ile sekund ma godzina?",
+  "answers": [
+   "3600",
+   "360",
+   "6000",
+   "1800"
+  ]
+ },
+ {
+  "id": "q494",
+  "category": "Nauka",
+  "question": "Ile wynosi w przybliżeniu liczba pi?",
+  "answers": [
+   "3,14",
+   "2,71",
+   "1,62",
+   "3,41"
+  ]
+ },
+ {
+  "id": "q495",
+  "category": "Nauka",
+  "question": "Ile krawędzi ma sześcian?",
+  "answers": [
+   "12",
+   "8",
+   "6",
+   "10"
+  ]
+ },
+ {
+  "id": "q496",
+  "category": "Nauka",
+  "question": "Ile wierzchołków ma sześcian?",
+  "answers": [
+   "8",
+   "6",
+   "12",
+   "4"
+  ]
+ },
+ {
+  "id": "q497",
+  "category": "Nauka",
+  "question": "Ile wynosi 2 do potęgi 10?",
+  "answers": [
+   "1024",
+   "1000",
+   "512",
+   "2048"
+  ]
+ },
+ {
+  "id": "q498",
+  "category": "Nauka",
+  "question": "Jak zapisuje się liczbę 50 cyframi rzymskimi?",
+  "answers": [
+   "L",
+   "C",
+   "D",
+   "V"
+  ]
+ },
+ {
+  "id": "q499",
+  "category": "Nauka",
+  "question": "Jak zapisuje się liczbę 1000 cyframi rzymskimi?",
+  "answers": [
+   "M",
+   "C",
+   "D",
+   "K"
+  ]
+ },
+ {
+  "id": "q500",
+  "category": "Nauka",
+  "question": "W ilu stopniach Fahrenheita zamarza woda?",
+  "answers": [
+   "32",
+   "0",
+   "100",
+   "212"
+  ]
+ },
+ {
+  "id": "q501",
+  "category": "Nauka",
+  "question": "Ile stopni Celsjusza ma zero absolutne, w zaokrągleniu?",
+  "answers": [
+   "−273",
+   "−100",
+   "0",
+   "−459"
+  ]
+ },
+ {
+  "id": "q502",
+  "category": "Nauka",
+  "question": "Jaki pierwiastek ma symbol O?",
+  "answers": [
+   "tlen",
+   "osm",
+   "złoto",
+   "ołów"
+  ]
+ },
+ {
+  "id": "q503",
+  "category": "Nauka",
+  "question": "Jaki pierwiastek ma symbol C?",
+  "answers": [
+   "węgiel",
+   "wapń",
+   "chlor",
+   "miedź"
+  ]
+ },
+ {
+  "id": "q504",
+  "category": "Nauka",
+  "question": "Jaki pierwiastek ma symbol Cu?",
+  "answers": [
+   "miedź",
+   "kobalt",
+   "chrom",
+   "cez"
+  ]
+ },
+ {
+  "id": "q505",
+  "category": "Nauka",
+  "question": "Jaki pierwiastek ma symbol He?",
+  "answers": [
+   "hel",
+   "wodór",
+   "hafn",
+   "holm"
+  ]
+ },
+ {
+  "id": "q506",
+  "category": "Nauka",
+  "question": "Jaki pierwiastek ma symbol N?",
+  "answers": [
+   "azot",
+   "sód",
+   "neon",
+   "nikiel"
+  ]
+ },
+ {
+  "id": "q507",
+  "category": "Nauka",
+  "question": "Jaki pierwiastek ma symbol Ca?",
+  "answers": [
+   "wapń",
+   "węgiel",
+   "kadm",
+   "cez"
+  ]
+ },
+ {
+  "id": "q508",
+  "category": "Nauka",
+  "question": "Jaki pierwiastek ma symbol Zn?",
+  "answers": [
+   "cynk",
+   "cyna",
+   "cyrkon",
+   "złoto"
+  ]
+ },
+ {
+  "id": "q509",
+  "category": "Nauka",
+  "question": "Jaki gaz sprawia, że balony z odpustu unoszą się do góry?",
+  "answers": [
+   "hel",
+   "tlen",
+   "azot",
+   "dwutlenek węgla"
+  ]
+ },
+ {
+  "id": "q510",
+  "category": "Nauka",
+  "question": "Jaki gaz w stratosferze chroni Ziemię przed promieniowaniem UV?",
+  "answers": [
+   "ozon",
+   "azot",
+   "argon",
+   "metan"
+  ]
+ },
+ {
+  "id": "q511",
+  "category": "Nauka",
+  "question": "Jaki jest wzór chemiczny soli kuchennej?",
+  "answers": [
+   "NaCl",
+   "KCl",
+   "NaOH",
+   "CaCO3"
+  ]
+ },
+ {
+  "id": "q512",
+  "category": "Nauka",
+  "question": "Jaki jest wzór dwutlenku węgla?",
+  "answers": [
+   "CO2",
+   "CO",
+   "O2",
+   "C2O"
+  ]
+ },
+ {
+  "id": "q513",
+  "category": "Nauka",
+  "question": "Co oznacza skrót DNA?",
+  "answers": [
+   "kwas deoksyrybonukleinowy",
+   "kwas rybonukleinowy",
+   "białko strukturalne",
+   "enzym trawienny"
+  ]
+ },
+ {
+  "id": "q514",
+  "category": "Nauka",
+  "question": "Ile chromosomów ma zwykle człowiek?",
+  "answers": [
+   "46",
+   "23",
+   "44",
+   "48"
+  ]
+ },
+ {
+  "id": "q515",
+  "category": "Nauka",
+  "question": "Która grupa krwi to uniwersalny dawca?",
+  "answers": [
+   "0 Rh−",
+   "AB Rh+",
+   "A Rh+",
+   "B Rh−"
+  ]
+ },
+ {
+  "id": "q516",
+  "category": "Nauka",
+  "question": "Który narząd oczyszcza krew i wytwarza mocz?",
+  "answers": [
+   "nerki",
+   "wątroba",
+   "śledziona",
+   "płuca"
+  ]
+ },
+ {
+  "id": "q517",
+  "category": "Nauka",
+  "question": "Który gruczoł w ciele człowieka jest największy?",
+  "answers": [
+   "wątroba",
+   "trzustka",
+   "tarczyca",
+   "śledziona"
+  ]
+ },
+ {
+  "id": "q518",
+  "category": "Nauka",
+  "question": "W której części ciała jest najmniejsza kość człowieka?",
+  "answers": [
+   "w uchu",
+   "w palcu stopy",
+   "w nosie",
+   "w nadgarstku"
+  ]
+ },
+ {
+  "id": "q519",
+  "category": "Nauka",
+  "question": "Jak nazywa się kolorowa część oka?",
+  "answers": [
+   "tęczówka",
+   "źrenica",
+   "siatkówka",
+   "rogówka"
+  ]
+ },
+ {
+  "id": "q520",
+  "category": "Nauka",
+  "question": "Ile mniej więcej litrów krwi ma dorosły człowiek?",
+  "answers": [
+   "5",
+   "2",
+   "8",
+   "10"
+  ]
+ },
+ {
+  "id": "q521",
+  "category": "Nauka",
+  "question": "Jak nazywa się naczynie, które niesie krew od serca?",
+  "answers": [
+   "tętnica",
+   "żyła",
+   "naczynie limfatyczne",
+   "przewód"
+  ]
+ },
+ {
+  "id": "q522",
+  "category": "Nauka",
+  "question": "Która planeta obraca się „leżąc na boku”?",
+  "answers": [
+   "Uran",
+   "Neptun",
+   "Saturn",
+   "Wenus"
+  ]
+ },
+ {
+  "id": "q523",
+  "category": "Nauka",
+  "question": "Która planeta ma najgorętszą powierzchnię?",
+  "answers": [
+   "Wenus",
+   "Merkury",
+   "Mars",
+   "Jowisz"
+  ]
+ },
+ {
+  "id": "q524",
+  "category": "Nauka",
+  "question": "Ile w przybliżeniu dni trwa rok na Marsie?",
+  "answers": [
+   "687",
+   "365",
+   "225",
+   "88"
+  ]
+ },
+ {
+  "id": "q525",
+  "category": "Nauka",
+  "question": "Jak nazywa się łazik NASA, który wylądował na Marsie w 2021 roku?",
+  "answers": [
+   "Perseverance",
+   "Curiosity",
+   "Spirit",
+   "Sojourner"
+  ]
+ },
+ {
+  "id": "q526",
+  "category": "Nauka",
+  "question": "Czyje imię nosi kosmiczny teleskop wystrzelony w 2021 roku?",
+  "answers": [
+   "Jamesa Webba",
+   "Edwina Hubble’a",
+   "Johannesa Keplera",
+   "Carla Sagana"
+  ]
+ },
+ {
+  "id": "q527",
+  "category": "Nauka",
+  "question": "Kto sformułował prawo powszechnego ciążenia?",
+  "answers": [
+   "Isaac Newton",
+   "Galileusz",
+   "Albert Einstein",
+   "Johannes Kepler"
+  ]
+ },
+ {
+  "id": "q528",
+  "category": "Nauka",
+  "question": "Kto spopularyzował żarówkę w 1879 roku?",
+  "answers": [
+   "Thomas Edison",
+   "Nikola Tesla",
+   "Alexander Bell",
+   "James Watt"
+  ]
+ },
+ {
+  "id": "q529",
+  "category": "Nauka",
+  "question": "Kto opatentował telefon w 1876 roku?",
+  "answers": [
+   "Alexander Graham Bell",
+   "Thomas Edison",
+   "Guglielmo Marconi",
+   "Samuel Morse"
+  ]
+ },
+ {
+  "id": "q530",
+  "category": "Nauka",
+  "question": "Kto stworzył teorię ewolucji przez dobór naturalny?",
+  "answers": [
+   "Karol Darwin",
+   "Grzegorz Mendel",
+   "Ludwik Pasteur",
+   "Jean-Baptiste Lamarck"
+  ]
+ },
+ {
+  "id": "q531",
+  "category": "Nauka",
+  "question": "Kto opracował szczepionkę przeciw wściekliźnie?",
+  "answers": [
+   "Ludwik Pasteur",
+   "Robert Koch",
+   "Edward Jenner",
+   "Aleksander Fleming"
+  ]
+ },
+ {
+  "id": "q532",
+  "category": "Nauka",
+  "question": "Kto stworzył układ okresowy pierwiastków?",
+  "answers": [
+   "Dmitrij Mendelejew",
+   "Antoine Lavoisier",
+   "Niels Bohr",
+   "John Dalton"
+  ]
+ },
+ {
+  "id": "q533",
+  "category": "Nauka",
+  "question": "Kto skonstruował pierwszą kamizelkę kuloodporną z jedwabiu?",
+  "answers": [
+   "Kazimierz Żegleń",
+   "Ignacy Łukasiewicz",
+   "Stefan Drzewiecki",
+   "Jan Szczepanik"
+  ]
+ },
+ {
+  "id": "q534",
+  "category": "Nauka",
+  "question": "Kto założył Microsoft razem z Paulem Allenem?",
+  "answers": [
+   "Bill Gates",
+   "Steve Jobs",
+   "Mark Zuckerberg",
+   "Elon Musk"
+  ]
+ },
+ {
+  "id": "q535",
+  "category": "Nauka",
+  "question": "Jaki ładunek ma elektron?",
+  "answers": [
+   "ujemny",
+   "dodatni",
+   "obojętny",
+   "zmienny"
+  ]
+ },
+ {
+  "id": "q536",
+  "category": "Nauka",
+  "question": "Z jaką prędkością w przybliżeniu porusza się światło?",
+  "answers": [
+   "300 000 km/s",
+   "30 000 km/s",
+   "3 000 km/s",
+   "3 000 000 km/s"
+  ]
+ },
+ {
+  "id": "q537",
+  "category": "Nauka",
+  "question": "Jaka jest jednostka natężenia prądu?",
+  "answers": [
+   "amper",
+   "wolt",
+   "om",
+   "wat"
+  ]
+ },
+ {
+  "id": "q538",
+  "category": "Nauka",
+  "question": "Jaka jest jednostka oporu elektrycznego?",
+  "answers": [
+   "om",
+   "amper",
+   "farad",
+   "kelwin"
+  ]
+ },
+ {
+  "id": "q539",
+  "category": "Nauka",
+  "question": "Ile centymetrów ma cal?",
+  "answers": [
+   "2,54",
+   "2",
+   "3",
+   "1,5"
+  ]
+ },
+ {
+  "id": "q540",
+  "category": "Nauka",
+  "question": "Ile metrów ma mila morska?",
+  "answers": [
+   "1852",
+   "1609",
+   "1000",
+   "2000"
+  ]
+ },
+ {
+  "id": "q541",
+  "category": "Historia",
+  "question": "W którym roku zakończyła się II wojna światowa w Europie?",
+  "answers": [
+   "1945",
+   "1944",
+   "1946",
+   "1939"
+  ]
+ },
+ {
+  "id": "q542",
+  "category": "Historia",
+  "question": "Kto jest pierwszym władcą Polski znanym z historii?",
+  "answers": [
+   "Mieszko I",
+   "Bolesław Chrobry",
+   "Piast Kołodziej",
+   "Popiel"
+  ]
+ },
+ {
+  "id": "q543",
+  "category": "Historia",
+  "question": "Która dynastia rządziła Polską po Piastach?",
+  "answers": [
+   "Jagiellonowie",
+   "Wazowie",
+   "Sasowie",
+   "Habsburgowie"
+  ]
+ },
+ {
+  "id": "q544",
+  "category": "Historia",
+  "question": "Kto założył Akademię Krakowską w 1364 roku?",
+  "answers": [
+   "Kazimierz Wielki",
+   "Władysław Jagiełło",
+   "Bolesław Chrobry",
+   "Zygmunt Stary"
+  ]
+ },
+ {
+  "id": "q545",
+  "category": "Historia",
+  "question": "Kim była królowa Jadwiga dla Władysława Jagiełły?",
+  "answers": [
+   "żoną",
+   "córką",
+   "siostrą",
+   "matką"
+  ]
+ },
+ {
+  "id": "q546",
+  "category": "Historia",
+  "question": "W którym roku zawarto unię lubelską?",
+  "answers": [
+   "1569",
+   "1385",
+   "1410",
+   "1791"
+  ]
+ },
+ {
+  "id": "q547",
+  "category": "Historia",
+  "question": "Kto był pierwszym królem elekcyjnym Polski?",
+  "answers": [
+   "Henryk Walezy",
+   "Stefan Batory",
+   "Zygmunt III Waza",
+   "Jan III Sobieski"
+  ]
+ },
+ {
+  "id": "q548",
+  "category": "Historia",
+  "question": "Jak nazywała się zasada, dzięki której jeden poseł mógł zerwać sejm?",
+  "answers": [
+   "liberum veto",
+   "pacta conventa",
+   "wolna elekcja",
+   "rokosz"
+  ]
+ },
+ {
+  "id": "q549",
+  "category": "Historia",
+  "question": "Kto był naczelnikiem insurekcji w 1794 roku?",
+  "answers": [
+   "Tadeusz Kościuszko",
+   "Józef Poniatowski",
+   "Jan Henryk Dąbrowski",
+   "Kazimierz Pułaski"
+  ]
+ },
+ {
+  "id": "q550",
+  "category": "Historia",
+  "question": "Gdzie w 1794 roku kosynierzy zdobyli rosyjskie armaty?",
+  "answers": [
+   "pod Racławicami",
+   "pod Maciejowicami",
+   "pod Grochowem",
+   "pod Olszynką"
+  ]
+ },
+ {
+  "id": "q551",
+  "category": "Historia",
+  "question": "Kto był pierwszym Marszałkiem Polski?",
+  "answers": [
+   "Józef Piłsudski",
+   "Edward Rydz-Śmigły",
+   "Józef Haller",
+   "Władysław Sikorski"
+  ]
+ },
+ {
+  "id": "q552",
+  "category": "Historia",
+  "question": "Kto był pierwszym prezydentem II Rzeczypospolitej?",
+  "answers": [
+   "Gabriel Narutowicz",
+   "Ignacy Mościcki",
+   "Stanisław Wojciechowski",
+   "Józef Piłsudski"
+  ]
+ },
+ {
+  "id": "q553",
+  "category": "Historia",
+  "question": "Który premier rządu na uchodźstwie zginął w katastrofie w Gibraltarze?",
+  "answers": [
+   "Władysław Sikorski",
+   "Stanisław Mikołajczyk",
+   "Ignacy Paderewski",
+   "Józef Beck"
+  ]
+ },
+ {
+  "id": "q554",
+  "category": "Historia",
+  "question": "Który pianista był premierem Polski w 1919 roku?",
+  "answers": [
+   "Ignacy Jan Paderewski",
+   "Fryderyk Chopin",
+   "Artur Rubinstein",
+   "Karol Szymanowski"
+  ]
+ },
+ {
+  "id": "q555",
+  "category": "Historia",
+  "question": "Gdzie padły pierwsze strzały II wojny światowej, przy Gdańsku?",
+  "answers": [
+   "Westerplatte",
+   "Hel",
+   "Gdynia",
+   "Oksywie"
+  ]
+ },
+ {
+  "id": "q556",
+  "category": "Historia",
+  "question": "O jaki klasztor walczyli żołnierze Andersa w 1944 roku?",
+  "answers": [
+   "Monte Cassino",
+   "Jasna Góra",
+   "Montserrat",
+   "Mont Saint-Michel"
+  ]
+ },
+ {
+  "id": "q557",
+  "category": "Historia",
+  "question": "Kto dobrowolnie dał się uwięzić w Auschwitz, by tworzyć tam konspirację?",
+  "answers": [
+   "Witold Pilecki",
+   "Jan Karski",
+   "Janusz Korczak",
+   "Maksymilian Kolbe"
+  ]
+ },
+ {
+  "id": "q558",
+  "category": "Historia",
+  "question": "Jaki numer miał słynny polski dywizjon w bitwie o Anglię?",
+  "answers": [
+   "303",
+   "505",
+   "101",
+   "17"
+  ]
+ },
+ {
+  "id": "q559",
+  "category": "Historia",
+  "question": "W którym roku odbyły się w Polsce częściowo wolne wybory?",
+  "answers": [
+   "1989",
+   "1980",
+   "1991",
+   "1985"
+  ]
+ },
+ {
+  "id": "q560",
+  "category": "Historia",
+  "question": "Jak nazywały się rozmowy władzy z opozycją w 1989 roku?",
+  "answers": [
+   "Okrągły Stół",
+   "Porozumienia Sierpniowe",
+   "Traktat Ryski",
+   "Sejm Wielki"
+  ]
+ },
+ {
+  "id": "q561",
+  "category": "Historia",
+  "question": "Kto był pierwszym niekomunistycznym premierem po 1989 roku?",
+  "answers": [
+   "Tadeusz Mazowiecki",
+   "Lech Wałęsa",
+   "Jan Olszewski",
+   "Hanna Suchocka"
+  ]
+ },
+ {
+  "id": "q562",
+  "category": "Historia",
+  "question": "Kto był pierwszą kobietą na stanowisku premiera Polski?",
+  "answers": [
+   "Hanna Suchocka",
+   "Ewa Kopacz",
+   "Beata Szydło",
+   "Danuta Hübner"
+  ]
+ },
+ {
+  "id": "q563",
+  "category": "Historia",
+  "question": "W którym roku Polska weszła do strefy Schengen?",
+  "answers": [
+   "2007",
+   "2004",
+   "2009",
+   "2011"
+  ]
+ },
+ {
+  "id": "q564",
+  "category": "Historia",
+  "question": "Kto był pierwszym cesarzem Rzymu?",
+  "answers": [
+   "Oktawian August",
+   "Juliusz Cezar",
+   "Neron",
+   "Kaligula"
+  ]
+ },
+ {
+  "id": "q565",
+  "category": "Historia",
+  "question": "Kto przekroczył Rubikon, mówiąc „kości zostały rzucone”?",
+  "answers": [
+   "Juliusz Cezar",
+   "Hannibal",
+   "Marek Antoniusz",
+   "Pompejusz"
+  ]
+ },
+ {
+  "id": "q566",
+  "category": "Historia",
+  "question": "Kto przeprowadził armię ze słoniami przez Alpy?",
+  "answers": [
+   "Hannibal",
+   "Aleksander Wielki",
+   "Juliusz Cezar",
+   "Attyla"
+  ]
+ },
+ {
+  "id": "q567",
+  "category": "Historia",
+  "question": "Kim był Tutanchamon?",
+  "answers": [
+   "faraonem",
+   "bogiem słońca",
+   "kapłanem",
+   "architektem piramid"
+  ]
+ },
+ {
+  "id": "q568",
+  "category": "Historia",
+  "question": "Który z siedmiu cudów świata przetrwał do dziś?",
+  "answers": [
+   "piramida Cheopsa",
+   "Latarnia na Faros",
+   "Kolos Rodyjski",
+   "Wiszące Ogrody"
+  ]
+ },
+ {
+  "id": "q569",
+  "category": "Historia",
+  "question": "W którym roku Turcy zdobyli Konstantynopol?",
+  "answers": [
+   "1453",
+   "1492",
+   "1410",
+   "1683"
+  ]
+ },
+ {
+  "id": "q570",
+  "category": "Historia",
+  "question": "Czyja wyprawa jako pierwsza opłynęła Ziemię, choć on sam zginął w drodze?",
+  "answers": [
+   "Ferdynanda Magellana",
+   "Krzysztofa Kolumba",
+   "Vasco da Gamy",
+   "Jamesa Cooka"
+  ]
+ },
+ {
+  "id": "q571",
+  "category": "Historia",
+  "question": "Kto pierwszy dopłynął z Europy do Indii dookoła Afryki?",
+  "answers": [
+   "Vasco da Gama",
+   "Bartolomeu Dias",
+   "Magellan",
+   "Kolumb"
+  ]
+ },
+ {
+  "id": "q572",
+  "category": "Historia",
+  "question": "Kto pierwszy stanął na biegunie południowym?",
+  "answers": [
+   "Roald Amundsen",
+   "Robert Scott",
+   "Ernest Shackleton",
+   "Robert Peary"
+  ]
+ },
+ {
+  "id": "q573",
+  "category": "Historia",
+  "question": "Kto w 1953 roku razem z Tenzingiem Norgayem stanął na Evereście?",
+  "answers": [
+   "Edmund Hillary",
+   "Reinhold Messner",
+   "George Mallory",
+   "Jerzy Kukuczka"
+  ]
+ },
+ {
+  "id": "q574",
+  "category": "Historia",
+  "question": "Która Polka była pierwszą Europejką na szczycie Mount Everestu?",
+  "answers": [
+   "Wanda Rutkiewicz",
+   "Krystyna Palmowska",
+   "Kinga Baranowska",
+   "Anna Czerwińska"
+  ]
+ },
+ {
+  "id": "q575",
+  "category": "Historia",
+  "question": "W którym roku zginął prezydent John F. Kennedy?",
+  "answers": [
+   "1963",
+   "1968",
+   "1959",
+   "1974"
+  ]
+ },
+ {
+  "id": "q576",
+  "category": "Historia",
+  "question": "Kto wygłosił przemówienie „I have a dream”?",
+  "answers": [
+   "Martin Luther King",
+   "Malcolm X",
+   "Barack Obama",
+   "Nelson Mandela"
+  ]
+ },
+ {
+  "id": "q577",
+  "category": "Historia",
+  "question": "Kto był pierwszym czarnoskórym prezydentem RPA?",
+  "answers": [
+   "Nelson Mandela",
+   "Desmond Tutu",
+   "Thabo Mbeki",
+   "Jacob Zuma"
+  ]
+ },
+ {
+  "id": "q578",
+  "category": "Historia",
+  "question": "W którym roku rozpadł się Związek Radziecki?",
+  "answers": [
+   "1991",
+   "1989",
+   "1993",
+   "1985"
+  ]
+ },
+ {
+  "id": "q579",
+  "category": "Historia",
+  "question": "Która królowa najdłużej rządziła Wielką Brytanią?",
+  "answers": [
+   "Elżbieta II",
+   "Wiktoria",
+   "Elżbieta I",
+   "Anna"
+  ]
+ },
+ {
+  "id": "q580",
+  "category": "Historia",
+  "question": "Który król Anglii miał sześć żon?",
+  "answers": [
+   "Henryk VIII",
+   "Ryszard Lwie Serce",
+   "Jerzy III",
+   "Edward VII"
+  ]
+ },
+ {
+  "id": "q581",
+  "category": "Historia",
+  "question": "Kogo pokonano pod Waterloo w 1815 roku?",
+  "answers": [
+   "Napoleona Bonaparte",
+   "Ludwika XIV",
+   "Ludwika XVI",
+   "Karola Wielkiego"
+  ]
+ },
+ {
+  "id": "q582",
+  "category": "Historia",
+  "question": "Którego króla Francji nazywano Królem Słońce?",
+  "answers": [
+   "Ludwika XIV",
+   "Ludwika XVI",
+   "Henryka IV",
+   "Karola X"
+  ]
+ },
+ {
+  "id": "q583",
+  "category": "Historia",
+  "question": "Która królowa Francji zginęła na gilotynie?",
+  "answers": [
+   "Maria Antonina",
+   "Katarzyna Medycejska",
+   "Józefina",
+   "Anna Austriaczka"
+  ]
+ },
+ {
+  "id": "q584",
+  "category": "Historia",
+  "question": "W którym roku zaczęła się wojna secesyjna w USA?",
+  "answers": [
+   "1861",
+   "1776",
+   "1812",
+   "1898"
+  ]
+ },
+ {
+  "id": "q585",
+  "category": "Historia",
+  "question": "W którym roku ogłoszono Deklarację Niepodległości USA?",
+  "answers": [
+   "1776",
+   "1789",
+   "1812",
+   "1620"
+  ]
+ },
+ {
+  "id": "q586",
+  "category": "Kuchnia",
+  "question": "Z jakiego kraju pochodzi croissant w dzisiejszej postaci?",
+  "answers": [
+   "Francja",
+   "Austria",
+   "Włochy",
+   "Belgia"
+  ]
+ },
+ {
+  "id": "q587",
+  "category": "Kuchnia",
+  "question": "Z jakiego kraju pochodzi kimchi?",
+  "answers": [
+   "Korea",
+   "Japonia",
+   "Chiny",
+   "Tajlandia"
+  ]
+ },
+ {
+  "id": "q588",
+  "category": "Kuchnia",
+  "question": "Z jakiego kraju pochodzą nachos i tacos?",
+  "answers": [
+   "Meksyk",
+   "Hiszpania",
+   "Argentyna",
+   "USA"
+  ]
+ },
+ {
+  "id": "q589",
+  "category": "Kuchnia",
+  "question": "Z jakiego kraju pochodzi moussaka w najbardziej znanej wersji?",
+  "answers": [
+   "Grecja",
+   "Turcja",
+   "Włochy",
+   "Hiszpania"
+  ]
+ },
+ {
+  "id": "q590",
+  "category": "Kuchnia",
+  "question": "Z jakiego kraju pochodzi fondue serowe?",
+  "answers": [
+   "Szwajcaria",
+   "Francja",
+   "Austria",
+   "Holandia"
+  ]
+ },
+ {
+  "id": "q591",
+  "category": "Kuchnia",
+  "question": "Z jakiego kraju pochodzi ser gouda?",
+  "answers": [
+   "Holandia",
+   "Belgia",
+   "Dania",
+   "Niemcy"
+  ]
+ },
+ {
+  "id": "q592",
+  "category": "Kuchnia",
+  "question": "Z jakiego kraju pochodzi parmezan?",
+  "answers": [
+   "Włochy",
+   "Francja",
+   "Szwajcaria",
+   "Hiszpania"
+  ]
+ },
+ {
+  "id": "q593",
+  "category": "Kuchnia",
+  "question": "Z jakiego kraju pochodzi ser camembert?",
+  "answers": [
+   "Francja",
+   "Włochy",
+   "Belgia",
+   "Szwajcaria"
+  ]
+ },
+ {
+  "id": "q594",
+  "category": "Kuchnia",
+  "question": "Z jakiego kraju pochodzi pad thai?",
+  "answers": [
+   "Tajlandia",
+   "Wietnam",
+   "Chiny",
+   "Indonezja"
+  ]
+ },
+ {
+  "id": "q595",
+  "category": "Kuchnia",
+  "question": "Z jakiego kraju pochodzi pho?",
+  "answers": [
+   "Wietnam",
+   "Tajlandia",
+   "Japonia",
+   "Korea"
+  ]
+ },
+ {
+  "id": "q596",
+  "category": "Kuchnia",
+  "question": "Z jakiego kraju pochodzi wiener schnitzel?",
+  "answers": [
+   "Austria",
+   "Niemcy",
+   "Szwajcaria",
+   "Czechy"
+  ]
+ },
+ {
+  "id": "q597",
+  "category": "Kuchnia",
+  "question": "Z jakiego kraju pochodzi pierniczek speculoos?",
+  "answers": [
+   "Belgia",
+   "Niemcy",
+   "Szwecja",
+   "Polska"
+  ]
+ },
+ {
+  "id": "q598",
+  "category": "Kuchnia",
+  "question": "Z jakiego kraju pochodzi baklawa w najbardziej znanej wersji?",
+  "answers": [
+   "Turcja",
+   "Grecja",
+   "Egipt",
+   "Maroko"
+  ]
+ },
+ {
+  "id": "q599",
+  "category": "Kuchnia",
+  "question": "Jak nazywa się włoski deser z biszkoptów nasączonych kawą?",
+  "answers": [
+   "tiramisu",
+   "panna cotta",
+   "cannoli",
+   "semifreddo"
+  ]
+ },
+ {
+  "id": "q600",
+  "category": "Kuchnia",
+  "question": "Jak nazywa się hiszpańska zupa z pomidorów podawana na zimno?",
+  "answers": [
+   "gazpacho",
+   "minestrone",
+   "borscht",
+   "bouillabaisse"
+  ]
+ },
+ {
+  "id": "q601",
+  "category": "Kuchnia",
+  "question": "Jak nazywa się japońska zupa z pastą sojową?",
+  "answers": [
+   "miso",
+   "ramen",
+   "tom yum",
+   "pho"
+  ]
+ },
+ {
+  "id": "q602",
+  "category": "Kuchnia",
+  "question": "Jak nazywa się włoski makaron w kształcie rurek ciętych ukośnie?",
+  "answers": [
+   "penne",
+   "fusilli",
+   "farfalle",
+   "rigatoni"
+  ]
+ },
+ {
+  "id": "q603",
+  "category": "Kuchnia",
+  "question": "Jak nazywa się makaron w kształcie świderków?",
+  "answers": [
+   "fusilli",
+   "penne",
+   "orzo",
+   "ravioli"
+  ]
+ },
+ {
+  "id": "q604",
+  "category": "Kuchnia",
+  "question": "Jak nazywa się włoska potrawa z ryżu gotowanego z bulionem?",
+  "answers": [
+   "risotto",
+   "paella",
+   "pilaw",
+   "gnocchi"
+  ]
+ },
+ {
+  "id": "q605",
+  "category": "Kuchnia",
+  "question": "Z czego robi się gnocchi?",
+  "answers": [
+   "z ziemniaków i mąki",
+   "z ryżu",
+   "z kaszy",
+   "z kukurydzy"
+  ]
+ },
+ {
+  "id": "q606",
+  "category": "Kuchnia",
+  "question": "Co jest głównym składnikiem falafela?",
+  "answers": [
+   "ciecierzyca",
+   "soczewica",
+   "fasola",
+   "groch"
+  ]
+ },
+ {
+  "id": "q608",
+  "category": "Kuchnia",
+  "question": "Jak nazywa się sos z bazylii, orzeszków piniowych i parmezanu?",
+  "answers": [
+   "pesto",
+   "tzatziki",
+   "salsa",
+   "aioli"
+  ]
+ },
+ {
+  "id": "q609",
+  "category": "Kuchnia",
+  "question": "Jak nazywa się grecki sos z jogurtu, ogórka i czosnku?",
+  "answers": [
+   "tzatziki",
+   "hummus",
+   "pesto",
+   "guacamole"
+  ]
+ },
+ {
+  "id": "q610",
+  "category": "Kuchnia",
+  "question": "Jak nazywa się francuski sos z żółtek i masła?",
+  "answers": [
+   "holenderski",
+   "beszamel",
+   "tatarski",
+   "aioli"
+  ]
+ },
+ {
+  "id": "q611",
+  "category": "Kuchnia",
+  "question": "Z czego robi się sos beszamelowy?",
+  "answers": [
+   "z mąki, masła i mleka",
+   "z jajek i oleju",
+   "z pomidorów",
+   "z jogurtu"
+  ]
+ },
+ {
+  "id": "q612",
+  "category": "Kuchnia",
+  "question": "Z czego robi się majonez?",
+  "answers": [
+   "z żółtek i oleju",
+   "ze śmietany",
+   "z mleka i mąki",
+   "z masła"
+  ]
+ },
+ {
+  "id": "q613",
+  "category": "Kuchnia",
+  "question": "Jak nazywa się zupa na zakwasie z białym barszczem?",
+  "answers": [
+   "żurek",
+   "kapuśniak",
+   "krupnik",
+   "grochówka"
+  ]
+ },
+ {
+  "id": "q614",
+  "category": "Kuchnia",
+  "question": "Jaka kasza jest głównym składnikiem krupniku?",
+  "answers": [
+   "jęczmienna",
+   "gryczana",
+   "jaglana",
+   "manna"
+  ]
+ },
+ {
+  "id": "q615",
+  "category": "Kuchnia",
+  "question": "Z jakiej kaszy jest kaszanka?",
+  "answers": [
+   "gryczanej lub jęczmiennej",
+   "manny",
+   "jaglanej",
+   "kuskusu"
+  ]
+ },
+ {
+  "id": "q616",
+  "category": "Kuchnia",
+  "question": "Jak nazywa się zupa z flaków wołowych?",
+  "answers": [
+   "flaki",
+   "czernina",
+   "zalewajka",
+   "kapuśniak"
+  ]
+ },
+ {
+  "id": "q617",
+  "category": "Kuchnia",
+  "question": "Z czym robi się tradycyjną czerninę?",
+  "answers": [
+   "z krwią kaczki",
+   "z buraków",
+   "z grzybami",
+   "z kapustą"
+  ]
+ },
+ {
+  "id": "q618",
+  "category": "Kuchnia",
+  "question": "Co to są pyzy?",
+  "answers": [
+   "kluski z ziemniaków",
+   "pierogi z serem",
+   "pączki",
+   "naleśniki"
+  ]
+ },
+ {
+  "id": "q619",
+  "category": "Kuchnia",
+  "question": "Z czego robi się placki po węgiersku?",
+  "answers": [
+   "z ziemniaków z gulaszem",
+   "z kukurydzy",
+   "z kaszy",
+   "z twarogu"
+  ]
+ },
+ {
+  "id": "q620",
+  "category": "Kuchnia",
+  "question": "Jaki ser jest w sernikach najczęściej?",
+  "answers": [
+   "twaróg",
+   "mozzarella",
+   "ser żółty",
+   "feta"
+  ]
+ },
+ {
+  "id": "q621",
+  "category": "Kuchnia",
+  "question": "Jak nazywa się ciasto z warstwami kremu i bitej śmietany, zwane „kremówką”?",
+  "answers": [
+   "napoleonka",
+   "szarlotka",
+   "makowiec",
+   "piernik"
+  ]
+ },
+ {
+  "id": "q622",
+  "category": "Kuchnia",
+  "question": "Z jakich owoców robi się szarlotkę?",
+  "answers": [
+   "z jabłek",
+   "ze śliwek",
+   "z gruszek",
+   "z wiśni"
+  ]
+ },
+ {
+  "id": "q623",
+  "category": "Kuchnia",
+  "question": "Kiedy tradycyjnie je się pączki w Polsce?",
+  "answers": [
+   "w tłusty czwartek",
+   "w Wielki Piątek",
+   "w Wigilię",
+   "w Andrzejki"
+  ]
+ },
+ {
+  "id": "q624",
+  "category": "Kuchnia",
+  "question": "Ile potraw tradycyjnie powinno być na stole wigilijnym?",
+  "answers": [
+   "12",
+   "7",
+   "10",
+   "13"
+  ]
+ },
+ {
+  "id": "q625",
+  "category": "Kuchnia",
+  "question": "Co je się tradycyjnie z makiem w Wigilię na wschodzie Polski?",
+  "answers": [
+   "kutię",
+   "pierogi",
+   "bigos",
+   "karpia"
+  ]
+ },
+ {
+  "id": "q627",
+  "category": "Kuchnia",
+  "question": "Z czego robi się popcorn?",
+  "answers": [
+   "z kukurydzy",
+   "z ryżu",
+   "z pszenicy",
+   "z soczewicy"
+  ]
+ },
+ {
+  "id": "q628",
+  "category": "Kuchnia",
+  "question": "Z jakiego owocu robi się guacamole?",
+  "answers": [
+   "z awokado",
+   "z mango",
+   "z kiwi",
+   "z limonki"
+  ]
+ },
+ {
+  "id": "q629",
+  "category": "Kuchnia",
+  "question": "Z jakiego zboża robi się whisky typu bourbon głównie?",
+  "answers": [
+   "z kukurydzy",
+   "z ryżu",
+   "z jęczmienia",
+   "z owsa"
+  ]
+ },
+ {
+  "id": "q630",
+  "category": "Kuchnia",
+  "question": "Co pływa w butelce żubrówki?",
+  "answers": [
+   "źdźbło trawy żubrowej",
+   "gałązka jałowca",
+   "listek mięty",
+   "skórka cytryny"
+  ]
+ },
+ {
+  "id": "q631",
+  "category": "Kuchnia",
+  "question": "Z jakich owoców robi się śliwowicę?",
+  "answers": [
+   "ze śliwek",
+   "z wiśni",
+   "z gruszek",
+   "z moreli"
+  ]
+ },
+ {
+  "id": "q632",
+  "category": "Kuchnia",
+  "question": "Jak nazywa się miodowy alkohol z Polski?",
+  "answers": [
+   "miód pitny",
+   "nalewka",
+   "krupnik",
+   "piołunówka"
+  ]
+ },
+ {
+  "id": "q633",
+  "category": "Kuchnia",
+  "question": "Jakie wino robi się z zamrożonych na krzewie winogron?",
+  "answers": [
+   "lodowe",
+   "musujące",
+   "wzmacniane",
+   "retsina"
+  ]
+ },
+ {
+  "id": "q634",
+  "category": "Kuchnia",
+  "question": "Z jakiego regionu Francji pochodzi prawdziwy szampan?",
+  "answers": [
+   "Szampania",
+   "Burgundia",
+   "Bordeaux",
+   "Alzacja"
+  ]
+ },
+ {
+  "id": "q635",
+  "category": "Kuchnia",
+  "question": "Jaki napój robi się z fermentowanego chleba?",
+  "answers": [
+   "kwas chlebowy",
+   "kefir",
+   "kombucza",
+   "podpiwek"
+  ]
+ },
+ {
+  "id": "q636",
+  "category": "Kuchnia",
+  "question": "Jaki owoc jest bazą marmolady z Sewilli?",
+  "answers": [
+   "gorzka pomarańcza",
+   "cytryna",
+   "mandarynka",
+   "grejpfrut"
+  ]
+ },
+ {
+  "id": "q637",
+  "category": "Kuchnia",
+  "question": "Która przyprawa nadaje curry żółty kolor?",
+  "answers": [
+   "kurkuma",
+   "kmin",
+   "imbir",
+   "chili"
+  ]
+ },
+ {
+  "id": "q638",
+  "category": "Kuchnia",
+  "question": "Jaka przyprawa to suszone pąki kwiatów, często w piernikach?",
+  "answers": [
+   "goździki",
+   "ziele angielskie",
+   "anyż",
+   "kardamon"
+  ]
+ },
+ {
+  "id": "q639",
+  "category": "Kuchnia",
+  "question": "Która przyprawa jest korą drzewa?",
+  "answers": [
+   "cynamon",
+   "gałka muszkatołowa",
+   "wanilia",
+   "pieprz"
+  ]
+ },
+ {
+  "id": "q640",
+  "category": "Kuchnia",
+  "question": "Z jakiej rośliny pochodzi wanilia?",
+  "answers": [
+   "ze storczyka",
+   "z palmy",
+   "z lilii",
+   "z róży"
+  ]
+ },
+ {
+  "id": "q641",
+  "category": "Kuchnia",
+  "question": "Jakie jajko gotuje się w wodzie z octem bez skorupki?",
+  "answers": [
+   "w koszulce",
+   "po wiedeńsku",
+   "sadzone",
+   "na twardo"
+  ]
+ },
+ {
+  "id": "q642",
+  "category": "Kuchnia",
+  "question": "Ile mniej więcej minut gotuje się jajko na twardo?",
+  "answers": [
+   "10",
+   "3",
+   "25",
+   "1"
+  ]
+ },
+ {
+  "id": "q643",
+  "category": "Sport",
+  "question": "Ile setów trzeba wygrać, żeby zwyciężyć w meczu siatkówki?",
+  "answers": [
+   "3",
+   "2",
+   "4",
+   "5"
+  ]
+ },
+ {
+  "id": "q644",
+  "category": "Sport",
+  "question": "Ile punktów jest za trafienie zza linii 6,75 m w koszykówce?",
+  "answers": [
+   "3",
+   "2",
+   "1",
+   "4"
+  ]
+ },
+ {
+  "id": "q645",
+  "category": "Sport",
+  "question": "Ile trwa jedna tercja w hokeju na lodzie?",
+  "answers": [
+   "20 minut",
+   "15 minut",
+   "30 minut",
+   "12 minut"
+  ]
+ },
+ {
+  "id": "q646",
+  "category": "Sport",
+  "question": "Ilu zawodników jednej drużyny gra naraz w hokeju na lodzie?",
+  "answers": [
+   "6",
+   "5",
+   "7",
+   "11"
+  ]
+ },
+ {
+  "id": "q648",
+  "category": "Sport",
+  "question": "W jakim sporcie używa się lotki?",
+  "answers": [
+   "badminton",
+   "squash",
+   "tenis stołowy",
+   "golf"
+  ]
+ },
+ {
+  "id": "q649",
+  "category": "Sport",
+  "question": "W jakim sporcie jest „tie-break”?",
+  "answers": [
+   "tenis",
+   "piłka nożna",
+   "boks",
+   "pływanie"
+  ]
+ },
+ {
+  "id": "q650",
+  "category": "Sport",
+  "question": "Ile punktów ma w tenisie wynik „40”?",
+  "answers": [
+   "trzy wygrane piłki",
+   "cztery wygrane piłki",
+   "dwie wygrane piłki",
+   "jedną wygraną piłkę"
+  ]
+ },
+ {
+  "id": "q651",
+  "category": "Sport",
+  "question": "W którym kraju narodziło się judo?",
+  "answers": [
+   "Japonia",
+   "Chiny",
+   "Korea",
+   "Tajlandia"
+  ]
+ },
+ {
+  "id": "q652",
+  "category": "Sport",
+  "question": "Z którego kraju pochodzi taekwondo?",
+  "answers": [
+   "Korea",
+   "Japonia",
+   "Chiny",
+   "Wietnam"
+  ]
+ },
+ {
+  "id": "q653",
+  "category": "Sport",
+  "question": "W jakim sporcie walczy się na macie i dąży do położenia rywala na łopatki?",
+  "answers": [
+   "zapasy",
+   "szermierka",
+   "boks",
+   "karate"
+  ]
+ },
+ {
+  "id": "q654",
+  "category": "Sport",
+  "question": "Ile rund ma mistrzowska walka bokserska zawodowców?",
+  "answers": [
+   "12",
+   "10",
+   "15",
+   "8"
+  ]
+ },
+ {
+  "id": "q655",
+  "category": "Sport",
+  "question": "Jak nazywa się nokaut w skrócie?",
+  "answers": [
+   "KO",
+   "TKO",
+   "KN",
+   "NK"
+  ]
+ },
+ {
+  "id": "q656",
+  "category": "Sport",
+  "question": "W jakim sporcie startowała Otylia Jędrzejczak?",
+  "answers": [
+   "pływanie",
+   "lekkoatletyka",
+   "kajakarstwo",
+   "wioślarstwo"
+  ]
+ },
+ {
+  "id": "q657",
+  "category": "Sport",
+  "question": "W jakiej dyscyplinie startowała Renata Mauer?",
+  "answers": [
+   "strzelectwo",
+   "łucznictwo",
+   "pływanie",
+   "szermierka"
+  ]
+ },
+ {
+  "id": "q659",
+  "category": "Sport",
+  "question": "W jakim sporcie startował Kamil Stoch?",
+  "answers": [
+   "skoki narciarskie",
+   "biathlon",
+   "biegi narciarskie",
+   "łyżwiarstwo"
+  ]
+ },
+ {
+  "id": "q660",
+  "category": "Sport",
+  "question": "W jakim sporcie gra Wilfredo León?",
+  "answers": [
+   "siatkówka",
+   "koszykówka",
+   "piłka ręczna",
+   "piłka nożna"
+  ]
+ },
+ {
+  "id": "q661",
+  "category": "Sport",
+  "question": "W jakim sporcie słynny jest Bartosz Zmarzlik?",
+  "answers": [
+   "żużel",
+   "motocross",
+   "kolarstwo",
+   "rajdy"
+  ]
+ },
+ {
+  "id": "q662",
+  "category": "Sport",
+  "question": "W jakim sporcie świetny był Marcin Gortat?",
+  "answers": [
+   "koszykówka",
+   "siatkówka",
+   "piłka ręczna",
+   "hokej"
+  ]
+ },
+ {
+  "id": "q663",
+  "category": "Sport",
+  "question": "W jakim sporcie mistrzem był Mateusz Kusznierewicz?",
+  "answers": [
+   "żeglarstwo",
+   "kajakarstwo",
+   "wioślarstwo",
+   "windsurfing"
+  ]
+ },
+ {
+  "id": "q664",
+  "category": "Sport",
+  "question": "W jakim sporcie wielką gwiazdą był Tomasz Adamek?",
+  "answers": [
+   "boks",
+   "MMA",
+   "zapasy",
+   "kickboxing"
+  ]
+ },
+ {
+  "id": "q665",
+  "category": "Sport",
+  "question": "W jakiej konkurencji rekordy biła Irena Szewińska?",
+  "answers": [
+   "bieg na 400 m i krótsze",
+   "pchnięcie kulą",
+   "skok o tyczce",
+   "maraton"
+  ]
+ },
+ {
+  "id": "q666",
+  "category": "Sport",
+  "question": "Kto jest polskim mistrzem olimpijskim w skoku o tyczce z 1980 roku, słynnym z gestu?",
+  "answers": [
+   "Władysław Kozakiewicz",
+   "Tadeusz Ślusarski",
+   "Piotr Lisek",
+   "Paweł Wojciechowski"
+  ]
+ },
+ {
+  "id": "q667",
+  "category": "Sport",
+  "question": "Czym słynie „gest Kozakiewicza”?",
+  "answers": [
+   "wymownym gestem do kibiców",
+   "ukłonem",
+   "całusem",
+   "salutem"
+  ]
+ },
+ {
+  "id": "q669",
+  "category": "Sport",
+  "question": "W którym mieście jest stadion Narodowy, otwarty przed Euro 2012?",
+  "answers": [
+   "Warszawa",
+   "Gdańsk",
+   "Wrocław",
+   "Poznań"
+  ]
+ },
+ {
+  "id": "q670",
+  "category": "Sport",
+  "question": "Jakie państwa były gospodarzami Euro 2012?",
+  "answers": [
+   "Polska i Ukraina",
+   "Polska i Niemcy",
+   "Ukraina i Rosja",
+   "Polska i Czechy"
+  ]
+ },
+ {
+  "id": "q671",
+  "category": "Sport",
+  "question": "Ile minut trwa kwarta w koszykówce w NBA?",
+  "answers": [
+   "12",
+   "10",
+   "15",
+   "20"
+  ]
+ },
+ {
+  "id": "q672",
+  "category": "Sport",
+  "question": "Jak nazywa się bieg z przeszkodami i rowem z wodą?",
+  "answers": [
+   "bieg na 3000 m z przeszkodami",
+   "płotki",
+   "sztafeta",
+   "maraton"
+  ]
+ },
+ {
+  "id": "q673",
+  "category": "Sport",
+  "question": "Ile konkurencji ma dziesięciobój?",
+  "answers": [
+   "10",
+   "7",
+   "5",
+   "8"
+  ]
+ },
+ {
+  "id": "q674",
+  "category": "Sport",
+  "question": "Ile konkurencji ma siedmiobój kobiet?",
+  "answers": [
+   "7",
+   "5",
+   "10",
+   "6"
+  ]
+ },
+ {
+  "id": "q675",
+  "category": "Sport",
+  "question": "Jak nazywa się zawodnik, który w piłce nożnej łapie piłkę rękami?",
+  "answers": [
+   "bramkarz",
+   "libero",
+   "obrońca",
+   "napastnik"
+  ]
+ },
+ {
+  "id": "q676",
+  "category": "Sport",
+  "question": "Kto zdobył Złotą Piłkę najwięcej razy?",
+  "answers": [
+   "Lionel Messi",
+   "Cristiano Ronaldo",
+   "Michel Platini",
+   "Johan Cruyff"
+  ]
+ },
+ {
+  "id": "q677",
+  "category": "Sport",
+  "question": "W jakim klubie przez lata grał Lionel Messi przed PSG?",
+  "answers": [
+   "FC Barcelona",
+   "Real Madryt",
+   "Manchester United",
+   "Juventus"
+  ]
+ },
+ {
+  "id": "q678",
+  "category": "Sport",
+  "question": "Na jakim torze odbywa się wyścig „500 mil”?",
+  "answers": [
+   "Indianapolis",
+   "Monako",
+   "Le Mans",
+   "Daytona"
+  ]
+ },
+ {
+  "id": "q679",
+  "category": "Sport",
+  "question": "Jak długo trwa słynny wyścig samochodowy w Le Mans?",
+  "answers": [
+   "24 godziny",
+   "12 godzin",
+   "6 godzin",
+   "48 godzin"
+  ]
+ },
+ {
+  "id": "q680",
+  "category": "Sport",
+  "question": "W jakim mieście jest tor Formuły 1 na ulicach z kasynem?",
+  "answers": [
+   "Monako",
+   "Las Vegas",
+   "Singapur",
+   "Baku"
+  ]
+ },
+ {
+  "id": "q681",
+  "category": "Sport",
+  "question": "W jakim sporcie rzuca się kamieniem po lodzie i szoruje lód szczotkami?",
+  "answers": [
+   "curling",
+   "hokej",
+   "bobsleje",
+   "biathlon"
+  ]
+ },
+ {
+  "id": "q682",
+  "category": "Sport",
+  "question": "Co łączy biathlon z biegiem narciarskim?",
+  "answers": [
+   "strzelanie",
+   "jazda na łyżwach",
+   "skoki",
+   "slalom"
+  ]
+ },
+ {
+  "id": "q683",
+  "category": "Sport",
+  "question": "Ile wynosi maksymalny brejk w snookerze?",
+  "answers": [
+   "147",
+   "155",
+   "100",
+   "180"
+  ]
+ },
+ {
+  "id": "q684",
+  "category": "Sport",
+  "question": "Ile punktów to maksymalnie w trzech rzutach w darta?",
+  "answers": [
+   "180",
+   "150",
+   "300",
+   "120"
+  ]
+ },
+ {
+  "id": "q685",
+  "category": "Sport",
+  "question": "W jakim sporcie wykonuje się „salchow” i „axel”?",
+  "answers": [
+   "łyżwiarstwo figurowe",
+   "gimnastyka",
+   "skoki do wody",
+   "taniec"
+  ]
+ },
+ {
+  "id": "q686",
+  "category": "Sport",
+  "question": "Który kraj wymyślił siatkówkę, choć sport kocha Polska?",
+  "answers": [
+   "USA",
+   "Japonia",
+   "Brazylia",
+   "Rosja"
+  ]
  }
 ]

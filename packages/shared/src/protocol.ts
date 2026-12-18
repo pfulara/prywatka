@@ -123,6 +123,7 @@ export type ErrorCode =
   | "no-room"
   | "full"
   | "name-taken"
+  | "avatar-taken"
   | "no-session"
   | "rate-limit"
   | "server-full"
@@ -133,6 +134,7 @@ export const ERROR_TEXT: Record<ErrorCode, string> = {
   "no-room": "Nie ma takiego pokoju. Sprawdź kod na ekranie.",
   full: "Pokój jest pełny. Więcej krzeseł nie mamy.",
   "name-taken": "Ta ksywka jest już zajęta. Wybierz inną.",
+  "avatar-taken": "Tę postać ktoś właśnie zajął. Wybierz inną.",
   "no-session": "Twoje miejsce wygasło. Dołącz jeszcze raz.",
   "rate-limit": "Za dużo prób. Odczekaj minutę.",
   "server-full": "Wszystkie pokoje zajęte. Spróbuj za chwilę.",

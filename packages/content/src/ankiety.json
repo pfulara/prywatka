@@ -4728,5 +4728,3003 @@
     "aliases": []
    }
   ]
+ },
+ {
+  "id": "a101",
+  "question": "Co robisz w pierwszy dzień urlopu?",
+  "answers": [
+   {
+    "text": "Śpię",
+    "points": 34,
+    "aliases": [
+     "wysypiam się",
+     "spanie"
+    ]
+   },
+   {
+    "text": "Pakuję się",
+    "points": 20,
+    "aliases": [
+     "pakowanie"
+    ]
+   },
+   {
+    "text": "Leżę na plaży",
+    "points": 14,
+    "aliases": [
+     "plaża"
+    ]
+   },
+   {
+    "text": "Piję piwo",
+    "points": 11,
+    "aliases": [
+     "piwo",
+     "alkohol"
+    ]
+   },
+   {
+    "text": "Zwiedzam",
+    "points": 8,
+    "aliases": [
+     "zwiedzanie"
+    ]
+   },
+   {
+    "text": "Nic",
+    "points": 5,
+    "aliases": [
+     "nic nie robię"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "a102",
+  "question": "Co ludzie robią w kolejce do kasy?",
+  "answers": [
+   {
+    "text": "Patrzą w telefon",
+    "points": 36,
+    "aliases": [
+     "telefon",
+     "scrolluję"
+    ]
+   },
+   {
+    "text": "Narzekają",
+    "points": 18,
+    "aliases": [
+     "narzekanie"
+    ]
+   },
+   {
+    "text": "Przeglądają koszyk",
+    "points": 13,
+    "aliases": [
+     "koszyk"
+    ]
+   },
+   {
+    "text": "Biorą gumy",
+    "points": 11,
+    "aliases": [
+     "gumy",
+     "batonik",
+     "słodycze"
+    ]
+   },
+   {
+    "text": "Rozmawiają",
+    "points": 9,
+    "aliases": [
+     "gadają"
+    ]
+   },
+   {
+    "text": "Wzdychają",
+    "points": 5,
+    "aliases": [
+     "wzdychanie"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "a103",
+  "question": "Co najczęściej zostaje w lodówce po imprezie?",
+  "answers": [
+   {
+    "text": "Sałatka",
+    "points": 32,
+    "aliases": [
+     "sałatki"
+    ]
+   },
+   {
+    "text": "Piwo",
+    "points": 21,
+    "aliases": [
+     "alkohol"
+    ]
+   },
+   {
+    "text": "Ciasto",
+    "points": 15,
+    "aliases": [
+     "tort"
+    ]
+   },
+   {
+    "text": "Wędlina",
+    "points": 11,
+    "aliases": [
+     "szynka",
+     "kiełbasa"
+    ]
+   },
+   {
+    "text": "Ser",
+    "points": 8,
+    "aliases": [
+     "sery"
+    ]
+   },
+   {
+    "text": "Sos",
+    "points": 6,
+    "aliases": [
+     "sosy",
+     "keczup"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "a104",
+  "question": "Co robisz, gdy nie ma internetu?",
+  "answers": [
+   {
+    "text": "Resetuję router",
+    "points": 38,
+    "aliases": [
+     "router",
+     "restart"
+    ]
+   },
+   {
+    "text": "Czytam książkę",
+    "points": 17,
+    "aliases": [
+     "czytam",
+     "książka"
+    ]
+   },
+   {
+    "text": "Śpię",
+    "points": 14,
+    "aliases": [
+     "spanie"
+    ]
+   },
+   {
+    "text": "Dzwonię do dostawcy",
+    "points": 11,
+    "aliases": [
+     "dzwonię",
+     "infolinia"
+    ]
+   },
+   {
+    "text": "Wychodzę z domu",
+    "points": 8,
+    "aliases": [
+     "spacer",
+     "wychodzę"
+    ]
+   },
+   {
+    "text": "Używam danych w telefonie",
+    "points": 6,
+    "aliases": [
+     "hotspot",
+     "dane"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "a105",
+  "question": "Co mówi szef w poniedziałek rano?",
+  "answers": [
+   {
+    "text": "Mamy dużo pracy",
+    "points": 30,
+    "aliases": [
+     "dużo pracy",
+     "praca"
+    ]
+   },
+   {
+    "text": "Dzień dobry",
+    "points": 24,
+    "aliases": [
+     "cześć",
+     "witam"
+    ]
+   },
+   {
+    "text": "Zebranie",
+    "points": 16,
+    "aliases": [
+     "spotkanie",
+     "narada"
+    ]
+   },
+   {
+    "text": "Jak weekend",
+    "points": 13,
+    "aliases": [
+     "jak minął weekend"
+    ]
+   },
+   {
+    "text": "Kawa",
+    "points": 8,
+    "aliases": [
+     "kawy"
+    ]
+   },
+   {
+    "text": "Na wczoraj",
+    "points": 5,
+    "aliases": [
+     "pilne",
+     "na już"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "a106",
+  "question": "Co robi się w samolocie?",
+  "answers": [
+   {
+    "text": "Śpi",
+    "points": 36,
+    "aliases": [
+     "spanie",
+     "śpię"
+    ]
+   },
+   {
+    "text": "Ogląda film",
+    "points": 19,
+    "aliases": [
+     "film",
+     "filmy"
+    ]
+   },
+   {
+    "text": "Je",
+    "points": 13,
+    "aliases": [
+     "jedzenie",
+     "posiłek"
+    ]
+   },
+   {
+    "text": "Czyta",
+    "points": 11,
+    "aliases": [
+     "czytanie",
+     "książka"
+    ]
+   },
+   {
+    "text": "Patrzy przez okno",
+    "points": 9,
+    "aliases": [
+     "okno",
+     "widoki"
+    ]
+   },
+   {
+    "text": "Słucha muzyki",
+    "points": 6,
+    "aliases": [
+     "muzyka"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "a107",
+  "question": "Czego najbardziej boją się dorośli?",
+  "answers": [
+   {
+    "text": "Choroby",
+    "points": 31,
+    "aliases": [
+     "choroba",
+     "raka"
+    ]
+   },
+   {
+    "text": "Pająków",
+    "points": 20,
+    "aliases": [
+     "pająk"
+    ]
+   },
+   {
+    "text": "Samotności",
+    "points": 15,
+    "aliases": [
+     "samotność"
+    ]
+   },
+   {
+    "text": "Śmierci",
+    "points": 12,
+    "aliases": [
+     "śmierć"
+    ]
+   },
+   {
+    "text": "Utraty pracy",
+    "points": 9,
+    "aliases": [
+     "bezrobocie",
+     "zwolnienie"
+    ]
+   },
+   {
+    "text": "Dentysty",
+    "points": 7,
+    "aliases": [
+     "dentysta"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "a108",
+  "question": "Co robi się w pierwszy ciepły dzień wiosny?",
+  "answers": [
+   {
+    "text": "Grill",
+    "points": 35,
+    "aliases": [
+     "grillowanie",
+     "grilluję"
+    ]
+   },
+   {
+    "text": "Spacer",
+    "points": 22,
+    "aliases": [
+     "spacerujemy"
+    ]
+   },
+   {
+    "text": "Rower",
+    "points": 14,
+    "aliases": [
+     "jazda na rowerze"
+    ]
+   },
+   {
+    "text": "Lody",
+    "points": 11,
+    "aliases": [
+     "jem lody"
+    ]
+   },
+   {
+    "text": "Mycie auta",
+    "points": 7,
+    "aliases": [
+     "myję auto",
+     "samochód"
+    ]
+   },
+   {
+    "text": "Porządki",
+    "points": 5,
+    "aliases": [
+     "sprzątanie"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "a109",
+  "question": "Co Polacy kupują w Lidlu poza jedzeniem?",
+  "answers": [
+   {
+    "text": "Ubrania",
+    "points": 30,
+    "aliases": [
+     "ciuchy",
+     "skarpetki"
+    ]
+   },
+   {
+    "text": "Narzędzia",
+    "points": 22,
+    "aliases": [
+     "wiertarka",
+     "narzędzie"
+    ]
+   },
+   {
+    "text": "Kosmetyki",
+    "points": 15,
+    "aliases": [
+     "kosmetyk"
+    ]
+   },
+   {
+    "text": "Zabawki",
+    "points": 12,
+    "aliases": [
+     "zabawka"
+    ]
+   },
+   {
+    "text": "Garnki",
+    "points": 9,
+    "aliases": [
+     "patelnia",
+     "naczynia"
+    ]
+   },
+   {
+    "text": "Kwiaty",
+    "points": 6,
+    "aliases": [
+     "kwiatki"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "a110",
+  "question": "Co robi dziecko, gdy się nudzi?",
+  "answers": [
+   {
+    "text": "Marudzi",
+    "points": 30,
+    "aliases": [
+     "jęczy",
+     "płacze"
+    ]
+   },
+   {
+    "text": "Gra na tablecie",
+    "points": 25,
+    "aliases": [
+     "tablet",
+     "telefon",
+     "bajki"
+    ]
+   },
+   {
+    "text": "Rysuje",
+    "points": 14,
+    "aliases": [
+     "rysowanie"
+    ]
+   },
+   {
+    "text": "Biega",
+    "points": 11,
+    "aliases": [
+     "biega po domu"
+    ]
+   },
+   {
+    "text": "Psoci",
+    "points": 9,
+    "aliases": [
+     "rozrabia",
+     "broi"
+    ]
+   },
+   {
+    "text": "Je słodycze",
+    "points": 5,
+    "aliases": [
+     "słodycze"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "a111",
+  "question": "Co wkurza w pracy?",
+  "answers": [
+   {
+    "text": "Szef",
+    "points": 34,
+    "aliases": [
+     "kierownik"
+    ]
+   },
+   {
+    "text": "Zebrania",
+    "points": 20,
+    "aliases": [
+     "spotkania"
+    ]
+   },
+   {
+    "text": "Niska pensja",
+    "points": 15,
+    "aliases": [
+     "pensja",
+     "kasa",
+     "pieniądze"
+    ]
+   },
+   {
+    "text": "Współpracownicy",
+    "points": 12,
+    "aliases": [
+     "koledzy",
+     "ludzie"
+    ]
+   },
+   {
+    "text": "Nadgodziny",
+    "points": 9,
+    "aliases": [
+     "siedzenie po godzinach"
+    ]
+   },
+   {
+    "text": "Drukarka",
+    "points": 5,
+    "aliases": [
+     "sprzęt",
+     "komputer"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "a112",
+  "question": "Co robisz, gdy ktoś opowiada nudną historię?",
+  "answers": [
+   {
+    "text": "Kiwam głową",
+    "points": 34,
+    "aliases": [
+     "przytakuję",
+     "potakuję"
+    ]
+   },
+   {
+    "text": "Patrzę w telefon",
+    "points": 22,
+    "aliases": [
+     "telefon"
+    ]
+   },
+   {
+    "text": "Ziewam",
+    "points": 13,
+    "aliases": [
+     "ziewanie"
+    ]
+   },
+   {
+    "text": "Zmieniam temat",
+    "points": 12,
+    "aliases": [
+     "przerywam"
+    ]
+   },
+   {
+    "text": "Udaję, że słucham",
+    "points": 10,
+    "aliases": [
+     "udaję"
+    ]
+   },
+   {
+    "text": "Uciekam",
+    "points": 5,
+    "aliases": [
+     "wychodzę"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "a113",
+  "question": "Co najczęściej pada w domu?",
+  "answers": [
+   {
+    "text": "Żarówka",
+    "points": 30,
+    "aliases": [
+     "światło"
+    ]
+   },
+   {
+    "text": "Pralka",
+    "points": 20,
+    "aliases": [
+     "pralki"
+    ]
+   },
+   {
+    "text": "Pilot",
+    "points": 16,
+    "aliases": [
+     "baterie w pilocie"
+    ]
+   },
+   {
+    "text": "Router",
+    "points": 13,
+    "aliases": [
+     "internet",
+     "wifi"
+    ]
+   },
+   {
+    "text": "Kran",
+    "points": 10,
+    "aliases": [
+     "kranik",
+     "cieknie"
+    ]
+   },
+   {
+    "text": "Zmywarka",
+    "points": 6,
+    "aliases": [
+     "zmywarki"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "a114",
+  "question": "Co robisz na weselu po północy?",
+  "answers": [
+   {
+    "text": "Tańczę",
+    "points": 36,
+    "aliases": [
+     "taniec",
+     "tańce"
+    ]
+   },
+   {
+    "text": "Jem",
+    "points": 20,
+    "aliases": [
+     "jedzenie",
+     "zupa",
+     "barszcz"
+    ]
+   },
+   {
+    "text": "Piję",
+    "points": 16,
+    "aliases": [
+     "wódka",
+     "alkohol"
+    ]
+   },
+   {
+    "text": "Oczepiny",
+    "points": 12,
+    "aliases": [
+     "zabawy"
+    ]
+   },
+   {
+    "text": "Siedzę przy stole",
+    "points": 8,
+    "aliases": [
+     "siedzę"
+    ]
+   },
+   {
+    "text": "Idę spać",
+    "points": 4,
+    "aliases": [
+     "spanie"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "a115",
+  "question": "Co powie babcia, gdy przyjdziesz w odwiedziny?",
+  "answers": [
+   {
+    "text": "Jesteś głodny",
+    "points": 38,
+    "aliases": [
+     "jedz",
+     "jesteś głodna",
+     "zjesz coś"
+    ]
+   },
+   {
+    "text": "Ale wyrosłeś",
+    "points": 18,
+    "aliases": [
+     "wyrosłaś",
+     "urosłeś"
+    ]
+   },
+   {
+    "text": "Schudłeś",
+    "points": 15,
+    "aliases": [
+     "chudy",
+     "za chuda",
+     "schudłaś"
+    ]
+   },
+   {
+    "text": "Kiedy ślub",
+    "points": 12,
+    "aliases": [
+     "ślub",
+     "a kiedy wesele"
+    ]
+   },
+   {
+    "text": "Dawno cię nie było",
+    "points": 9,
+    "aliases": [
+     "czemu tak rzadko"
+    ]
+   },
+   {
+    "text": "Ubierz się cieplej",
+    "points": 4,
+    "aliases": [
+     "czapka",
+     "zimno"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "a116",
+  "question": "Co się robi w niedzielę?",
+  "answers": [
+   {
+    "text": "Śpi się długo",
+    "points": 30,
+    "aliases": [
+     "śpimy",
+     "spanie"
+    ]
+   },
+   {
+    "text": "Obiad rodzinny",
+    "points": 24,
+    "aliases": [
+     "obiad",
+     "rosół"
+    ]
+   },
+   {
+    "text": "Kościół",
+    "points": 16,
+    "aliases": [
+     "msza"
+    ]
+   },
+   {
+    "text": "Spacer",
+    "points": 13,
+    "aliases": [
+     "spacery"
+    ]
+   },
+   {
+    "text": "Telewizor",
+    "points": 10,
+    "aliases": [
+     "oglądanie",
+     "tv",
+     "telewizja"
+    ]
+   },
+   {
+    "text": "Nic",
+    "points": 4,
+    "aliases": [
+     "leniuchowanie"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "a117",
+  "question": "Gdzie Polacy jeżdżą na wakacje?",
+  "answers": [
+   {
+    "text": "Nad morze",
+    "points": 38,
+    "aliases": [
+     "morze",
+     "bałtyk"
+    ]
+   },
+   {
+    "text": "W góry",
+    "points": 22,
+    "aliases": [
+     "góry",
+     "zakopane"
+    ]
+   },
+   {
+    "text": "Do Chorwacji",
+    "points": 14,
+    "aliases": [
+     "chorwacja"
+    ]
+   },
+   {
+    "text": "Do Grecji",
+    "points": 10,
+    "aliases": [
+     "grecja"
+    ]
+   },
+   {
+    "text": "Do Egiptu",
+    "points": 8,
+    "aliases": [
+     "egipt"
+    ]
+   },
+   {
+    "text": "Na Mazury",
+    "points": 5,
+    "aliases": [
+     "mazury",
+     "jeziora"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "a118",
+  "question": "Co trzyma się w szufladzie z rupieciami?",
+  "answers": [
+   {
+    "text": "Baterie",
+    "points": 28,
+    "aliases": [
+     "bateria"
+    ]
+   },
+   {
+    "text": "Długopisy",
+    "points": 22,
+    "aliases": [
+     "długopis"
+    ]
+   },
+   {
+    "text": "Gumki recepturki",
+    "points": 16,
+    "aliases": [
+     "gumki",
+     "gumka"
+    ]
+   },
+   {
+    "text": "Klucze",
+    "points": 12,
+    "aliases": [
+     "klucz"
+    ]
+   },
+   {
+    "text": "Śrubki",
+    "points": 10,
+    "aliases": [
+     "śruby",
+     "śrubka"
+    ]
+   },
+   {
+    "text": "Ładowarki",
+    "points": 8,
+    "aliases": [
+     "kable",
+     "kabel",
+     "ładowarka"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "a119",
+  "question": "Czym ludzie jeżdżą do pracy?",
+  "answers": [
+   {
+    "text": "Samochodem",
+    "points": 42,
+    "aliases": [
+     "auto",
+     "samochód"
+    ]
+   },
+   {
+    "text": "Autobusem",
+    "points": 20,
+    "aliases": [
+     "autobus",
+     "komunikacją"
+    ]
+   },
+   {
+    "text": "Tramwajem",
+    "points": 12,
+    "aliases": [
+     "tramwaj"
+    ]
+   },
+   {
+    "text": "Rowerem",
+    "points": 10,
+    "aliases": [
+     "rower"
+    ]
+   },
+   {
+    "text": "Metrem",
+    "points": 7,
+    "aliases": [
+     "metro"
+    ]
+   },
+   {
+    "text": "Hulajnogą",
+    "points": 4,
+    "aliases": [
+     "hulajnoga"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "a120",
+  "question": "Jaki sport ogląda się w Polsce?",
+  "answers": [
+   {
+    "text": "Piłka nożna",
+    "points": 44,
+    "aliases": [
+     "piłka",
+     "futbol",
+     "mecz"
+    ]
+   },
+   {
+    "text": "Skoki narciarskie",
+    "points": 20,
+    "aliases": [
+     "skoki"
+    ]
+   },
+   {
+    "text": "Siatkówka",
+    "points": 16,
+    "aliases": [
+     "siatka"
+    ]
+   },
+   {
+    "text": "Żużel",
+    "points": 8,
+    "aliases": [
+     "speedway"
+    ]
+   },
+   {
+    "text": "Tenis",
+    "points": 6,
+    "aliases": [
+     "tenisa"
+    ]
+   },
+   {
+    "text": "Formuła 1",
+    "points": 3,
+    "aliases": [
+     "f1",
+     "wyścigi"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "a121",
+  "question": "Co je się na grillu?",
+  "answers": [
+   {
+    "text": "Kiełbasa",
+    "points": 46,
+    "aliases": [
+     "kiełbaski",
+     "kiełbasę"
+    ]
+   },
+   {
+    "text": "Karkówka",
+    "points": 20,
+    "aliases": [
+     "karczek",
+     "mięso"
+    ]
+   },
+   {
+    "text": "Kaszanka",
+    "points": 12,
+    "aliases": [
+     "kaszankę"
+    ]
+   },
+   {
+    "text": "Szaszłyki",
+    "points": 9,
+    "aliases": [
+     "szaszłyk"
+    ]
+   },
+   {
+    "text": "Warzywa",
+    "points": 6,
+    "aliases": [
+     "cukinia",
+     "papryka"
+    ]
+   },
+   {
+    "text": "Oscypek",
+    "points": 3,
+    "aliases": [
+     "ser"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "a122",
+  "question": "Co robisz, gdy zgubisz klucze?",
+  "answers": [
+   {
+    "text": "Szukam",
+    "points": 40,
+    "aliases": [
+     "szukanie"
+    ]
+   },
+   {
+    "text": "Dzwonię do kogoś",
+    "points": 20,
+    "aliases": [
+     "dzwonię",
+     "telefon"
+    ]
+   },
+   {
+    "text": "Przeklinam",
+    "points": 14,
+    "aliases": [
+     "klnę",
+     "wkurzam się"
+    ]
+   },
+   {
+    "text": "Wzywam ślusarza",
+    "points": 12,
+    "aliases": [
+     "ślusarz"
+    ]
+   },
+   {
+    "text": "Sprawdzam kieszenie",
+    "points": 8,
+    "aliases": [
+     "kieszenie"
+    ]
+   },
+   {
+    "text": "Panikuję",
+    "points": 4,
+    "aliases": [
+     "panika"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "a123",
+  "question": "Czego nie może zabraknąć na urodzinach?",
+  "answers": [
+   {
+    "text": "Tortu",
+    "points": 46,
+    "aliases": [
+     "tort",
+     "ciasto"
+    ]
+   },
+   {
+    "text": "Prezentów",
+    "points": 20,
+    "aliases": [
+     "prezent"
+    ]
+   },
+   {
+    "text": "Świeczek",
+    "points": 12,
+    "aliases": [
+     "świeczki"
+    ]
+   },
+   {
+    "text": "Alkoholu",
+    "points": 10,
+    "aliases": [
+     "szampan",
+     "wódka"
+    ]
+   },
+   {
+    "text": "Gości",
+    "points": 6,
+    "aliases": [
+     "goście",
+     "ludzie"
+    ]
+   },
+   {
+    "text": "Balonów",
+    "points": 4,
+    "aliases": [
+     "balony"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "a124",
+  "question": "Co jest w apteczce?",
+  "answers": [
+   {
+    "text": "Plastry",
+    "points": 36,
+    "aliases": [
+     "plaster"
+    ]
+   },
+   {
+    "text": "Tabletki przeciwbólowe",
+    "points": 22,
+    "aliases": [
+     "leki",
+     "tabletki",
+     "apap",
+     "ibuprom"
+    ]
+   },
+   {
+    "text": "Bandaż",
+    "points": 16,
+    "aliases": [
+     "bandaże"
+    ]
+   },
+   {
+    "text": "Woda utleniona",
+    "points": 12,
+    "aliases": [
+     "spirytus",
+     "odkażacz"
+    ]
+   },
+   {
+    "text": "Termometr",
+    "points": 8,
+    "aliases": [
+     "termometr"
+    ]
+   },
+   {
+    "text": "Węgiel",
+    "points": 4,
+    "aliases": [
+     "węgiel leczniczy"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "a125",
+  "question": "Co ludzie robią w łazience oprócz mycia?",
+  "answers": [
+   {
+    "text": "Siedzą w telefonie",
+    "points": 42,
+    "aliases": [
+     "telefon",
+     "scrolluję"
+    ]
+   },
+   {
+    "text": "Śpiewają",
+    "points": 20,
+    "aliases": [
+     "śpiew"
+    ]
+   },
+   {
+    "text": "Czytają",
+    "points": 14,
+    "aliases": [
+     "czytanie",
+     "gazeta"
+    ]
+   },
+   {
+    "text": "Płaczą",
+    "points": 10,
+    "aliases": [
+     "płacz"
+    ]
+   },
+   {
+    "text": "Myślą",
+    "points": 8,
+    "aliases": [
+     "rozmyślają"
+    ]
+   },
+   {
+    "text": "Gadają do siebie",
+    "points": 4,
+    "aliases": [
+     "mówią do siebie"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "a126",
+  "question": "Jak nazywa się kota?",
+  "answers": [
+   {
+    "text": "Filemon",
+    "points": 22,
+    "aliases": [
+     "filemonek"
+    ]
+   },
+   {
+    "text": "Mruczek",
+    "points": 20,
+    "aliases": [
+     "mruczuś"
+    ]
+   },
+   {
+    "text": "Puszek",
+    "points": 16,
+    "aliases": [
+     "puszek"
+    ]
+   },
+   {
+    "text": "Kicia",
+    "points": 15,
+    "aliases": [
+     "kiciuś",
+     "kitek"
+    ]
+   },
+   {
+    "text": "Luna",
+    "points": 12,
+    "aliases": [
+     "luna"
+    ]
+   },
+   {
+    "text": "Garfield",
+    "points": 8,
+    "aliases": [
+     "garfild"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "a127",
+  "question": "Co robi się na pierwszej randce?",
+  "answers": [
+   {
+    "text": "Kawa",
+    "points": 30,
+    "aliases": [
+     "idziemy na kawę"
+    ]
+   },
+   {
+    "text": "Kolacja",
+    "points": 24,
+    "aliases": [
+     "restauracja",
+     "jedzenie"
+    ]
+   },
+   {
+    "text": "Kino",
+    "points": 18,
+    "aliases": [
+     "film"
+    ]
+   },
+   {
+    "text": "Spacer",
+    "points": 14,
+    "aliases": [
+     "spacery"
+    ]
+   },
+   {
+    "text": "Rozmowa",
+    "points": 8,
+    "aliases": [
+     "gadamy"
+    ]
+   },
+   {
+    "text": "Drink",
+    "points": 4,
+    "aliases": [
+     "bar",
+     "piwo"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "a128",
+  "question": "Co dostaje się od cioci na urodziny?",
+  "answers": [
+   {
+    "text": "Pieniądze",
+    "points": 40,
+    "aliases": [
+     "kasa",
+     "koperta",
+     "hajs"
+    ]
+   },
+   {
+    "text": "Skarpetki",
+    "points": 18,
+    "aliases": [
+     "skarpety"
+    ]
+   },
+   {
+    "text": "Kosmetyki",
+    "points": 14,
+    "aliases": [
+     "zestaw kosmetyków",
+     "perfumy"
+    ]
+   },
+   {
+    "text": "Czekoladki",
+    "points": 12,
+    "aliases": [
+     "słodycze",
+     "bombonierka"
+    ]
+   },
+   {
+    "text": "Sweter",
+    "points": 8,
+    "aliases": [
+     "ubrania"
+    ]
+   },
+   {
+    "text": "Kartkę",
+    "points": 5,
+    "aliases": [
+     "laurka",
+     "kartka"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "a129",
+  "question": "Co robi się w korku?",
+  "answers": [
+   {
+    "text": "Słucha radia",
+    "points": 32,
+    "aliases": [
+     "radio",
+     "muzyka"
+    ]
+   },
+   {
+    "text": "Przeklina",
+    "points": 22,
+    "aliases": [
+     "klnę",
+     "przeklinam"
+    ]
+   },
+   {
+    "text": "Patrzy w telefon",
+    "points": 16,
+    "aliases": [
+     "telefon"
+    ]
+   },
+   {
+    "text": "Śpiewa",
+    "points": 12,
+    "aliases": [
+     "śpiewam"
+    ]
+   },
+   {
+    "text": "Dzwoni",
+    "points": 9,
+    "aliases": [
+     "dzwonię"
+    ]
+   },
+   {
+    "text": "Dłubie w nosie",
+    "points": 4,
+    "aliases": [
+     "nos"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "a130",
+  "question": "Co ludzie wrzucają na Instagram?",
+  "answers": [
+   {
+    "text": "Jedzenie",
+    "points": 30,
+    "aliases": [
+     "posiłki"
+    ]
+   },
+   {
+    "text": "Selfie",
+    "points": 28,
+    "aliases": [
+     "zdjęcia siebie"
+    ]
+   },
+   {
+    "text": "Wakacje",
+    "points": 18,
+    "aliases": [
+     "urlop",
+     "plaża"
+    ]
+   },
+   {
+    "text": "Zwierzaki",
+    "points": 12,
+    "aliases": [
+     "kot",
+     "pies"
+    ]
+   },
+   {
+    "text": "Dzieci",
+    "points": 6,
+    "aliases": [
+     "dziecko"
+    ]
+   },
+   {
+    "text": "Zachód słońca",
+    "points": 4,
+    "aliases": [
+     "zachody"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "a131",
+  "question": "Jakie danie robi się w Wigilię?",
+  "answers": [
+   {
+    "text": "Barszcz z uszkami",
+    "points": 32,
+    "aliases": [
+     "barszcz",
+     "uszka"
+    ]
+   },
+   {
+    "text": "Karp",
+    "points": 26,
+    "aliases": [
+     "ryba",
+     "karpia"
+    ]
+   },
+   {
+    "text": "Pierogi",
+    "points": 20,
+    "aliases": [
+     "pierogi z kapustą"
+    ]
+   },
+   {
+    "text": "Kapusta z grzybami",
+    "points": 8,
+    "aliases": [
+     "kapusta"
+    ]
+   },
+   {
+    "text": "Kompot z suszu",
+    "points": 7,
+    "aliases": [
+     "kompot"
+    ]
+   },
+   {
+    "text": "Kutia",
+    "points": 4,
+    "aliases": [
+     "kutię"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "a132",
+  "question": "Co robisz, gdy budzisz się w nocy?",
+  "answers": [
+   {
+    "text": "Idę do łazienki",
+    "points": 32,
+    "aliases": [
+     "siku",
+     "toaleta"
+    ]
+   },
+   {
+    "text": "Piję wodę",
+    "points": 22,
+    "aliases": [
+     "woda",
+     "picie"
+    ]
+   },
+   {
+    "text": "Patrzę na zegarek",
+    "points": 16,
+    "aliases": [
+     "sprawdzam godzinę"
+    ]
+   },
+   {
+    "text": "Biorę telefon",
+    "points": 14,
+    "aliases": [
+     "telefon"
+    ]
+   },
+   {
+    "text": "Idę do lodówki",
+    "points": 9,
+    "aliases": [
+     "jem"
+    ]
+   },
+   {
+    "text": "Liczę owce",
+    "points": 4,
+    "aliases": [
+     "próbuję zasnąć"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "a133",
+  "question": "Czego Polacy szukają w lesie?",
+  "answers": [
+   {
+    "text": "Grzybów",
+    "points": 52,
+    "aliases": [
+     "grzyby"
+    ]
+   },
+   {
+    "text": "Jagód",
+    "points": 18,
+    "aliases": [
+     "jagody",
+     "borówki"
+    ]
+   },
+   {
+    "text": "Spokoju",
+    "points": 10,
+    "aliases": [
+     "ciszy",
+     "spokój"
+    ]
+   },
+   {
+    "text": "Kleszczy",
+    "points": 7,
+    "aliases": [
+     "kleszcze"
+    ]
+   },
+   {
+    "text": "Drewna",
+    "points": 6,
+    "aliases": [
+     "chrust"
+    ]
+   },
+   {
+    "text": "Zwierząt",
+    "points": 4,
+    "aliases": [
+     "sarny"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "a134",
+  "question": "Co robi się na studniówce?",
+  "answers": [
+   {
+    "text": "Tańczy poloneza",
+    "points": 40,
+    "aliases": [
+     "polonez",
+     "taniec"
+    ]
+   },
+   {
+    "text": "Pije",
+    "points": 22,
+    "aliases": [
+     "alkohol",
+     "piję"
+    ]
+   },
+   {
+    "text": "Robi zdjęcia",
+    "points": 14,
+    "aliases": [
+     "zdjęcia",
+     "foty"
+    ]
+   },
+   {
+    "text": "Je",
+    "points": 10,
+    "aliases": [
+     "jedzenie"
+    ]
+   },
+   {
+    "text": "Płacze",
+    "points": 6,
+    "aliases": [
+     "wzruszenie"
+    ]
+   },
+   {
+    "text": "Całuje się",
+    "points": 4,
+    "aliases": [
+     "całowanie"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "a135",
+  "question": "Co wkurza w autobusie?",
+  "answers": [
+   {
+    "text": "Tłok",
+    "points": 32,
+    "aliases": [
+     "ścisk",
+     "ludzie"
+    ]
+   },
+   {
+    "text": "Smród",
+    "points": 24,
+    "aliases": [
+     "zapach",
+     "śmierdzi"
+    ]
+   },
+   {
+    "text": "Głośna muzyka",
+    "points": 14,
+    "aliases": [
+     "hałas",
+     "głośno"
+    ]
+   },
+   {
+    "text": "Spóźnienia",
+    "points": 12,
+    "aliases": [
+     "spóźnia się"
+    ]
+   },
+   {
+    "text": "Brak miejsca",
+    "points": 10,
+    "aliases": [
+     "nie ma gdzie usiąść"
+    ]
+   },
+   {
+    "text": "Kontroler",
+    "points": 4,
+    "aliases": [
+     "kanar",
+     "kontrola"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "a136",
+  "question": "Jaki owoc je się najczęściej?",
+  "answers": [
+   {
+    "text": "Jabłko",
+    "points": 44,
+    "aliases": [
+     "jabłka"
+    ]
+   },
+   {
+    "text": "Banan",
+    "points": 28,
+    "aliases": [
+     "banany"
+    ]
+   },
+   {
+    "text": "Truskawki",
+    "points": 10,
+    "aliases": [
+     "truskawka"
+    ]
+   },
+   {
+    "text": "Pomarańcza",
+    "points": 8,
+    "aliases": [
+     "pomarańcze",
+     "mandarynka"
+    ]
+   },
+   {
+    "text": "Gruszka",
+    "points": 5,
+    "aliases": [
+     "gruszki"
+    ]
+   },
+   {
+    "text": "Winogrona",
+    "points": 3,
+    "aliases": [
+     "winogron"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "a137",
+  "question": "Co robi się w szkole na przerwie?",
+  "answers": [
+   {
+    "text": "Je kanapkę",
+    "points": 30,
+    "aliases": [
+     "je",
+     "jedzenie",
+     "drugie śniadanie"
+    ]
+   },
+   {
+    "text": "Gada",
+    "points": 24,
+    "aliases": [
+     "rozmawia",
+     "plotkuje"
+    ]
+   },
+   {
+    "text": "Biega",
+    "points": 16,
+    "aliases": [
+     "bieganie"
+    ]
+   },
+   {
+    "text": "Siedzi w telefonie",
+    "points": 14,
+    "aliases": [
+     "telefon"
+    ]
+   },
+   {
+    "text": "Ściąga lekcje",
+    "points": 10,
+    "aliases": [
+     "odpisuje zadanie"
+    ]
+   },
+   {
+    "text": "Idzie do sklepiku",
+    "points": 4,
+    "aliases": [
+     "sklepik"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "a138",
+  "question": "Co psuje się w samochodzie?",
+  "answers": [
+   {
+    "text": "Akumulator",
+    "points": 28,
+    "aliases": [
+     "aku"
+    ]
+   },
+   {
+    "text": "Opona",
+    "points": 22,
+    "aliases": [
+     "koło",
+     "guma",
+     "kapeć"
+    ]
+   },
+   {
+    "text": "Hamulce",
+    "points": 16,
+    "aliases": [
+     "hamulec"
+    ]
+   },
+   {
+    "text": "Klimatyzacja",
+    "points": 12,
+    "aliases": [
+     "klima"
+    ]
+   },
+   {
+    "text": "Silnik",
+    "points": 10,
+    "aliases": [
+     "silnika"
+    ]
+   },
+   {
+    "text": "Żarówka",
+    "points": 8,
+    "aliases": [
+     "światło"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "a139",
+  "question": "Co krzyczy się na sylwestra?",
+  "answers": [
+   {
+    "text": "Szczęśliwego Nowego Roku",
+    "points": 44,
+    "aliases": [
+     "szczęśliwego",
+     "nowy rok"
+    ]
+   },
+   {
+    "text": "Odliczanie",
+    "points": 24,
+    "aliases": [
+     "dziesięć",
+     "trzy dwa jeden"
+    ]
+   },
+   {
+    "text": "Sto lat",
+    "points": 12,
+    "aliases": [
+     "sto lat"
+    ]
+   },
+   {
+    "text": "Na zdrowie",
+    "points": 10,
+    "aliases": [
+     "zdrowie"
+    ]
+   },
+   {
+    "text": "Hura",
+    "points": 6,
+    "aliases": [
+     "juhu"
+    ]
+   },
+   {
+    "text": "Całuski",
+    "points": 2,
+    "aliases": [
+     "buziak"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "a140",
+  "question": "Co robią ludzie na kwarantannie?",
+  "answers": [
+   {
+    "text": "Oglądają seriale",
+    "points": 32,
+    "aliases": [
+     "seriale",
+     "netflix"
+    ]
+   },
+   {
+    "text": "Pieką chleb",
+    "points": 18,
+    "aliases": [
+     "pieczenie",
+     "chleb"
+    ]
+   },
+   {
+    "text": "Śpią",
+    "points": 14,
+    "aliases": [
+     "spanie"
+    ]
+   },
+   {
+    "text": "Sprzątają",
+    "points": 12,
+    "aliases": [
+     "porządki"
+    ]
+   },
+   {
+    "text": "Ćwiczą",
+    "points": 10,
+    "aliases": [
+     "trening"
+    ]
+   },
+   {
+    "text": "Jedzą",
+    "points": 8,
+    "aliases": [
+     "jedzenie",
+     "tyją"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "a141",
+  "question": "Z czym je się naleśniki?",
+  "answers": [
+   {
+    "text": "Z dżemem",
+    "points": 32,
+    "aliases": [
+     "dżem",
+     "konfitura"
+    ]
+   },
+   {
+    "text": "Z serem",
+    "points": 26,
+    "aliases": [
+     "twaróg",
+     "ser"
+    ]
+   },
+   {
+    "text": "Z nutellą",
+    "points": 18,
+    "aliases": [
+     "nutella",
+     "czekolada"
+    ]
+   },
+   {
+    "text": "Z cukrem",
+    "points": 10,
+    "aliases": [
+     "cukier puder"
+    ]
+   },
+   {
+    "text": "Z owocami",
+    "points": 8,
+    "aliases": [
+     "owoce",
+     "jabłka"
+    ]
+   },
+   {
+    "text": "Ze szpinakiem",
+    "points": 4,
+    "aliases": [
+     "szpinak"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "a142",
+  "question": "Co ludzie robią, czekając na pociąg?",
+  "answers": [
+   {
+    "text": "Patrzą w telefon",
+    "points": 38,
+    "aliases": [
+     "telefon"
+    ]
+   },
+   {
+    "text": "Piją kawę",
+    "points": 16,
+    "aliases": [
+     "kawa"
+    ]
+   },
+   {
+    "text": "Patrzą na tablicę",
+    "points": 14,
+    "aliases": [
+     "rozkład"
+    ]
+   },
+   {
+    "text": "Jedzą",
+    "points": 12,
+    "aliases": [
+     "jedzenie"
+    ]
+   },
+   {
+    "text": "Czytają",
+    "points": 10,
+    "aliases": [
+     "książka",
+     "gazeta"
+    ]
+   },
+   {
+    "text": "Palą",
+    "points": 6,
+    "aliases": [
+     "papieros"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "a143",
+  "question": "Jakie zwierzę jest najsłodsze?",
+  "answers": [
+   {
+    "text": "Kotek",
+    "points": 36,
+    "aliases": [
+     "kot",
+     "kociak"
+    ]
+   },
+   {
+    "text": "Piesek",
+    "points": 26,
+    "aliases": [
+     "pies",
+     "szczeniak"
+    ]
+   },
+   {
+    "text": "Panda",
+    "points": 14,
+    "aliases": [
+     "pandy"
+    ]
+   },
+   {
+    "text": "Królik",
+    "points": 10,
+    "aliases": [
+     "królik",
+     "króliczek"
+    ]
+   },
+   {
+    "text": "Chomik",
+    "points": 6,
+    "aliases": [
+     "chomiki"
+    ]
+   },
+   {
+    "text": "Koala",
+    "points": 4,
+    "aliases": [
+     "koale"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "a144",
+  "question": "Co robi się, gdy pada śnieg?",
+  "answers": [
+   {
+    "text": "Lepi bałwana",
+    "points": 36,
+    "aliases": [
+     "bałwan"
+    ]
+   },
+   {
+    "text": "Rzuca śnieżkami",
+    "points": 22,
+    "aliases": [
+     "bitwa na śnieżki"
+    ]
+   },
+   {
+    "text": "Odśnieża",
+    "points": 16,
+    "aliases": [
+     "odśnieżam",
+     "łopata"
+    ]
+   },
+   {
+    "text": "Jeździ na sankach",
+    "points": 12,
+    "aliases": [
+     "sanki"
+    ]
+   },
+   {
+    "text": "Narzeka",
+    "points": 8,
+    "aliases": [
+     "narzekamy"
+    ]
+   },
+   {
+    "text": "Robi aniołka",
+    "points": 4,
+    "aliases": [
+     "aniołek"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "a145",
+  "question": "Co się zabiera do pracy?",
+  "answers": [
+   {
+    "text": "Kanapki",
+    "points": 30,
+    "aliases": [
+     "jedzenie",
+     "drugie śniadanie"
+    ]
+   },
+   {
+    "text": "Telefon",
+    "points": 24,
+    "aliases": [
+     "komórka"
+    ]
+   },
+   {
+    "text": "Laptop",
+    "points": 16,
+    "aliases": [
+     "komputer"
+    ]
+   },
+   {
+    "text": "Klucze",
+    "points": 12,
+    "aliases": [
+     "klucze"
+    ]
+   },
+   {
+    "text": "Kawę",
+    "points": 10,
+    "aliases": [
+     "termos",
+     "kubek"
+    ]
+   },
+   {
+    "text": "Portfel",
+    "points": 6,
+    "aliases": [
+     "pieniądze"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "a146",
+  "question": "Gdzie najlepiej się całować?",
+  "answers": [
+   {
+    "text": "W łóżku",
+    "points": 24,
+    "aliases": [
+     "łóżko",
+     "sypialnia"
+    ]
+   },
+   {
+    "text": "W kinie",
+    "points": 20,
+    "aliases": [
+     "kino"
+    ]
+   },
+   {
+    "text": "Na plaży",
+    "points": 16,
+    "aliases": [
+     "plaża"
+    ]
+   },
+   {
+    "text": "W parku",
+    "points": 14,
+    "aliases": [
+     "park",
+     "ławka"
+    ]
+   },
+   {
+    "text": "Pod jemiołą",
+    "points": 12,
+    "aliases": [
+     "jemioła"
+    ]
+   },
+   {
+    "text": "W deszczu",
+    "points": 8,
+    "aliases": [
+     "w deszczu"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "a147",
+  "question": "Jak spędzić deszczowy weekend?",
+  "answers": [
+   {
+    "text": "Seriale",
+    "points": 36,
+    "aliases": [
+     "serial",
+     "netflix",
+     "filmy"
+    ]
+   },
+   {
+    "text": "Spanie",
+    "points": 20,
+    "aliases": [
+     "spać",
+     "śpię"
+    ]
+   },
+   {
+    "text": "Gry planszowe",
+    "points": 16,
+    "aliases": [
+     "planszówki",
+     "gry"
+    ]
+   },
+   {
+    "text": "Gotowanie",
+    "points": 12,
+    "aliases": [
+     "pieczenie"
+    ]
+   },
+   {
+    "text": "Czytanie",
+    "points": 10,
+    "aliases": [
+     "książka"
+    ]
+   },
+   {
+    "text": "Kino",
+    "points": 4,
+    "aliases": [
+     "kino"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "a148",
+  "question": "Co robi się na urodzinach dziecka?",
+  "answers": [
+   {
+    "text": "Zdmuchuje świeczki",
+    "points": 30,
+    "aliases": [
+     "świeczki",
+     "tort"
+    ]
+   },
+   {
+    "text": "Otwiera prezenty",
+    "points": 24,
+    "aliases": [
+     "prezenty"
+    ]
+   },
+   {
+    "text": "Śpiewa sto lat",
+    "points": 18,
+    "aliases": [
+     "sto lat",
+     "śpiew"
+    ]
+   },
+   {
+    "text": "Bawi się",
+    "points": 14,
+    "aliases": [
+     "zabawy",
+     "gry"
+    ]
+   },
+   {
+    "text": "Je słodycze",
+    "points": 8,
+    "aliases": [
+     "słodycze",
+     "ciastka"
+    ]
+   },
+   {
+    "text": "Płacze",
+    "points": 4,
+    "aliases": [
+     "płacz"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "a149",
+  "question": "Jaki kolor ma najwięcej samochodów?",
+  "answers": [
+   {
+    "text": "Czarny",
+    "points": 30,
+    "aliases": [
+     "czarne"
+    ]
+   },
+   {
+    "text": "Biały",
+    "points": 26,
+    "aliases": [
+     "białe"
+    ]
+   },
+   {
+    "text": "Srebrny",
+    "points": 20,
+    "aliases": [
+     "srebrne",
+     "szary",
+     "popielaty"
+    ]
+   },
+   {
+    "text": "Czerwony",
+    "points": 12,
+    "aliases": [
+     "czerwone"
+    ]
+   },
+   {
+    "text": "Niebieski",
+    "points": 8,
+    "aliases": [
+     "niebieskie",
+     "granatowy"
+    ]
+   },
+   {
+    "text": "Zielony",
+    "points": 4,
+    "aliases": [
+     "zielone"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "a150",
+  "question": "Co mówi się na powitanie?",
+  "answers": [
+   {
+    "text": "Cześć",
+    "points": 38,
+    "aliases": [
+     "czesc",
+     "hej"
+    ]
+   },
+   {
+    "text": "Dzień dobry",
+    "points": 30,
+    "aliases": [
+     "dzień dobry"
+    ]
+   },
+   {
+    "text": "Siema",
+    "points": 16,
+    "aliases": [
+     "siemanko",
+     "elo"
+    ]
+   },
+   {
+    "text": "Witam",
+    "points": 8,
+    "aliases": [
+     "witaj"
+    ]
+   },
+   {
+    "text": "Jak leci",
+    "points": 5,
+    "aliases": [
+     "co słychać"
+    ]
+   },
+   {
+    "text": "Hejka",
+    "points": 3,
+    "aliases": [
+     "heja"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "a151",
+  "question": "Co ludzie robią przed snem?",
+  "answers": [
+   {
+    "text": "Patrzą w telefon",
+    "points": 40,
+    "aliases": [
+     "telefon",
+     "scrollują"
+    ]
+   },
+   {
+    "text": "Myją zęby",
+    "points": 22,
+    "aliases": [
+     "zęby"
+    ]
+   },
+   {
+    "text": "Czytają",
+    "points": 14,
+    "aliases": [
+     "czytanie",
+     "książka"
+    ]
+   },
+   {
+    "text": "Oglądają serial",
+    "points": 12,
+    "aliases": [
+     "serial",
+     "tv"
+    ]
+   },
+   {
+    "text": "Biorą prysznic",
+    "points": 8,
+    "aliases": [
+     "kąpiel"
+    ]
+   },
+   {
+    "text": "Modlą się",
+    "points": 4,
+    "aliases": [
+     "modlitwa"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "a152",
+  "question": "Co Polak robi na wakacjach all inclusive?",
+  "answers": [
+   {
+    "text": "Je",
+    "points": 36,
+    "aliases": [
+     "jedzenie",
+     "żre"
+    ]
+   },
+   {
+    "text": "Pije",
+    "points": 24,
+    "aliases": [
+     "drinki",
+     "alkohol"
+    ]
+   },
+   {
+    "text": "Leży przy basenie",
+    "points": 20,
+    "aliases": [
+     "basen",
+     "leżak"
+    ]
+   },
+   {
+    "text": "Zajmuje leżak ręcznikiem",
+    "points": 10,
+    "aliases": [
+     "ręcznik"
+    ]
+   },
+   {
+    "text": "Narzeka",
+    "points": 6,
+    "aliases": [
+     "narzekanie"
+    ]
+   },
+   {
+    "text": "Opala się",
+    "points": 4,
+    "aliases": [
+     "opalanie"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "a153",
+  "question": "Czego nie lubi się sprzątać?",
+  "answers": [
+   {
+    "text": "Łazienki",
+    "points": 32,
+    "aliases": [
+     "kibel",
+     "toaleta",
+     "łazienka"
+    ]
+   },
+   {
+    "text": "Okien",
+    "points": 24,
+    "aliases": [
+     "okna",
+     "mycie okien"
+    ]
+   },
+   {
+    "text": "Kuchni",
+    "points": 14,
+    "aliases": [
+     "kuchenka",
+     "piekarnik"
+    ]
+   },
+   {
+    "text": "Naczyń",
+    "points": 12,
+    "aliases": [
+     "zmywanie",
+     "gary"
+    ]
+   },
+   {
+    "text": "Lodówki",
+    "points": 10,
+    "aliases": [
+     "lodówka"
+    ]
+   },
+   {
+    "text": "Szafy",
+    "points": 8,
+    "aliases": [
+     "szafa"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "a154",
+  "question": "Co dzieci zbierają?",
+  "answers": [
+   {
+    "text": "Naklejki",
+    "points": 28,
+    "aliases": [
+     "naklejka"
+    ]
+   },
+   {
+    "text": "Karty",
+    "points": 22,
+    "aliases": [
+     "karty piłkarskie",
+     "pokemony"
+    ]
+   },
+   {
+    "text": "Kamienie",
+    "points": 16,
+    "aliases": [
+     "kamyki"
+    ]
+   },
+   {
+    "text": "Zabawki z jajek",
+    "points": 14,
+    "aliases": [
+     "jajka niespodzianki"
+    ]
+   },
+   {
+    "text": "Muszelki",
+    "points": 12,
+    "aliases": [
+     "muszle"
+    ]
+   },
+   {
+    "text": "Kasztany",
+    "points": 8,
+    "aliases": [
+     "kasztan"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "a155",
+  "question": "Co ma w samochodzie typowy kierowca?",
+  "answers": [
+   {
+    "text": "Choinkę zapachową",
+    "points": 26,
+    "aliases": [
+     "zapach",
+     "choinka"
+    ]
+   },
+   {
+    "text": "Okulary",
+    "points": 20,
+    "aliases": [
+     "okulary przeciwsłoneczne"
+    ]
+   },
+   {
+    "text": "Ładowarkę",
+    "points": 18,
+    "aliases": [
+     "kabel"
+    ]
+   },
+   {
+    "text": "Chusteczki",
+    "points": 14,
+    "aliases": [
+     "chusteczka"
+    ]
+   },
+   {
+    "text": "Wodę",
+    "points": 12,
+    "aliases": [
+     "napój",
+     "picie"
+    ]
+   },
+   {
+    "text": "Monety na parking",
+    "points": 10,
+    "aliases": [
+     "drobne",
+     "monety"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "a156",
+  "question": "Co robi się z pierwszą wypłatą?",
+  "answers": [
+   {
+    "text": "Kupuje coś sobie",
+    "points": 30,
+    "aliases": [
+     "zakupy",
+     "ciuchy"
+    ]
+   },
+   {
+    "text": "Oszczędza",
+    "points": 22,
+    "aliases": [
+     "odkładam"
+    ]
+   },
+   {
+    "text": "Imprezuje",
+    "points": 18,
+    "aliases": [
+     "impreza",
+     "balanga"
+    ]
+   },
+   {
+    "text": "Oddaje rodzicom",
+    "points": 12,
+    "aliases": [
+     "rodzice",
+     "mama"
+    ]
+   },
+   {
+    "text": "Płaci rachunki",
+    "points": 10,
+    "aliases": [
+     "rachunki",
+     "czynsz"
+    ]
+   },
+   {
+    "text": "Wydaje od razu",
+    "points": 8,
+    "aliases": [
+     "przepuszczam"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "a157",
+  "question": "Czego się nie robi przy teściowej?",
+  "answers": [
+   {
+    "text": "Nie przeklina",
+    "points": 34,
+    "aliases": [
+     "przeklinanie",
+     "klnięcie"
+    ]
+   },
+   {
+    "text": "Nie pije",
+    "points": 20,
+    "aliases": [
+     "picie",
+     "alkohol"
+    ]
+   },
+   {
+    "text": "Nie narzeka na obiad",
+    "points": 16,
+    "aliases": [
+     "krytykowanie jedzenia"
+    ]
+   },
+   {
+    "text": "Nie całuje się",
+    "points": 12,
+    "aliases": [
+     "całowanie"
+    ]
+   },
+   {
+    "text": "Nie kłóci",
+    "points": 10,
+    "aliases": [
+     "kłótnie"
+    ]
+   },
+   {
+    "text": "Nie spóźnia",
+    "points": 8,
+    "aliases": [
+     "spóźnianie"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "a158",
+  "question": "Co robią emeryci?",
+  "answers": [
+   {
+    "text": "Chodzą do lekarza",
+    "points": 28,
+    "aliases": [
+     "lekarz",
+     "przychodnia"
+    ]
+   },
+   {
+    "text": "Oglądają telewizję",
+    "points": 24,
+    "aliases": [
+     "telewizja",
+     "seriale"
+    ]
+   },
+   {
+    "text": "Pracują na działce",
+    "points": 18,
+    "aliases": [
+     "działka",
+     "ogródek"
+    ]
+   },
+   {
+    "text": "Opiekują się wnukami",
+    "points": 14,
+    "aliases": [
+     "wnuki"
+    ]
+   },
+   {
+    "text": "Plotkują",
+    "points": 10,
+    "aliases": [
+     "plotki"
+    ]
+   },
+   {
+    "text": "Karmią gołębie",
+    "points": 6,
+    "aliases": [
+     "gołębie"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "a159",
+  "question": "Co robi się w saunie?",
+  "answers": [
+   {
+    "text": "Poci się",
+    "points": 42,
+    "aliases": [
+     "pocenie"
+    ]
+   },
+   {
+    "text": "Siedzi",
+    "points": 20,
+    "aliases": [
+     "siedzenie"
+    ]
+   },
+   {
+    "text": "Relaksuje",
+    "points": 16,
+    "aliases": [
+     "odpoczynek"
+    ]
+   },
+   {
+    "text": "Rozmawia",
+    "points": 10,
+    "aliases": [
+     "gadanie"
+    ]
+   },
+   {
+    "text": "Leje wodę na kamienie",
+    "points": 8,
+    "aliases": [
+     "polewa"
+    ]
+   },
+   {
+    "text": "Wychodzi szybko",
+    "points": 4,
+    "aliases": [
+     "ucieka"
+    ]
+   }
+  ]
  }
 ]

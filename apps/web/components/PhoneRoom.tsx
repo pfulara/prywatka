@@ -89,7 +89,9 @@ function suggestAvatar(taken: AvatarId[]): AvatarId {
 function JoinForm({ code, join, taken }: JoinProps) {
   // Ten widok powstaje dopiero po połączeniu, więc zawsze w przeglądarce.
   const [name, setName] = useState(() => storage.get(NAME_KEY) ?? "");
-  const [avatar, setAvatar] = useState<AvatarId>(() => suggestAvatar(taken));
+  const [picked, setPicked] = useState<AvatarId>(() => suggestAvatar(taken));
+  // Gdy ktoś zajmie wybraną postać, podsuwamy pierwszą wolną.
+  const avatar = taken.includes(picked) ? (AVATARS.find((a) => !taken.includes(a.id))?.id ?? picked) : picked;
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState<string | null>(null);
   return (
@@ -125,23 +127,32 @@ function JoinForm({ code, join, taken }: JoinProps) {
       <fieldset>
         <legend className="mb-2 text-lg font-bold">Kim siadasz do stołu?</legend>
         <div className="grid grid-cols-4 gap-2.5">
-          {AVATARS.map((a) => (
-            <label key={a.id} className="cursor-pointer">
-              <input
-                type="radio"
-                name="postac"
-                value={a.id}
-                checked={avatar === a.id}
-                onChange={() => setAvatar(a.id)}
-                className="peer sr-only"
-              />
-              <Avatar
-                id={a.id}
-                className="rounded-[30%] opacity-70 transition peer-checked:scale-105 peer-checked:opacity-100 peer-checked:ring-4 peer-checked:ring-braz peer-focus-visible:ring-4 peer-focus-visible:ring-morski"
-              />
-              <span className="sr-only">{a.name}</span>
-            </label>
-          ))}
+          {AVATARS.map((a) => {
+            const busy = taken.includes(a.id);
+            return (
+              <label key={a.id} className={`relative ${busy ? "cursor-not-allowed" : "cursor-pointer"}`}>
+                <input
+                  type="radio"
+                  name="postac"
+                  value={a.id}
+                  checked={avatar === a.id}
+                  disabled={busy}
+                  onChange={() => setPicked(a.id)}
+                  className="peer sr-only"
+                />
+                <Avatar
+                  id={a.id}
+                  className={`rounded-[30%] transition peer-checked:scale-105 peer-checked:opacity-100 peer-checked:ring-4 peer-checked:ring-braz peer-focus-visible:ring-4 peer-focus-visible:ring-morski ${busy ? "opacity-20 grayscale" : "opacity-70"}`}
+                />
+                {busy && (
+                  <span aria-hidden className="absolute inset-x-0 top-1/2 -translate-y-1/2 -rotate-12 rounded-md bg-braz py-0.5 text-center text-xs font-bold text-krem">
+                    zajęta
+                  </span>
+                )}
+                <span className="sr-only">{busy ? `${a.name}, zajęta` : a.name}</span>
+              </label>
+            );
+          })}
         </div>
       </fieldset>
       <div className="mt-auto">

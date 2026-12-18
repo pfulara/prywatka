@@ -1,6 +1,6 @@
 import type { ClientToServer, PlayerState, ServerToClient } from "@imprezownia/shared";
 import { expect, test } from "@playwright/test";
-import { toRanking } from "./stol";
+import { botJoin, toRanking } from "./stol";
 import { io, type Socket } from "socket.io-client";
 
 const shots = process.env.SHOTS;
@@ -50,7 +50,7 @@ for (const bots of [2, 15])
           bot.emit("action", { type: "vote", round, option }, () => {});
         }
       });
-      const r = await bot.emitWithAck("player:join", { code, name: `Gość ${i + 1}`, avatar: "kaseta" });
+      const r = await botJoin(bot, code, `Gość ${i + 1}`);
       expect(r.ok).toBe(true);
       sockets.push(bot);
     }

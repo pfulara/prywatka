@@ -11,9 +11,28 @@ const display = Fraunces({
 });
 const sans = Familjen_Grotesk({ subsets: ["latin", "latin-ext"], variable: "--font-familjen" });
 
+const description =
+  "Gry imprezowe na telewizor: quiz, kalambury, szpieg, Ściema i nie tylko. Telefony gości są pilotami. Bez aplikacji i bez kont.";
+
+/** Na Vercel adres produkcyjny jest w zmiennej środowiskowej; obrazki w podglądach linków muszą mieć pełny adres. */
+const site = process.env.VERCEL_PROJECT_PRODUCTION_URL
+  ? `https://${process.env.VERCEL_PROJECT_PRODUCTION_URL}`
+  : "http://localhost:3100";
+
 export const metadata: Metadata = {
-  title: "Prywatka",
-  description: "Telewizor to wspólny ekran, a telefony gości są pilotami. Bez aplikacji i bez kont.",
+  metadataBase: new URL(site),
+  title: { default: "Prywatka: gry imprezowe na telewizor", template: "%s · Prywatka" },
+  description,
+  applicationName: "Prywatka",
+  openGraph: {
+    type: "website",
+    locale: "pl_PL",
+    siteName: "Prywatka",
+    title: "Prywatka: gry imprezowe na telewizor",
+    description,
+    url: "/",
+  },
+  twitter: { card: "summary_large_image", title: "Prywatka: gry imprezowe na telewizor", description },
 };
 export const viewport: Viewport = { themeColor: "#f4e6c8", viewportFit: "cover" };
 

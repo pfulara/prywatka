@@ -1,6 +1,6 @@
 import type { ClientToServer, PlayerState, ServerToClient } from "@imprezownia/shared";
 import { expect, test } from "@playwright/test";
-import { toRanking } from "./stol";
+import { botJoin, toRanking } from "./stol";
 import { io, type Socket } from "socket.io-client";
 
 const shots = process.env.SHOTS;
@@ -26,7 +26,7 @@ test("16 osób mieści się na ekranie i telefonie", async ({ page, browser }) =
       if (view?.phase === "question" && view.myChoice === null)
         bot.emit("action", { round: view.round, choice: (i + view.round) % 4 }, () => {});
     });
-    const r = await bot.emitWithAck("player:join", { code, name: `Szesnastka ${i}`, avatar: "kaseta" });
+    const r = await botJoin(bot, code, `Szesnastka ${i}`);
     expect(r.ok).toBe(true);
     bots.push(bot);
   }

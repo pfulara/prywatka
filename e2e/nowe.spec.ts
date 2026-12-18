@@ -2,7 +2,7 @@ import { readFileSync } from "node:fs";
 import type { ClientToServer, PlayerState, ServerToClient } from "@imprezownia/shared";
 import { expect, test, type Page } from "@playwright/test";
 import { io, type Socket } from "socket.io-client";
-import { table, toLobby, toRanking } from "./stol";
+import { botJoin, table, toLobby, toRanking } from "./stol";
 
 const emotkiPuzzles: { emoji: string; answer: string }[] = JSON.parse(
   readFileSync("packages/content/src/emotki.json", "utf8"),
@@ -100,6 +100,18 @@ async function compete(p: Page, event: string) {
     for (let n = 1; n <= 9; n++) await tap(p, String(n));
   } else if (event === "Kolor czy słowo") {
     for (let i = 0; i < 4; i++) await tap(p, "czerwony");
+  } else if (event === "Strzałki") {
+    for (let i = 0; i < 4; i++) await tap(p, "w górę");
+  } else if (event === "Szybka matma") {
+    for (let i = 0; i < 3; i++) await p.getByRole("button", { name: /^\d+$/ }).first().dispatchEvent("pointerdown");
+  } else if (event === "Łap gwiazdki") {
+    // Gwiazdki same się zmieniają; łapiemy, co się da, aż gra się skończy.
+    const star = p.getByRole("button", { name: "Gwiazdka" });
+    for (let i = 0; i < 6; i++) {
+      await expect(star).toBeVisible({ timeout: 3000 });
+      await star.dispatchEvent("pointerdown");
+      await p.waitForTimeout(700);
+    }
   } else {
     for (let i = 1; i <= 5; i++) {
       await expect(p.getByText(`Plansza ${i} z 5`)).toBeVisible();
@@ -112,7 +124,7 @@ async function compete(p: Page, event: string) {
   }
 }
 
-test("Refleks: wszystkie konkurencje do rankingu", async ({ page, browser }) => {
+test("Refleks: sześć konkurencji do rankingu", async ({ page, browser }) => {
   const { phones, errors, shot, fits } = await table(page, browser, ["Ola", "Kuba"]);
   const skip = page.getByRole("button", { name: "Pomiń" });
   await phones[0]!.getByRole("button", { name: "Zagrajmy: Refleks" }).click();
@@ -126,7 +138,7 @@ test("Refleks: wszystkie konkurencje do rankingu", async ({ page, browser }) => 
     await expect(page.getByText("Teraz! Patrzcie na telefony.")).toBeVisible();
     if (process.env.SHOTS) await phones[0]!.screenshot({ path: `${process.env.SHOTS}/refleks-${event.replace(/\W/g, "")}-telefon.png` });
     await Promise.all(phones.map((p) => compete(p, event)));
-    await expect(page.getByText("+1000").first(), event).toBeVisible({ timeout: 12_000 });
+    await expect(page.getByText("+1000").first(), event).toBeVisible({ timeout: 20_000 });
     await fits();
     if (round === 1) await shot("refleks-2-wyniki", phones[0]);
     await skip.click();
@@ -156,13 +168,13 @@ test("Nowe gry mieszczą 16 osób", async ({ page, browser }) => {
         once(`g${round}`, { type: "answer", round, text });
       }
       if (view?.game === "refleks" && view.phase === "play") {
-        const value = { zielone: 200, piec: 5000, mlocka: 90, pokolei: 6000, kolor: 5, intruz: 9000 }[view.event] + i;
+        const value = { zielone: 200, piec: 5000, mlocka: 90, pokolei: 6000, kolor: 5, intruz: 9000, strzalki: 8, rachunek: 6, gwiazdki: 0 }[view.event] + i;
         once(`r${view.round}`, { round: view.round, value });
       }
       if (view?.game === "emotki" && view.phase === "question")
         once(`e${view.round}`, { round: view.round, text: emotkiPuzzles.find((x) => x.emoji === view.emoji)!.answer });
     });
-    expect((await bot.emitWithAck("player:join", { code, name: `Długa ksywka${i}`, avatar: "radio" })).ok).toBe(true);
+    expect((await botJoin(bot, code, `Długa ksywka${i}`)).ok).toBe(true);
     bots.push(bot);
   }
   const skip = page.getByRole("button", { name: "Pomiń" });

@@ -1,4 +1,4 @@
-import { teamsReady, type Team } from "@imprezownia/shared";
+import { AVATAR_IDS, teamsReady, type Team } from "@imprezownia/shared";
 import { afterEach, describe, expect, it } from "vitest";
 import { Room } from "../src/rooms/Room";
 
@@ -9,7 +9,7 @@ function table(count: number) {
   const room = new Room("TEST", () => {});
   rooms.push(room);
   const ids = Array.from({ length: count }, (_, i) => {
-    const r = room.join(`Gracz ${i}`, "radio");
+    const r = room.join(`Gracz ${i}`, AVATAR_IDS[i]!);
     if ("error" in r) throw new Error(r.error);
     return r.player.id;
   });
@@ -56,7 +56,7 @@ describe("drużyny", () => {
     expect(teams().filter((t) => t === 1).length).toBe(3);
     room.control({ type: "begin" });
     room.control({ type: "skip" });
-    room.join("Spóźnialski", "radio");
+    room.join("Spóźnialski", "budzik");
     expect(teams().at(-1)).toBe(1);
   });
 

@@ -1,139 +1,1772 @@
 [
-  {"id": "o001", "question": "Ile metrów wysokości ma Pałac Kultury i Nauki razem z iglicą?", "answer": 237, "unit": "m"},
-  {"id": "o002", "question": "W którym roku otwarto Pałac Kultury i Nauki?", "answer": 1955, "unit": "rok"},
-  {"id": "o003", "question": "Ile metrów wysokości ma Śnieżka?", "answer": 1603, "unit": "m"},
-  {"id": "o004", "question": "Ile powiatów ma Polska, licząc miasta na prawach powiatu?", "answer": 380, "unit": "powiatów"},
-  {"id": "o005", "question": "W którym roku z taśmy zjechał pierwszy polski maluch?", "answer": 1973, "unit": "rok"},
-  {"id": "o006", "question": "W którym roku wyprodukowano ostatniego malucha?", "answer": 2000, "unit": "rok"},
-  {"id": "o007", "question": "W którym roku w PRL wprowadzono kartki na cukier?", "answer": 1976, "unit": "rok"},
-  {"id": "o008", "question": "Ile starych złotych trzeba było oddać za jedną nową złotówkę w 1995 roku?", "answer": 10000, "unit": "starych zł"},
-  {"id": "o009", "question": "W którym roku Polska weszła do NATO?", "answer": 1999, "unit": "rok"},
-  {"id": "o010", "question": "W którym roku nadano pierwszy „Teleranek”?", "answer": 1972, "unit": "rok"},
-  {"id": "o011", "question": "W którym roku wystartował serial „Klan”?", "answer": 1997, "unit": "rok"},
-  {"id": "o012", "question": "W którym roku wystartował serial „M jak miłość”?", "answer": 2000, "unit": "rok"},
-  {"id": "o013", "question": "W którym roku nadano pierwszy odcinek „Familiady”?", "answer": 1994, "unit": "rok"},
-  {"id": "o014", "question": "W którym roku do kin wszedł „Miś” Barei?", "answer": 1981, "unit": "rok"},
-  {"id": "o015", "question": "W którym roku do kin weszła „Seksmisja”?", "answer": 1984, "unit": "rok"},
-  {"id": "o016", "question": "W którym roku do kin weszli „Sami swoi”?", "answer": 1967, "unit": "rok"},
-  {"id": "o017", "question": "W którym roku do kin wszedł „Kevin sam w domu”?", "answer": 1990, "unit": "rok"},
-  {"id": "o018", "question": "W którym roku do kin wszedł pierwszy „Shrek”?", "answer": 2001, "unit": "rok"},
-  {"id": "o019", "question": "W którym roku do kin wszedł „Król Lew” Disneya?", "answer": 1994, "unit": "rok"},
-  {"id": "o020", "question": "W którym roku do kin weszły pierwsze „Gwiezdne wojny”?", "answer": 1977, "unit": "rok"},
-  {"id": "o021", "question": "W którym roku do kin wszedł „E.T.”?", "answer": 1982, "unit": "rok"},
-  {"id": "o022", "question": "W którym roku do kin wszedł pierwszy „Avatar”?", "answer": 2009, "unit": "rok"},
-  {"id": "o023", "question": "W którym roku do kin wszedł pierwszy film o Jamesie Bondzie?", "answer": 1962, "unit": "rok"},
-  {"id": "o024", "question": "W którym roku wystartowali „Simpsonowie” jako osobny serial?", "answer": 1989, "unit": "rok"},
-  {"id": "o025", "question": "Ile odcinków ma serial „Przyjaciele”?", "answer": 236, "unit": "odcinków"},
-  {"id": "o026", "question": "Ile odcinków ma serial „Gra o tron”?", "answer": 73, "unit": "odcinki"},
-  {"id": "o027", "question": "Ile odcinków mają „Czterej pancerni i pies”?", "answer": 21, "unit": "odcinków"},
-  {"id": "o028", "question": "Ile odcinków ma „Stawka większa niż życie”?", "answer": 18, "unit": "odcinków"},
-  {"id": "o029", "question": "Ile odcinków ma serial „Janosik” z Markiem Perepeczką?", "answer": 13, "unit": "odcinków"},
-  {"id": "o030", "question": "Ile odcinków ma serial „Alternatywy 4”?", "answer": 9, "unit": "odcinków"},
-  {"id": "o031", "question": "Ile odcinków mają „Zmiennicy”?", "answer": 15, "unit": "odcinków"},
-  {"id": "o032", "question": "Ile Oscarów zdobył „Titanic”?", "answer": 11, "unit": "Oscarów"},
-  {"id": "o033", "question": "Ile pełnych metrów ma molo w Sopocie?", "answer": 511, "unit": "m"},
-  {"id": "o034", "question": "Ile kilometrów długości ma Półwysep Helski?", "answer": 35, "unit": "km"},
-  {"id": "o035", "question": "Ile kilometrów kwadratowych ma jezioro Śniardwy?", "answer": 113, "unit": "km²"},
-  {"id": "o036", "question": "Ile metrów wysokości ma kolumna Zygmunta w Warszawie?", "answer": 22, "unit": "m"},
-  {"id": "o037", "question": "W którym roku ruszyło warszawskie metro?", "answer": 1995, "unit": "rok"},
-  {"id": "o038", "question": "W którym roku otwarto pierwszego McDonalda w Polsce?", "answer": 1992, "unit": "rok"},
-  {"id": "o039", "question": "W którym roku urodził się Mikołaj Kopernik?", "answer": 1473, "unit": "rok"},
-  {"id": "o040", "question": "Ile lat miał Fryderyk Chopin w chwili śmierci?", "answer": 39, "unit": "lat"},
-  {"id": "o041", "question": "Ile lat miał Mozart w chwili śmierci?", "answer": 35, "unit": "lat"},
-  {"id": "o042", "question": "W którym roku Maria Skłodowska-Curie dostała pierwszego Nobla?", "answer": 1903, "unit": "rok"},
-  {"id": "o043", "question": "Ile pełnych lat trwał pontyfikat Jana Pawła II?", "answer": 26, "unit": "lat"},
-  {"id": "o044", "question": "Ile pełnych lat panowała królowa Elżbieta II?", "answer": 70, "unit": "lat"},
-  {"id": "o045", "question": "Ile metrów wysokości ma wieża Eiffla razem z antenami?", "answer": 330, "unit": "m"},
-  {"id": "o046", "question": "W którym roku otwarto wieżę Eiffla?", "answer": 1889, "unit": "rok"},
-  {"id": "o047", "question": "Ile metrów wysokości ma Burdż Chalifa w Dubaju?", "answer": 828, "unit": "m"},
-  {"id": "o048", "question": "Ile metrów wysokości ma Mount Everest?", "answer": 8849, "unit": "m"},
-  {"id": "o049", "question": "Ile metrów wysokości ma Kilimandżaro?", "answer": 5895, "unit": "m"},
-  {"id": "o050", "question": "Ile metrów wysokości ma Statua Wolności razem z cokołem?", "answer": 93, "unit": "m"},
-  {"id": "o051", "question": "Ile metrów wysokości ma londyńska wieża z Big Benem?", "answer": 96, "unit": "m"},
-  {"id": "o052", "question": "Ile metrów długości ma most Golden Gate?", "answer": 2737, "unit": "m"},
-  {"id": "o053", "question": "W którym roku otwarto most Golden Gate?", "answer": 1937, "unit": "rok"},
-  {"id": "o054", "question": "Ile kilometrów ma tunel pod kanałem La Manche?", "answer": 50, "unit": "km"},
-  {"id": "o055", "question": "Ile kilometrów ma Wielki Mur Chiński ze wszystkimi odnogami?", "answer": 21196, "unit": "km"},
-  {"id": "o056", "question": "W którym roku zaczęto budować bazylikę Sagrada Família?", "answer": 1882, "unit": "rok"},
-  {"id": "o057", "question": "Ile metrów wysokości ma wodospad Salto Angel?", "answer": 979, "unit": "m"},
-  {"id": "o058", "question": "Ile metrów głębokości ma Bajkał?", "answer": 1642, "unit": "m"},
-  {"id": "o059", "question": "Ile metrów głębokości ma jezioro Loch Ness?", "answer": 230, "unit": "m"},
-  {"id": "o060", "question": "Ile państw należy do ONZ?", "answer": 193, "unit": "państw"},
-  {"id": "o061", "question": "Ile państw afrykańskich należy do ONZ?", "answer": 54, "unit": "państw"},
-  {"id": "o062", "question": "Ile stref czasowych ma Rosja?", "answer": 11, "unit": "stref"},
-  {"id": "o063", "question": "Ile wysp mają Filipiny?", "answer": 7641, "unit": "wysp"},
-  {"id": "o064", "question": "Ile hektarów ma Watykan?", "answer": 44, "unit": "ha"},
-  {"id": "o065", "question": "Ile kilometrów kwadratowych ma San Marino?", "answer": 61, "unit": "km²"},
-  {"id": "o066", "question": "Ile kilometrów ma równik?", "answer": 40075, "unit": "km"},
-  {"id": "o067", "question": "Ile kilometrów dzieli średnio Ziemię i Księżyc?", "answer": 384400, "unit": "km"},
-  {"id": "o068", "question": "Ile kilometrów na sekundę pokonuje światło w próżni?", "answer": 299792, "unit": "km/s"},
-  {"id": "o069", "question": "Ile metrów na sekundę pokonuje dźwięk w powietrzu o temperaturze 20°C?", "answer": 343, "unit": "m/s"},
-  {"id": "o070", "question": "Ile sekund leci światło ze Słońca na Ziemię?", "answer": 499, "unit": "s"},
-  {"id": "o071", "question": "Ile ziemskich dni trwa rok na Merkurym?", "answer": 88, "unit": "dni"},
-  {"id": "o072", "question": "Ile razy na dobę stacja kosmiczna ISS okrąża Ziemię?", "answer": 16, "unit": "razy"},
-  {"id": "o073", "question": "Ile minut trwał lot Jurija Gagarina w kosmos?", "answer": 108, "unit": "min"},
-  {"id": "o074", "question": "Ile sekund trwał pierwszy lot braci Wright?", "answer": 12, "unit": "s"},
-  {"id": "o075", "question": "Ile kości ma dorosły człowiek?", "answer": 206, "unit": "kości"},
-  {"id": "o076", "question": "Ile kości ma jedna ludzka dłoń z nadgarstkiem?", "answer": 27, "unit": "kości"},
-  {"id": "o077", "question": "Ile zębów mlecznych ma dziecko?", "answer": 20, "unit": "zębów"},
-  {"id": "o078", "question": "Ile chromosomów ma ludzka komórka?", "answer": 46, "unit": "chromosomów"},
-  {"id": "o079", "question": "Ile razy na dobę uderza mniej więcej ludzkie serce?", "answer": 100000, "unit": "razy"},
-  {"id": "o080", "question": "Ile zębów ma dorosły pies?", "answer": 42, "unit": "zęby"},
-  {"id": "o081", "question": "Ile zębów ma dorosły kot?", "answer": 30, "unit": "zębów"},
-  {"id": "o082", "question": "Ile kręgów szyjnych ma żyrafa?", "answer": 7, "unit": "kręgów"},
-  {"id": "o083", "question": "Ile oczu ma pszczoła?", "answer": 5, "unit": "oczu"},
-  {"id": "o084", "question": "Ile miesięcy trwa ciąża słonia?", "answer": 22, "unit": "miesiące"},
-  {"id": "o085", "question": "Ile dni trwa ciąża królika?", "answer": 31, "unit": "dni"},
-  {"id": "o086", "question": "Ile metrów ma maraton?", "answer": 42195, "unit": "m"},
-  {"id": "o087", "question": "Ile centymetrów szerokości ma bramka do piłki nożnej?", "answer": 732, "unit": "cm"},
-  {"id": "o088", "question": "Na jakiej wysokości wisi obręcz kosza do koszykówki?", "answer": 305, "unit": "cm"},
-  {"id": "o089", "question": "Ile centymetrów długości ma stół do ping-ponga?", "answer": 274, "unit": "cm"},
-  {"id": "o090", "question": "Ile centymetrów długości ma kort tenisowy?", "answer": 2377, "unit": "cm"},
-  {"id": "o091", "question": "Ile punktów można najwięcej zdobyć w kręgle w jednej grze?", "answer": 300, "unit": "punktów"},
-  {"id": "o092", "question": "Ile punktów daje maksymalny brejk w snookerze, bez fauli rywala?", "answer": 147, "unit": "punktów"},
-  {"id": "o093", "question": "Ile konkursów Pucharu Świata w skokach wygrał Adam Małysz?", "answer": 39, "unit": "konkursów"},
-  {"id": "o094", "question": "Ile goli strzelił Lewandowski w Bundeslidze w rekordowym sezonie 2020/21?", "answer": 41, "unit": "goli"},
-  {"id": "o095", "question": "W ile minut Lewandowski strzelił pięć goli Wolfsburgowi?", "answer": 9, "unit": "min"},
-  {"id": "o096", "question": "W którym roku odbyły się pierwsze nowożytne igrzyska w Atenach?", "answer": 1896, "unit": "rok"},
-  {"id": "o097", "question": "W którym roku odbył się pierwszy mundial w piłce nożnej?", "answer": 1930, "unit": "rok"},
-  {"id": "o098", "question": "Ile kamieni ma klasyczny zestaw domina?", "answer": 28, "unit": "kamieni"},
-  {"id": "o099", "question": "Ile płytek ma polska wersja Scrabble?", "answer": 100, "unit": "płytek"},
-  {"id": "o100", "question": "Ile pól ma plansza Monopoly?", "answer": 40, "unit": "pól"},
-  {"id": "o101", "question": "Ile kolorowych naklejek ma kostka Rubika 3×3×3?", "answer": 54, "unit": "naklejki"},
-  {"id": "o102", "question": "Ile oczek ma razem zwykła kostka do gry?", "answer": 21, "unit": "oczek"},
-  {"id": "o103", "question": "Na ile sposobów można skreślić szóstkę w Lotto?", "answer": 13983816, "unit": "sposobów"},
-  {"id": "o104", "question": "Ile klawiszy ma fortepian?", "answer": 88, "unit": "klawiszy"},
-  {"id": "o105", "question": "Ile strun ma harfa koncertowa?", "answer": 47, "unit": "strun"},
-  {"id": "o106", "question": "Ile godzin ma tydzień?", "answer": 168, "unit": "godzin"},
-  {"id": "o107", "question": "Ile minut ma doba?", "answer": 1440, "unit": "min"},
-  {"id": "o108", "question": "Ile sekund ma doba?", "answer": 86400, "unit": "s"},
-  {"id": "o109", "question": "Ile sekund ma zwykły rok, 365 dni?", "answer": 31536000, "unit": "s"},
-  {"id": "o110", "question": "Ile wynosi suma wszystkich liczb od 1 do 100?", "answer": 5050, "unit": ""},
-  {"id": "o111", "question": "Ile pełnych dni mieści się w miliardzie sekund?", "answer": 11574, "unit": "dni"},
-  {"id": "o112", "question": "Ile pełnych lat mieści się w milionie godzin?", "answer": 114, "unit": "lat"},
-  {"id": "o113", "question": "W którym roku pokazano pierwszego iPhone’a?", "answer": 2007, "unit": "rok"},
-  {"id": "o114", "question": "W którym roku powstał Facebook?", "answer": 2004, "unit": "rok"},
-  {"id": "o115", "question": "W którym roku powstał YouTube?", "answer": 2005, "unit": "rok"},
-  {"id": "o116", "question": "W którym roku założono firmę Google?", "answer": 1998, "unit": "rok"},
-  {"id": "o117", "question": "W którym roku powstała Wikipedia?", "answer": 2001, "unit": "rok"},
-  {"id": "o118", "question": "W którym roku powstało Allegro?", "answer": 1999, "unit": "rok"},
-  {"id": "o119", "question": "W którym roku wystartowała Nasza Klasa?", "answer": 2006, "unit": "rok"},
-  {"id": "o120", "question": "W którym roku wystartowało Gadu-Gadu?", "answer": 2000, "unit": "rok"},
-  {"id": "o121", "question": "W którym roku wysłano pierwszego SMS-a?", "answer": 1992, "unit": "rok"},
-  {"id": "o122", "question": "Ile gramów waży Nokia 3310?", "answer": 133, "unit": "g"},
-  {"id": "o123", "question": "Ile znaków mieści jeden SMS bez polskich liter?", "answer": 160, "unit": "znaków"},
-  {"id": "o124", "question": "Ile kilobajtów mieści dyskietka 3,5 cala?", "answer": 1440, "unit": "KB"},
-  {"id": "o125", "question": "W którym roku powstał „Pac-Man”?", "answer": 1980, "unit": "rok"},
-  {"id": "o126", "question": "W którym roku do sklepów trafił pierwszy Game Boy?", "answer": 1989, "unit": "rok"},
-  {"id": "o127", "question": "W którym roku zatonął „Titanic”?", "answer": 1912, "unit": "rok"},
-  {"id": "o128", "question": "Ile osób zginęło, w zaokrągleniu do setek, na „Titanicu”?", "answer": 1500, "unit": "osób"},
-  {"id": "o129", "question": "Ile lat trwała wojna stuletnia?", "answer": 116, "unit": "lat"},
-  {"id": "o130", "question": "Ile minut trwała najkrótsza wojna w historii, brytyjsko-zanzibarska?", "answer": 38, "unit": "min"},
-  {"id": "o131", "question": "W którym roku zaczęto budować mur berliński?", "answer": 1961, "unit": "rok"},
-  {"id": "o132", "question": "W którym roku do sklepów trafiła lalka Barbie?", "answer": 1959, "unit": "rok"},
-  {"id": "o133", "question": "W którym roku opatentowano klocek LEGO w dzisiejszym kształcie?", "answer": 1958, "unit": "rok"},
-  {"id": "o134", "question": "W którym roku powstała Coca-Cola?", "answer": 1886, "unit": "rok"},
-  {"id": "o135", "question": "W którym roku otwarto pierwszy Disneyland?", "answer": 1955, "unit": "rok"},
-  {"id": "o136", "question": "Ile centymetrów wysokości ma „Mona Lisa”?", "answer": 77, "unit": "cm"},
-  {"id": "o137", "question": "Ile gramów waży litr mleka?", "answer": 1030, "unit": "g"}
+  {
+    "id": "o001",
+    "question": "Ile metrów wysokości ma Pałac Kultury i Nauki razem z iglicą?",
+    "answer": 237,
+    "unit": "m"
+  },
+  {
+    "id": "o002",
+    "question": "W którym roku otwarto Pałac Kultury i Nauki?",
+    "answer": 1955,
+    "unit": "rok"
+  },
+  {
+    "id": "o003",
+    "question": "Ile metrów wysokości ma Śnieżka?",
+    "answer": 1603,
+    "unit": "m"
+  },
+  {
+    "id": "o004",
+    "question": "Ile powiatów ma Polska, licząc miasta na prawach powiatu?",
+    "answer": 380,
+    "unit": "powiatów"
+  },
+  {
+    "id": "o005",
+    "question": "W którym roku z taśmy zjechał pierwszy polski maluch?",
+    "answer": 1973,
+    "unit": "rok"
+  },
+  {
+    "id": "o006",
+    "question": "W którym roku wyprodukowano ostatniego malucha?",
+    "answer": 2000,
+    "unit": "rok"
+  },
+  {
+    "id": "o007",
+    "question": "W którym roku w PRL wprowadzono kartki na cukier?",
+    "answer": 1976,
+    "unit": "rok"
+  },
+  {
+    "id": "o008",
+    "question": "Ile starych złotych trzeba było oddać za jedną nową złotówkę w 1995 roku?",
+    "answer": 10000,
+    "unit": "starych zł"
+  },
+  {
+    "id": "o009",
+    "question": "W którym roku Polska weszła do NATO?",
+    "answer": 1999,
+    "unit": "rok"
+  },
+  {
+    "id": "o010",
+    "question": "W którym roku nadano pierwszy „Teleranek”?",
+    "answer": 1972,
+    "unit": "rok"
+  },
+  {
+    "id": "o011",
+    "question": "W którym roku wystartował serial „Klan”?",
+    "answer": 1997,
+    "unit": "rok"
+  },
+  {
+    "id": "o012",
+    "question": "W którym roku wystartował serial „M jak miłość”?",
+    "answer": 2000,
+    "unit": "rok"
+  },
+  {
+    "id": "o013",
+    "question": "W którym roku nadano pierwszy odcinek „Familiady”?",
+    "answer": 1994,
+    "unit": "rok"
+  },
+  {
+    "id": "o014",
+    "question": "W którym roku do kin wszedł „Miś” Barei?",
+    "answer": 1981,
+    "unit": "rok"
+  },
+  {
+    "id": "o015",
+    "question": "W którym roku do kin weszła „Seksmisja”?",
+    "answer": 1984,
+    "unit": "rok"
+  },
+  {
+    "id": "o016",
+    "question": "W którym roku do kin weszli „Sami swoi”?",
+    "answer": 1967,
+    "unit": "rok"
+  },
+  {
+    "id": "o017",
+    "question": "W którym roku do kin wszedł „Kevin sam w domu”?",
+    "answer": 1990,
+    "unit": "rok"
+  },
+  {
+    "id": "o018",
+    "question": "W którym roku do kin wszedł pierwszy „Shrek”?",
+    "answer": 2001,
+    "unit": "rok"
+  },
+  {
+    "id": "o019",
+    "question": "W którym roku do kin wszedł „Król Lew” Disneya?",
+    "answer": 1994,
+    "unit": "rok"
+  },
+  {
+    "id": "o020",
+    "question": "W którym roku do kin weszły pierwsze „Gwiezdne wojny”?",
+    "answer": 1977,
+    "unit": "rok"
+  },
+  {
+    "id": "o021",
+    "question": "W którym roku do kin wszedł „E.T.”?",
+    "answer": 1982,
+    "unit": "rok"
+  },
+  {
+    "id": "o022",
+    "question": "W którym roku do kin wszedł pierwszy „Avatar”?",
+    "answer": 2009,
+    "unit": "rok"
+  },
+  {
+    "id": "o023",
+    "question": "W którym roku do kin wszedł pierwszy film o Jamesie Bondzie?",
+    "answer": 1962,
+    "unit": "rok"
+  },
+  {
+    "id": "o024",
+    "question": "W którym roku wystartowali „Simpsonowie” jako osobny serial?",
+    "answer": 1989,
+    "unit": "rok"
+  },
+  {
+    "id": "o025",
+    "question": "Ile odcinków ma serial „Przyjaciele”?",
+    "answer": 236,
+    "unit": "odcinków"
+  },
+  {
+    "id": "o026",
+    "question": "Ile odcinków ma serial „Gra o tron”?",
+    "answer": 73,
+    "unit": "odcinki"
+  },
+  {
+    "id": "o027",
+    "question": "Ile odcinków mają „Czterej pancerni i pies”?",
+    "answer": 21,
+    "unit": "odcinków"
+  },
+  {
+    "id": "o028",
+    "question": "Ile odcinków ma „Stawka większa niż życie”?",
+    "answer": 18,
+    "unit": "odcinków"
+  },
+  {
+    "id": "o029",
+    "question": "Ile odcinków ma serial „Janosik” z Markiem Perepeczką?",
+    "answer": 13,
+    "unit": "odcinków"
+  },
+  {
+    "id": "o030",
+    "question": "Ile odcinków ma serial „Alternatywy 4”?",
+    "answer": 9,
+    "unit": "odcinków"
+  },
+  {
+    "id": "o031",
+    "question": "Ile odcinków mają „Zmiennicy”?",
+    "answer": 15,
+    "unit": "odcinków"
+  },
+  {
+    "id": "o032",
+    "question": "Ile Oscarów zdobył „Titanic”?",
+    "answer": 11,
+    "unit": "Oscarów"
+  },
+  {
+    "id": "o033",
+    "question": "Ile pełnych metrów ma molo w Sopocie?",
+    "answer": 511,
+    "unit": "m"
+  },
+  {
+    "id": "o034",
+    "question": "Ile kilometrów długości ma Półwysep Helski?",
+    "answer": 35,
+    "unit": "km"
+  },
+  {
+    "id": "o035",
+    "question": "Ile kilometrów kwadratowych ma jezioro Śniardwy?",
+    "answer": 113,
+    "unit": "km²"
+  },
+  {
+    "id": "o036",
+    "question": "Ile metrów wysokości ma kolumna Zygmunta w Warszawie?",
+    "answer": 22,
+    "unit": "m"
+  },
+  {
+    "id": "o037",
+    "question": "W którym roku ruszyło warszawskie metro?",
+    "answer": 1995,
+    "unit": "rok"
+  },
+  {
+    "id": "o038",
+    "question": "W którym roku otwarto pierwszego McDonalda w Polsce?",
+    "answer": 1992,
+    "unit": "rok"
+  },
+  {
+    "id": "o039",
+    "question": "W którym roku urodził się Mikołaj Kopernik?",
+    "answer": 1473,
+    "unit": "rok"
+  },
+  {
+    "id": "o040",
+    "question": "Ile lat miał Fryderyk Chopin w chwili śmierci?",
+    "answer": 39,
+    "unit": "lat"
+  },
+  {
+    "id": "o041",
+    "question": "Ile lat miał Mozart w chwili śmierci?",
+    "answer": 35,
+    "unit": "lat"
+  },
+  {
+    "id": "o042",
+    "question": "W którym roku Maria Skłodowska-Curie dostała pierwszego Nobla?",
+    "answer": 1903,
+    "unit": "rok"
+  },
+  {
+    "id": "o043",
+    "question": "Ile pełnych lat trwał pontyfikat Jana Pawła II?",
+    "answer": 26,
+    "unit": "lat"
+  },
+  {
+    "id": "o044",
+    "question": "Ile pełnych lat panowała królowa Elżbieta II?",
+    "answer": 70,
+    "unit": "lat"
+  },
+  {
+    "id": "o045",
+    "question": "Ile metrów wysokości ma wieża Eiffla razem z antenami?",
+    "answer": 330,
+    "unit": "m"
+  },
+  {
+    "id": "o046",
+    "question": "W którym roku otwarto wieżę Eiffla?",
+    "answer": 1889,
+    "unit": "rok"
+  },
+  {
+    "id": "o047",
+    "question": "Ile metrów wysokości ma Burdż Chalifa w Dubaju?",
+    "answer": 828,
+    "unit": "m"
+  },
+  {
+    "id": "o048",
+    "question": "Ile metrów wysokości ma Mount Everest?",
+    "answer": 8849,
+    "unit": "m"
+  },
+  {
+    "id": "o049",
+    "question": "Ile metrów wysokości ma Kilimandżaro?",
+    "answer": 5895,
+    "unit": "m"
+  },
+  {
+    "id": "o050",
+    "question": "Ile metrów wysokości ma Statua Wolności razem z cokołem?",
+    "answer": 93,
+    "unit": "m"
+  },
+  {
+    "id": "o051",
+    "question": "Ile metrów wysokości ma londyńska wieża z Big Benem?",
+    "answer": 96,
+    "unit": "m"
+  },
+  {
+    "id": "o052",
+    "question": "Ile metrów długości ma most Golden Gate?",
+    "answer": 2737,
+    "unit": "m"
+  },
+  {
+    "id": "o053",
+    "question": "W którym roku otwarto most Golden Gate?",
+    "answer": 1937,
+    "unit": "rok"
+  },
+  {
+    "id": "o054",
+    "question": "Ile kilometrów ma tunel pod kanałem La Manche?",
+    "answer": 50,
+    "unit": "km"
+  },
+  {
+    "id": "o055",
+    "question": "Ile kilometrów ma Wielki Mur Chiński ze wszystkimi odnogami?",
+    "answer": 21196,
+    "unit": "km"
+  },
+  {
+    "id": "o056",
+    "question": "W którym roku zaczęto budować bazylikę Sagrada Família?",
+    "answer": 1882,
+    "unit": "rok"
+  },
+  {
+    "id": "o057",
+    "question": "Ile metrów wysokości ma wodospad Salto Angel?",
+    "answer": 979,
+    "unit": "m"
+  },
+  {
+    "id": "o058",
+    "question": "Ile metrów głębokości ma Bajkał?",
+    "answer": 1642,
+    "unit": "m"
+  },
+  {
+    "id": "o059",
+    "question": "Ile metrów głębokości ma jezioro Loch Ness?",
+    "answer": 230,
+    "unit": "m"
+  },
+  {
+    "id": "o060",
+    "question": "Ile państw należy do ONZ?",
+    "answer": 193,
+    "unit": "państw"
+  },
+  {
+    "id": "o061",
+    "question": "Ile państw afrykańskich należy do ONZ?",
+    "answer": 54,
+    "unit": "państw"
+  },
+  {
+    "id": "o062",
+    "question": "Ile stref czasowych ma Rosja?",
+    "answer": 11,
+    "unit": "stref"
+  },
+  {
+    "id": "o063",
+    "question": "Ile wysp mają Filipiny?",
+    "answer": 7641,
+    "unit": "wysp"
+  },
+  {
+    "id": "o064",
+    "question": "Ile hektarów ma Watykan?",
+    "answer": 44,
+    "unit": "ha"
+  },
+  {
+    "id": "o065",
+    "question": "Ile kilometrów kwadratowych ma San Marino?",
+    "answer": 61,
+    "unit": "km²"
+  },
+  {
+    "id": "o066",
+    "question": "Ile kilometrów ma równik?",
+    "answer": 40075,
+    "unit": "km"
+  },
+  {
+    "id": "o067",
+    "question": "Ile kilometrów dzieli średnio Ziemię i Księżyc?",
+    "answer": 384400,
+    "unit": "km"
+  },
+  {
+    "id": "o068",
+    "question": "Ile kilometrów na sekundę pokonuje światło w próżni?",
+    "answer": 299792,
+    "unit": "km/s"
+  },
+  {
+    "id": "o069",
+    "question": "Ile metrów na sekundę pokonuje dźwięk w powietrzu o temperaturze 20°C?",
+    "answer": 343,
+    "unit": "m/s"
+  },
+  {
+    "id": "o070",
+    "question": "Ile sekund leci światło ze Słońca na Ziemię?",
+    "answer": 499,
+    "unit": "s"
+  },
+  {
+    "id": "o071",
+    "question": "Ile ziemskich dni trwa rok na Merkurym?",
+    "answer": 88,
+    "unit": "dni"
+  },
+  {
+    "id": "o072",
+    "question": "Ile razy na dobę stacja kosmiczna ISS okrąża Ziemię?",
+    "answer": 16,
+    "unit": "razy"
+  },
+  {
+    "id": "o073",
+    "question": "Ile minut trwał lot Jurija Gagarina w kosmos?",
+    "answer": 108,
+    "unit": "min"
+  },
+  {
+    "id": "o074",
+    "question": "Ile sekund trwał pierwszy lot braci Wright?",
+    "answer": 12,
+    "unit": "s"
+  },
+  {
+    "id": "o075",
+    "question": "Ile kości ma dorosły człowiek?",
+    "answer": 206,
+    "unit": "kości"
+  },
+  {
+    "id": "o076",
+    "question": "Ile kości ma jedna ludzka dłoń z nadgarstkiem?",
+    "answer": 27,
+    "unit": "kości"
+  },
+  {
+    "id": "o077",
+    "question": "Ile zębów mlecznych ma dziecko?",
+    "answer": 20,
+    "unit": "zębów"
+  },
+  {
+    "id": "o078",
+    "question": "Ile chromosomów ma ludzka komórka?",
+    "answer": 46,
+    "unit": "chromosomów"
+  },
+  {
+    "id": "o079",
+    "question": "Ile razy na dobę uderza mniej więcej ludzkie serce?",
+    "answer": 100000,
+    "unit": "razy"
+  },
+  {
+    "id": "o080",
+    "question": "Ile zębów ma dorosły pies?",
+    "answer": 42,
+    "unit": "zęby"
+  },
+  {
+    "id": "o081",
+    "question": "Ile zębów ma dorosły kot?",
+    "answer": 30,
+    "unit": "zębów"
+  },
+  {
+    "id": "o082",
+    "question": "Ile kręgów szyjnych ma żyrafa?",
+    "answer": 7,
+    "unit": "kręgów"
+  },
+  {
+    "id": "o083",
+    "question": "Ile oczu ma pszczoła?",
+    "answer": 5,
+    "unit": "oczu"
+  },
+  {
+    "id": "o084",
+    "question": "Ile miesięcy trwa ciąża słonia?",
+    "answer": 22,
+    "unit": "miesiące"
+  },
+  {
+    "id": "o085",
+    "question": "Ile dni trwa ciąża królika?",
+    "answer": 31,
+    "unit": "dni"
+  },
+  {
+    "id": "o086",
+    "question": "Ile metrów ma maraton?",
+    "answer": 42195,
+    "unit": "m"
+  },
+  {
+    "id": "o087",
+    "question": "Ile centymetrów szerokości ma bramka do piłki nożnej?",
+    "answer": 732,
+    "unit": "cm"
+  },
+  {
+    "id": "o088",
+    "question": "Na jakiej wysokości wisi obręcz kosza do koszykówki?",
+    "answer": 305,
+    "unit": "cm"
+  },
+  {
+    "id": "o089",
+    "question": "Ile centymetrów długości ma stół do ping-ponga?",
+    "answer": 274,
+    "unit": "cm"
+  },
+  {
+    "id": "o090",
+    "question": "Ile centymetrów długości ma kort tenisowy?",
+    "answer": 2377,
+    "unit": "cm"
+  },
+  {
+    "id": "o091",
+    "question": "Ile punktów można najwięcej zdobyć w kręgle w jednej grze?",
+    "answer": 300,
+    "unit": "punktów"
+  },
+  {
+    "id": "o092",
+    "question": "Ile punktów daje maksymalny brejk w snookerze, bez fauli rywala?",
+    "answer": 147,
+    "unit": "punktów"
+  },
+  {
+    "id": "o093",
+    "question": "Ile konkursów Pucharu Świata w skokach wygrał Adam Małysz?",
+    "answer": 39,
+    "unit": "konkursów"
+  },
+  {
+    "id": "o094",
+    "question": "Ile goli strzelił Lewandowski w Bundeslidze w rekordowym sezonie 2020/21?",
+    "answer": 41,
+    "unit": "goli"
+  },
+  {
+    "id": "o095",
+    "question": "W ile minut Lewandowski strzelił pięć goli Wolfsburgowi?",
+    "answer": 9,
+    "unit": "min"
+  },
+  {
+    "id": "o096",
+    "question": "W którym roku odbyły się pierwsze nowożytne igrzyska w Atenach?",
+    "answer": 1896,
+    "unit": "rok"
+  },
+  {
+    "id": "o097",
+    "question": "W którym roku odbył się pierwszy mundial w piłce nożnej?",
+    "answer": 1930,
+    "unit": "rok"
+  },
+  {
+    "id": "o098",
+    "question": "Ile kamieni ma klasyczny zestaw domina?",
+    "answer": 28,
+    "unit": "kamieni"
+  },
+  {
+    "id": "o099",
+    "question": "Ile płytek ma polska wersja Scrabble?",
+    "answer": 100,
+    "unit": "płytek"
+  },
+  {
+    "id": "o100",
+    "question": "Ile pól ma plansza Monopoly?",
+    "answer": 40,
+    "unit": "pól"
+  },
+  {
+    "id": "o101",
+    "question": "Ile kolorowych naklejek ma kostka Rubika 3×3×3?",
+    "answer": 54,
+    "unit": "naklejki"
+  },
+  {
+    "id": "o102",
+    "question": "Ile oczek ma razem zwykła kostka do gry?",
+    "answer": 21,
+    "unit": "oczek"
+  },
+  {
+    "id": "o103",
+    "question": "Na ile sposobów można skreślić szóstkę w Lotto?",
+    "answer": 13983816,
+    "unit": "sposobów"
+  },
+  {
+    "id": "o104",
+    "question": "Ile klawiszy ma fortepian?",
+    "answer": 88,
+    "unit": "klawiszy"
+  },
+  {
+    "id": "o105",
+    "question": "Ile strun ma harfa koncertowa?",
+    "answer": 47,
+    "unit": "strun"
+  },
+  {
+    "id": "o106",
+    "question": "Ile godzin ma tydzień?",
+    "answer": 168,
+    "unit": "godzin"
+  },
+  {
+    "id": "o107",
+    "question": "Ile minut ma doba?",
+    "answer": 1440,
+    "unit": "min"
+  },
+  {
+    "id": "o108",
+    "question": "Ile sekund ma doba?",
+    "answer": 86400,
+    "unit": "s"
+  },
+  {
+    "id": "o109",
+    "question": "Ile sekund ma zwykły rok, 365 dni?",
+    "answer": 31536000,
+    "unit": "s"
+  },
+  {
+    "id": "o110",
+    "question": "Ile wynosi suma wszystkich liczb od 1 do 100?",
+    "answer": 5050,
+    "unit": ""
+  },
+  {
+    "id": "o111",
+    "question": "Ile pełnych dni mieści się w miliardzie sekund?",
+    "answer": 11574,
+    "unit": "dni"
+  },
+  {
+    "id": "o112",
+    "question": "Ile pełnych lat mieści się w milionie godzin?",
+    "answer": 114,
+    "unit": "lat"
+  },
+  {
+    "id": "o113",
+    "question": "W którym roku pokazano pierwszego iPhone’a?",
+    "answer": 2007,
+    "unit": "rok"
+  },
+  {
+    "id": "o114",
+    "question": "W którym roku powstał Facebook?",
+    "answer": 2004,
+    "unit": "rok"
+  },
+  {
+    "id": "o115",
+    "question": "W którym roku powstał YouTube?",
+    "answer": 2005,
+    "unit": "rok"
+  },
+  {
+    "id": "o116",
+    "question": "W którym roku założono firmę Google?",
+    "answer": 1998,
+    "unit": "rok"
+  },
+  {
+    "id": "o117",
+    "question": "W którym roku powstała Wikipedia?",
+    "answer": 2001,
+    "unit": "rok"
+  },
+  {
+    "id": "o118",
+    "question": "W którym roku powstało Allegro?",
+    "answer": 1999,
+    "unit": "rok"
+  },
+  {
+    "id": "o119",
+    "question": "W którym roku wystartowała Nasza Klasa?",
+    "answer": 2006,
+    "unit": "rok"
+  },
+  {
+    "id": "o120",
+    "question": "W którym roku wystartowało Gadu-Gadu?",
+    "answer": 2000,
+    "unit": "rok"
+  },
+  {
+    "id": "o121",
+    "question": "W którym roku wysłano pierwszego SMS-a?",
+    "answer": 1992,
+    "unit": "rok"
+  },
+  {
+    "id": "o122",
+    "question": "Ile gramów waży Nokia 3310?",
+    "answer": 133,
+    "unit": "g"
+  },
+  {
+    "id": "o123",
+    "question": "Ile znaków mieści jeden SMS bez polskich liter?",
+    "answer": 160,
+    "unit": "znaków"
+  },
+  {
+    "id": "o124",
+    "question": "Ile kilobajtów mieści dyskietka 3,5 cala?",
+    "answer": 1440,
+    "unit": "KB"
+  },
+  {
+    "id": "o125",
+    "question": "W którym roku powstał „Pac-Man”?",
+    "answer": 1980,
+    "unit": "rok"
+  },
+  {
+    "id": "o126",
+    "question": "W którym roku do sklepów trafił pierwszy Game Boy?",
+    "answer": 1989,
+    "unit": "rok"
+  },
+  {
+    "id": "o127",
+    "question": "W którym roku zatonął „Titanic”?",
+    "answer": 1912,
+    "unit": "rok"
+  },
+  {
+    "id": "o128",
+    "question": "Ile osób zginęło, w zaokrągleniu do setek, na „Titanicu”?",
+    "answer": 1500,
+    "unit": "osób"
+  },
+  {
+    "id": "o129",
+    "question": "Ile lat trwała wojna stuletnia?",
+    "answer": 116,
+    "unit": "lat"
+  },
+  {
+    "id": "o130",
+    "question": "Ile minut trwała najkrótsza wojna w historii, brytyjsko-zanzibarska?",
+    "answer": 38,
+    "unit": "min"
+  },
+  {
+    "id": "o131",
+    "question": "W którym roku zaczęto budować mur berliński?",
+    "answer": 1961,
+    "unit": "rok"
+  },
+  {
+    "id": "o132",
+    "question": "W którym roku do sklepów trafiła lalka Barbie?",
+    "answer": 1959,
+    "unit": "rok"
+  },
+  {
+    "id": "o133",
+    "question": "W którym roku opatentowano klocek LEGO w dzisiejszym kształcie?",
+    "answer": 1958,
+    "unit": "rok"
+  },
+  {
+    "id": "o134",
+    "question": "W którym roku powstała Coca-Cola?",
+    "answer": 1886,
+    "unit": "rok"
+  },
+  {
+    "id": "o135",
+    "question": "W którym roku otwarto pierwszy Disneyland?",
+    "answer": 1955,
+    "unit": "rok"
+  },
+  {
+    "id": "o136",
+    "question": "Ile centymetrów wysokości ma „Mona Lisa”?",
+    "answer": 77,
+    "unit": "cm"
+  },
+  {
+    "id": "o137",
+    "question": "Ile gramów waży litr mleka?",
+    "answer": 1030,
+    "unit": "g"
+  },
+  {
+    "id": "o138",
+    "question": "W którym roku odbyła się bitwa pod Grunwaldem?",
+    "answer": 1410,
+    "unit": "rok"
+  },
+  {
+    "id": "o139",
+    "question": "W którym roku Kolumb dopłynął do Ameryki?",
+    "answer": 1492,
+    "unit": "rok"
+  },
+  {
+    "id": "o140",
+    "question": "W którym roku uchwalono Konstytucję 3 maja?",
+    "answer": 1791,
+    "unit": "rok"
+  },
+  {
+    "id": "o141",
+    "question": "W którym roku wybuchło powstanie warszawskie?",
+    "answer": 1944,
+    "unit": "rok"
+  },
+  {
+    "id": "o142",
+    "question": "W którym roku Polska weszła do Unii Europejskiej?",
+    "answer": 2004,
+    "unit": "rok"
+  },
+  {
+    "id": "o143",
+    "question": "W którym roku człowiek stanął na Księżycu?",
+    "answer": 1969,
+    "unit": "rok"
+  },
+  {
+    "id": "o144",
+    "question": "W którym roku upadł mur berliński?",
+    "answer": 1989,
+    "unit": "rok"
+  },
+  {
+    "id": "o145",
+    "question": "W którym roku Karol Wojtyła został papieżem?",
+    "answer": 1978,
+    "unit": "rok"
+  },
+  {
+    "id": "o146",
+    "question": "W którym roku wprowadzono w Polsce stan wojenny?",
+    "answer": 1981,
+    "unit": "rok"
+  },
+  {
+    "id": "o147",
+    "question": "W którym roku Polska współorganizowała piłkarskie Euro?",
+    "answer": 2012,
+    "unit": "rok"
+  },
+  {
+    "id": "o148",
+    "question": "W którym roku Adam Małysz wygrał pierwszy konkurs Pucharu Świata?",
+    "answer": 1996,
+    "unit": "rok"
+  },
+  {
+    "id": "o149",
+    "question": "W którym roku odbył się chrzest Polski?",
+    "answer": 966,
+    "unit": "rok"
+  },
+  {
+    "id": "o150",
+    "question": "W którym roku założono Akademię Krakowską?",
+    "answer": 1364,
+    "unit": "rok"
+  },
+  {
+    "id": "o151",
+    "question": "W którym roku Mikołaj Kopernik wydał „O obrotach sfer niebieskich”?",
+    "answer": 1543,
+    "unit": "rok"
+  },
+  {
+    "id": "o152",
+    "question": "W którym roku Edyta Górniak zajęła 2. miejsce na Eurowizji?",
+    "answer": 1994,
+    "unit": "rok"
+  },
+  {
+    "id": "o153",
+    "question": "W którym roku zmarł Elvis Presley?",
+    "answer": 1977,
+    "unit": "rok"
+  },
+  {
+    "id": "o154",
+    "question": "W którym roku rozpadł się zespół The Beatles?",
+    "answer": 1970,
+    "unit": "rok"
+  },
+  {
+    "id": "o155",
+    "question": "W którym roku Michael Jackson wydał album „Thriller”?",
+    "answer": 1982,
+    "unit": "rok"
+  },
+  {
+    "id": "o156",
+    "question": "W którym roku do kin wszedł pierwszy film o Harrym Potterze?",
+    "answer": 2001,
+    "unit": "rok"
+  },
+  {
+    "id": "o157",
+    "question": "W którym roku ukazała się pierwsza książka o Harrym Potterze?",
+    "answer": 1997,
+    "unit": "rok"
+  },
+  {
+    "id": "o158",
+    "question": "W którym roku do kin wszedł „Titanic” Camerona?",
+    "answer": 1997,
+    "unit": "rok"
+  },
+  {
+    "id": "o159",
+    "question": "W którym roku do kin wszedł „Jurassic Park”?",
+    "answer": 1993,
+    "unit": "rok"
+  },
+  {
+    "id": "o160",
+    "question": "W którym roku do kin wszedł „Rejs” Piwowskiego?",
+    "answer": 1970,
+    "unit": "rok"
+  },
+  {
+    "id": "o161",
+    "question": "W którym roku do kin wszedł „Kiler”?",
+    "answer": 1997,
+    "unit": "rok"
+  },
+  {
+    "id": "o162",
+    "question": "W którym roku wyemitowano pierwszy odcinek „Ranczo”?",
+    "answer": 2006,
+    "unit": "rok"
+  },
+  {
+    "id": "o163",
+    "question": "W którym roku nadano pierwszy odcinek „Kiepskich”?",
+    "answer": 1999,
+    "unit": "rok"
+  },
+  {
+    "id": "o164",
+    "question": "W którym roku Polska telewizja pokazała pierwszą „Dobranockę”?",
+    "answer": 1962,
+    "unit": "rok"
+  },
+  {
+    "id": "o165",
+    "question": "W którym roku pierwszy raz zagrała Wielka Orkiestra Świątecznej Pomocy?",
+    "answer": 1993,
+    "unit": "rok"
+  },
+  {
+    "id": "o166",
+    "question": "W którym roku odbył się pierwszy Przystanek Woodstock?",
+    "answer": 1995,
+    "unit": "rok"
+  },
+  {
+    "id": "o167",
+    "question": "W którym roku wybuchła katastrofa w Czarnobylu?",
+    "answer": 1986,
+    "unit": "rok"
+  },
+  {
+    "id": "o168",
+    "question": "W którym roku zamach zniszczył wieże World Trade Center?",
+    "answer": 2001,
+    "unit": "rok"
+  },
+  {
+    "id": "o169",
+    "question": "W którym roku wprowadzono euro w gotówce?",
+    "answer": 2002,
+    "unit": "rok"
+  },
+  {
+    "id": "o170",
+    "question": "W którym roku Szwecja wygrała Eurowizję z ABBA?",
+    "answer": 1974,
+    "unit": "rok"
+  },
+  {
+    "id": "o171",
+    "question": "W którym roku wydano pierwszą grę „Wiedźmin”?",
+    "answer": 2007,
+    "unit": "rok"
+  },
+  {
+    "id": "o172",
+    "question": "W którym roku pokazano konsolę PlayStation w Japonii?",
+    "answer": 1994,
+    "unit": "rok"
+  },
+  {
+    "id": "o173",
+    "question": "W którym roku pojawił się Windows 95?",
+    "answer": 1995,
+    "unit": "rok"
+  },
+  {
+    "id": "o174",
+    "question": "W którym roku założono Apple?",
+    "answer": 1976,
+    "unit": "rok"
+  },
+  {
+    "id": "o175",
+    "question": "W którym roku założono Amazon?",
+    "answer": 1994,
+    "unit": "rok"
+  },
+  {
+    "id": "o176",
+    "question": "W którym roku wystartował Instagram?",
+    "answer": 2010,
+    "unit": "rok"
+  },
+  {
+    "id": "o177",
+    "question": "W którym roku wystartował TikTok poza Chinami?",
+    "answer": 2017,
+    "unit": "rok"
+  },
+  {
+    "id": "o178",
+    "question": "W którym roku wystartował Netflix ze streamingiem?",
+    "answer": 2007,
+    "unit": "rok"
+  },
+  {
+    "id": "o179",
+    "question": "W którym roku zmarła królowa Elżbieta II?",
+    "answer": 2022,
+    "unit": "rok"
+  },
+  {
+    "id": "o180",
+    "question": "W którym roku Iga Świątek pierwszy raz wygrała Roland Garros?",
+    "answer": 2020,
+    "unit": "rok"
+  },
+  {
+    "id": "o181",
+    "question": "W którym roku Polska zdobyła brąz mundialu w RFN?",
+    "answer": 1974,
+    "unit": "rok"
+  },
+  {
+    "id": "o182",
+    "question": "W którym roku Robert Kubica wygrał wyścig Formuły 1 w Kanadzie?",
+    "answer": 2008,
+    "unit": "rok"
+  },
+  {
+    "id": "o183",
+    "question": "W którym roku Leonardo DiCaprio dostał pierwszego Oscara?",
+    "answer": 2016,
+    "unit": "rok"
+  },
+  {
+    "id": "o184",
+    "question": "W którym roku do kin wszedł pierwszy „Matrix”?",
+    "answer": 1999,
+    "unit": "rok"
+  },
+  {
+    "id": "o185",
+    "question": "W którym roku zmarł Freddie Mercury?",
+    "answer": 1991,
+    "unit": "rok"
+  },
+  {
+    "id": "o186",
+    "question": "Ile metrów wysokości ma Giewont?",
+    "answer": 1894,
+    "unit": "m"
+  },
+  {
+    "id": "o187",
+    "question": "Ile metrów wysokości ma Rysy po polskiej stronie?",
+    "answer": 2499,
+    "unit": "m"
+  },
+  {
+    "id": "o188",
+    "question": "Ile metrów wysokości ma Kasprowy Wierch?",
+    "answer": 1987,
+    "unit": "m"
+  },
+  {
+    "id": "o189",
+    "question": "Ile metrów wysokości ma Babia Góra?",
+    "answer": 1725,
+    "unit": "m"
+  },
+  {
+    "id": "o190",
+    "question": "Ile metrów wysokości ma Mont Blanc?",
+    "answer": 4806,
+    "unit": "m"
+  },
+  {
+    "id": "o191",
+    "question": "Ile metrów wysokości ma krzyż na Giewoncie?",
+    "answer": 15,
+    "unit": "m"
+  },
+  {
+    "id": "o192",
+    "question": "Ile metrów wysokości ma Krzywa Wieża w Pizie?",
+    "answer": 56,
+    "unit": "m"
+  },
+  {
+    "id": "o193",
+    "question": "Ile metrów wysokości ma piramida Cheopsa dziś?",
+    "answer": 139,
+    "unit": "m"
+  },
+  {
+    "id": "o194",
+    "question": "Ile metrów wysokości ma pomnik Chrystusa w Rio razem z cokołem?",
+    "answer": 38,
+    "unit": "m"
+  },
+  {
+    "id": "o195",
+    "question": "Ile metrów wysokości ma pomnik Chrystusa Króla w Świebodzinie z kopcem?",
+    "answer": 52,
+    "unit": "m"
+  },
+  {
+    "id": "o196",
+    "question": "Ile metrów wysokości ma Sky Tower we Wrocławiu?",
+    "answer": 212,
+    "unit": "m"
+  },
+  {
+    "id": "o197",
+    "question": "Ile metrów wysokości ma Varso Tower w Warszawie z iglicą?",
+    "answer": 310,
+    "unit": "m"
+  },
+  {
+    "id": "o198",
+    "question": "Ile metrów długości ma Titanic?",
+    "answer": 269,
+    "unit": "m"
+  },
+  {
+    "id": "o199",
+    "question": "Ile metrów długości ma boisko na Stadionie Narodowym?",
+    "answer": 105,
+    "unit": "m"
+  },
+  {
+    "id": "o200",
+    "question": "Ile kilometrów długości ma Wisła?",
+    "answer": 1047,
+    "unit": "km"
+  },
+  {
+    "id": "o201",
+    "question": "Ile kilometrów długości ma Odra?",
+    "answer": 854,
+    "unit": "km"
+  },
+  {
+    "id": "o202",
+    "question": "Ile kilometrów długości ma Nil?",
+    "answer": 6650,
+    "unit": "km"
+  },
+  {
+    "id": "o203",
+    "question": "Ile kilometrów długości ma polskie wybrzeże Bałtyku?",
+    "answer": 770,
+    "unit": "km"
+  },
+  {
+    "id": "o204",
+    "question": "Ile kilometrów dzieli w linii prostej Warszawę i Kraków?",
+    "answer": 252,
+    "unit": "km"
+  },
+  {
+    "id": "o205",
+    "question": "Ile kilometrów dzieli w linii prostej Gdańsk i Zakopane?",
+    "answer": 570,
+    "unit": "km"
+  },
+  {
+    "id": "o206",
+    "question": "Ile kilometrów ma trasa kolei transsyberyjskiej Moskwa–Władywostok?",
+    "answer": 9289,
+    "unit": "km"
+  },
+  {
+    "id": "o207",
+    "question": "Ile kilometrów kwadratowych ma Polska?",
+    "answer": 312696,
+    "unit": "km²"
+  },
+  {
+    "id": "o208",
+    "question": "Ile milionów mieszkańców ma mniej więcej Polska?",
+    "answer": 38,
+    "unit": "mln"
+  },
+  {
+    "id": "o209",
+    "question": "Ile tysięcy mieszkańców ma mniej więcej Kraków?",
+    "answer": 800,
+    "unit": "tys."
+  },
+  {
+    "id": "o210",
+    "question": "Ile tysięcy mieszkańców ma mniej więcej Gdańsk?",
+    "answer": 486,
+    "unit": "tys."
+  },
+  {
+    "id": "o211",
+    "question": "Ile miliardów ludzi żyje mniej więcej na Ziemi?",
+    "answer": 8,
+    "unit": "mld"
+  },
+  {
+    "id": "o212",
+    "question": "Ile gmin ma Polska?",
+    "answer": 2477,
+    "unit": "gmin"
+  },
+  {
+    "id": "o213",
+    "question": "Ile państw należy do Unii Europejskiej?",
+    "answer": 27,
+    "unit": "państw"
+  },
+  {
+    "id": "o214",
+    "question": "Ile gwiazdek jest na fladze Unii Europejskiej?",
+    "answer": 12,
+    "unit": "gwiazd"
+  },
+  {
+    "id": "o215",
+    "question": "Ile gwiazd jest na fladze USA?",
+    "answer": 50,
+    "unit": "gwiazd"
+  },
+  {
+    "id": "o216",
+    "question": "Ile pasów jest na fladze USA?",
+    "answer": 13,
+    "unit": "pasów"
+  },
+  {
+    "id": "o217",
+    "question": "Ile kart ma talia do brydża bez jokerów?",
+    "answer": 52,
+    "unit": "karty"
+  },
+  {
+    "id": "o218",
+    "question": "Ile pól ma szachownica?",
+    "answer": 64,
+    "unit": "pola"
+  },
+  {
+    "id": "o219",
+    "question": "Ile figur i pionków ma na start jeden gracz w szachach?",
+    "answer": 16,
+    "unit": "sztuk"
+  },
+  {
+    "id": "o220",
+    "question": "Ile pól ma plansza do chińczyka po drodze dookoła?",
+    "answer": 40,
+    "unit": "pól"
+  },
+  {
+    "id": "o221",
+    "question": "Ile liter ma polski alfabet?",
+    "answer": 32,
+    "unit": "litery"
+  },
+  {
+    "id": "o222",
+    "question": "Ile liter ma alfabet angielski?",
+    "answer": 26,
+    "unit": "liter"
+  },
+  {
+    "id": "o223",
+    "question": "Ile kości ma ludzka czaszka?",
+    "answer": 22,
+    "unit": "kości"
+  },
+  {
+    "id": "o224",
+    "question": "Ile mięśni ma mniej więcej ciało człowieka?",
+    "answer": 640,
+    "unit": "mięśni"
+  },
+  {
+    "id": "o225",
+    "question": "Ile litrów powietrza mniej więcej mieszczą płuca dorosłego człowieka?",
+    "answer": 6,
+    "unit": "l"
+  },
+  {
+    "id": "o226",
+    "question": "Ile kilometrów naczyń krwionośnych ma mniej więcej człowiek?",
+    "answer": 100000,
+    "unit": "km"
+  },
+  {
+    "id": "o227",
+    "question": "Ile włosów ma mniej więcej głowa człowieka?",
+    "answer": 100000,
+    "unit": "włosów"
+  },
+  {
+    "id": "o228",
+    "question": "Ile procent masy ciała człowieka to mniej więcej woda?",
+    "answer": 60,
+    "unit": "%"
+  },
+  {
+    "id": "o229",
+    "question": "Ile gramów waży mniej więcej mózg dorosłego człowieka?",
+    "answer": 1400,
+    "unit": "g"
+  },
+  {
+    "id": "o230",
+    "question": "Ile metrów ma mniej więcej jelito cienkie człowieka?",
+    "answer": 6,
+    "unit": "m"
+  },
+  {
+    "id": "o231",
+    "question": "Ile litrów krwi pompuje serce w ciągu minuty w spoczynku?",
+    "answer": 5,
+    "unit": "l"
+  },
+  {
+    "id": "o232",
+    "question": "Ile kilogramów waży dorosły słoń afrykański, samiec?",
+    "answer": 6000,
+    "unit": "kg"
+  },
+  {
+    "id": "o233",
+    "question": "Ile metrów wysokości ma dorosła żyrafa?",
+    "answer": 5,
+    "unit": "m"
+  },
+  {
+    "id": "o234",
+    "question": "Ile metrów długości ma płetwal błękitny?",
+    "answer": 30,
+    "unit": "m"
+  },
+  {
+    "id": "o235",
+    "question": "Ile kilogramów waży serce płetwala błękitnego?",
+    "answer": 180,
+    "unit": "kg"
+  },
+  {
+    "id": "o236",
+    "question": "Ile kilometrów na godzinę biega gepard najszybciej?",
+    "answer": 110,
+    "unit": "km/h"
+  },
+  {
+    "id": "o237",
+    "question": "Ile kilometrów na godzinę leci pikujący sokół wędrowny?",
+    "answer": 390,
+    "unit": "km/h"
+  },
+  {
+    "id": "o238",
+    "question": "Ile lat żyje mniej więcej kot domowy?",
+    "answer": 15,
+    "unit": "lat"
+  },
+  {
+    "id": "o239",
+    "question": "Ile kilogramów waży dorosły żubr, samiec?",
+    "answer": 800,
+    "unit": "kg"
+  },
+  {
+    "id": "o240",
+    "question": "Ile jajek znosi mniej więcej kura nioska w ciągu roku?",
+    "answer": 300,
+    "unit": "jaj"
+  },
+  {
+    "id": "o241",
+    "question": "Ile nóg ma stonoga zwyczajna, czyli prosionek?",
+    "answer": 14,
+    "unit": "nóg"
+  },
+  {
+    "id": "o242",
+    "question": "Ile godzin dziennie śpi mniej więcej kot?",
+    "answer": 15,
+    "unit": "h"
+  },
+  {
+    "id": "o243",
+    "question": "Ile pszczół mieszka mniej więcej w silnym ulu latem?",
+    "answer": 60000,
+    "unit": "pszczół"
+  },
+  {
+    "id": "o244",
+    "question": "Ile kalorii ma mniej więcej jeden pączek z marmoladą?",
+    "answer": 300,
+    "unit": "kcal"
+  },
+  {
+    "id": "o245",
+    "question": "Ile kalorii ma mniej więcej puszka coli 330 ml?",
+    "answer": 140,
+    "unit": "kcal"
+  },
+  {
+    "id": "o246",
+    "question": "Ile łyżeczek cukru jest mniej więcej w puszce coli 330 ml?",
+    "answer": 9,
+    "unit": "łyżeczek"
+  },
+  {
+    "id": "o247",
+    "question": "Ile gramów waży mniej więcej jedno średnie jajko?",
+    "answer": 60,
+    "unit": "g"
+  },
+  {
+    "id": "o248",
+    "question": "Ile ziaren kawy potrzeba mniej więcej na jedno espresso?",
+    "answer": 50,
+    "unit": "ziaren"
+  },
+  {
+    "id": "o249",
+    "question": "Ile litrów mieści wanna przeciętnej wielkości?",
+    "answer": 150,
+    "unit": "l"
+  },
+  {
+    "id": "o250",
+    "question": "Ile gramów waży mniej więcej kostka masła w sklepie?",
+    "answer": 200,
+    "unit": "g"
+  },
+  {
+    "id": "o251",
+    "question": "Ile stopni Celsjusza ma woda w czajniku, gdy wrze w Zakopanem w przybliżeniu?",
+    "answer": 97,
+    "unit": "°C"
+  },
+  {
+    "id": "o252",
+    "question": "Ile stopni ma piec do pizzy neapolitańskiej, w przybliżeniu?",
+    "answer": 450,
+    "unit": "°C"
+  },
+  {
+    "id": "o253",
+    "question": "Ile kilometrów przejeżdża kolarz w całym Tour de France, w przybliżeniu?",
+    "answer": 3400,
+    "unit": "km"
+  },
+  {
+    "id": "o254",
+    "question": "Ile kilogramów waży młot w rzucie młotem kobiet?",
+    "answer": 4,
+    "unit": "kg"
+  },
+  {
+    "id": "o255",
+    "question": "Ile gramów waży kula w pchnięciu kulą mężczyzn?",
+    "answer": 7260,
+    "unit": "g"
+  },
+  {
+    "id": "o256",
+    "question": "Ile centymetrów ma rekord świata w skoku wzwyż mężczyzn?",
+    "answer": 245,
+    "unit": "cm"
+  },
+  {
+    "id": "o257",
+    "question": "Ile metrów ma tor do pływania na olimpiadzie?",
+    "answer": 50,
+    "unit": "m"
+  },
+  {
+    "id": "o258",
+    "question": "Ile gramów waży piłka do tenisa?",
+    "answer": 58,
+    "unit": "g"
+  },
+  {
+    "id": "o259",
+    "question": "Ile gramów waży piłka do piłki nożnej rozmiaru 5?",
+    "answer": 430,
+    "unit": "g"
+  },
+  {
+    "id": "o260",
+    "question": "Ile centymetrów średnicy ma obręcz kosza do koszykówki?",
+    "answer": 45,
+    "unit": "cm"
+  },
+  {
+    "id": "o261",
+    "question": "Ile drużyn grało na mundialu w 2022 roku?",
+    "answer": 32,
+    "unit": "drużyny"
+  },
+  {
+    "id": "o262",
+    "question": "Ile drużyn zagra na mundialu w 2026 roku?",
+    "answer": 48,
+    "unit": "drużyn"
+  },
+  {
+    "id": "o263",
+    "question": "Ile goli strzeliła Polska na mundialu w 1974 roku?",
+    "answer": 16,
+    "unit": "goli"
+  },
+  {
+    "id": "o264",
+    "question": "Ile medali olimpijskich ma Irena Szewińska?",
+    "answer": 7,
+    "unit": "medali"
+  },
+  {
+    "id": "o265",
+    "question": "Ile tytułów wielkoszlemowych w singlu wygrała Iga Świątek do końca 2024 roku?",
+    "answer": 5,
+    "unit": "tytułów"
+  },
+  {
+    "id": "o266",
+    "question": "Ile ton waży mniej więcej Statua Wolności?",
+    "answer": 225,
+    "unit": "t"
+  },
+  {
+    "id": "o267",
+    "question": "Ile schodów prowadzi na szczyt wieży Eiffla?",
+    "answer": 1665,
+    "unit": "schodów"
+  },
+  {
+    "id": "o268",
+    "question": "Ile pięter ma Pałac Kultury i Nauki?",
+    "answer": 42,
+    "unit": "piętra"
+  },
+  {
+    "id": "o269",
+    "question": "Ile kilometrów kwadratowych ma Warszawa?",
+    "answer": 517,
+    "unit": "km²"
+  },
+  {
+    "id": "o270",
+    "question": "Ile kilogramów waży Dzwon Zygmunta na Wawelu?",
+    "answer": 12600,
+    "unit": "kg"
+  },
+  {
+    "id": "o271",
+    "question": "Ile lat budowano Katedrę Notre-Dame w Paryżu, w przybliżeniu?",
+    "answer": 180,
+    "unit": "lat"
+  },
+  {
+    "id": "o272",
+    "question": "Ile pokoi ma Pałac w Wersalu, w przybliżeniu?",
+    "answer": 2300,
+    "unit": "pokoi"
+  },
+  {
+    "id": "o273",
+    "question": "Ile okien ma budynek Pentagonu, w przybliżeniu?",
+    "answer": 7700,
+    "unit": "okien"
+  },
+  {
+    "id": "o274",
+    "question": "Ile kilometrów ma obwód Ziemi przez bieguny, w przybliżeniu?",
+    "answer": 40000,
+    "unit": "km"
+  },
+  {
+    "id": "o275",
+    "question": "Ile stopni Celsjusza ma powierzchnia Słońca, w przybliżeniu?",
+    "answer": 5500,
+    "unit": "°C"
+  },
+  {
+    "id": "o276",
+    "question": "Ile planet karłowatych oficjalnie uznano w Układzie Słonecznym?",
+    "answer": 5,
+    "unit": "planet"
+  },
+  {
+    "id": "o277",
+    "question": "Ile księżyców ma Mars?",
+    "answer": 2,
+    "unit": "księżyce"
+  },
+  {
+    "id": "o278",
+    "question": "Ile godzin trwa doba na Jowiszu, w zaokrągleniu?",
+    "answer": 10,
+    "unit": "h"
+  },
+  {
+    "id": "o279",
+    "question": "Ile lat trwa obieg Neptuna wokół Słońca, w przybliżeniu?",
+    "answer": 165,
+    "unit": "lat"
+  },
+  {
+    "id": "o280",
+    "question": "Ile ludzi stanęło na Księżycu?",
+    "answer": 12,
+    "unit": "osób"
+  },
+  {
+    "id": "o281",
+    "question": "Ile dni trwała wyprawa Apollo 11?",
+    "answer": 8,
+    "unit": "dni"
+  },
+  {
+    "id": "o282",
+    "question": "Ile godzin trwa lot samolotem z Warszawy do Nowego Jorku, w przybliżeniu?",
+    "answer": 10,
+    "unit": "h"
+  },
+  {
+    "id": "o283",
+    "question": "Ile litrów paliwa mieści mniej więcej Boeing 747?",
+    "answer": 216000,
+    "unit": "l"
+  },
+  {
+    "id": "o284",
+    "question": "Ile osób mieści mniej więcej Stadion Narodowy w Warszawie?",
+    "answer": 58000,
+    "unit": "osób"
+  },
+  {
+    "id": "o285",
+    "question": "Ile osób mieści mniej więcej Maracanã w Rio?",
+    "answer": 78000,
+    "unit": "osób"
+  },
+  {
+    "id": "o286",
+    "question": "Ile gramów waży moneta 1 zł?",
+    "answer": 5,
+    "unit": "g"
+  },
+  {
+    "id": "o287",
+    "question": "Ile milimetrów średnicy ma moneta 5 zł?",
+    "answer": 24,
+    "unit": "mm"
+  },
+  {
+    "id": "o288",
+    "question": "Ile banknotów 100 zł waży mniej więcej 1 kg?",
+    "answer": 1000,
+    "unit": "banknotów"
+  },
+  {
+    "id": "o289",
+    "question": "Ile minut trwa „Bohemian Rhapsody” Queen, w zaokrągleniu?",
+    "answer": 6,
+    "unit": "min"
+  },
+  {
+    "id": "o290",
+    "question": "Ile minut trwa film „Titanic”, w zaokrągleniu?",
+    "answer": 195,
+    "unit": "min"
+  },
+  {
+    "id": "o291",
+    "question": "Ile tomów ma saga o wiedźminie, licząc opowiadania?",
+    "answer": 8,
+    "unit": "tomów"
+  },
+  {
+    "id": "o292",
+    "question": "Ile ksiąg ma „Pan Tadeusz”?",
+    "answer": 12,
+    "unit": "ksiąg"
+  },
+  {
+    "id": "o293",
+    "question": "Ile wersów ma sonet?",
+    "answer": 14,
+    "unit": "wersów"
+  },
+  {
+    "id": "o294",
+    "question": "Ile utworów skomponował Chopin w przybliżeniu?",
+    "answer": 230,
+    "unit": "utworów"
+  },
+  {
+    "id": "o295",
+    "question": "Ile nut ma oktawa w skali chromatycznej?",
+    "answer": 12,
+    "unit": "dźwięków"
+  }
 ]

@@ -1,7 +1,7 @@
 import type { ClientToServer, PlayerState, ServerToClient } from "@imprezownia/shared";
 import { expect, test } from "@playwright/test";
 import { io, type Socket } from "socket.io-client";
-import { table, toRanking } from "./stol";
+import { botJoin, table, toRanking } from "./stol";
 
 test("Po dobranocce: sędzia wybiera kartę, a punkt trafia do autora", async ({ page, browser }) => {
   const { phones, errors, shot, fits } = await table(page, browser, ["Ola", "Kuba", "Grzegorz"]);
@@ -52,7 +52,7 @@ test("Po dobranocce: 15 kart mieści się na ekranie", async ({ page, browser })
       const card = [...view.hand].sort((a, b) => b.text.length - a.text.length)[0]!;
       bot.emit("action", { type: "play", round: view.round, cardId: card.id }, () => {});
     });
-    expect((await bot.emitWithAck("player:join", { code, name: `Gość ${i + 1}`, avatar: "radio" })).ok).toBe(true);
+    expect((await botJoin(bot, code, `Gość ${i + 1}`)).ok).toBe(true);
     bots.push(bot);
   }
   await page.getByRole("button", { name: /Po dobranocce/ }).click();

@@ -1,3 +1,5 @@
+import { AVATAR_IDS, type ClientToServer, type ServerToClient } from "@imprezownia/shared";
+import type { Socket } from "socket.io-client";
 import { expect, type Browser, type Page } from "@playwright/test";
 
 const shots = process.env.SHOTS;
@@ -58,4 +60,12 @@ export async function toLobby(page: Page, phones: Page[] = []) {
   await page.getByRole("button", { name: "Do poczekalni" }).click();
   await expect(page.getByRole("heading", { name: "Łapcie za telefony" })).toBeVisible();
   for (const p of phones) await expect(p.getByText("Siedzisz przy stole")).toBeVisible();
+}
+
+/** Bot siada przy stole z pierwszą wolną postacią. */
+export async function botJoin(bot: Socket<ServerToClient, ClientToServer>, code: string, name: string) {
+  const check = await bot.emitWithAck("room:check", { code });
+  const taken: string[] = check.ok ? check.takenAvatars : [];
+  const avatar = AVATAR_IDS.find((a) => !taken.includes(a))!;
+  return bot.emitWithAck("player:join", { code, name, avatar });
 }

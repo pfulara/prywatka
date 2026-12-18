@@ -92,6 +92,8 @@ export class Room {
     // „Ola” i „ola” brzmią tak samo; przy samych emoji porównujemy dosłownie.
     const key = (s: string) => normalizeAnswer(s) || s;
     if (this.players.some((p) => key(p.name) === key(name))) return { error: "name-taken" };
+    // Postać rozpoznaje się na ekranie, więc każda siedzi przy stole tylko raz.
+    if (this.players.some((p) => p.avatar === avatar)) return { error: "avatar-taken" };
     const player: Player = {
       id: randomBytes(6).toString("base64url"),
       token: newToken(),

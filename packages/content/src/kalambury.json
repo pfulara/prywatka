@@ -1110,5 +1110,3007 @@
   "id": "k192",
   "word": "teściowa",
   "aliases": []
+ },
+ {
+  "id": "k193",
+  "word": "pies",
+  "aliases": [
+   "piesek"
+  ]
+ },
+ {
+  "id": "k194",
+  "word": "koń",
+  "aliases": [
+   "konik"
+  ]
+ },
+ {
+  "id": "k195",
+  "word": "zając",
+  "aliases": [
+   "królik"
+  ]
+ },
+ {
+  "id": "k196",
+  "word": "mysz",
+  "aliases": [
+   "myszka"
+  ]
+ },
+ {
+  "id": "k197",
+  "word": "lew",
+  "aliases": []
+ },
+ {
+  "id": "k198",
+  "word": "tygrys",
+  "aliases": []
+ },
+ {
+  "id": "k199",
+  "word": "zebra",
+  "aliases": []
+ },
+ {
+  "id": "k200",
+  "word": "małpa",
+  "aliases": [
+   "szympans",
+   "goryl"
+  ]
+ },
+ {
+  "id": "k201",
+  "word": "wąż",
+  "aliases": []
+ },
+ {
+  "id": "k202",
+  "word": "żaba",
+  "aliases": []
+ },
+ {
+  "id": "k203",
+  "word": "kaczka",
+  "aliases": []
+ },
+ {
+  "id": "k204",
+  "word": "łabędź",
+  "aliases": []
+ },
+ {
+  "id": "k205",
+  "word": "bocian",
+  "aliases": []
+ },
+ {
+  "id": "k206",
+  "word": "orzeł",
+  "aliases": []
+ },
+ {
+  "id": "k207",
+  "word": "papuga",
+  "aliases": []
+ },
+ {
+  "id": "k208",
+  "word": "flaming",
+  "aliases": []
+ },
+ {
+  "id": "k209",
+  "word": "kura",
+  "aliases": [
+   "kurczak"
+  ]
+ },
+ {
+  "id": "k210",
+  "word": "indyk",
+  "aliases": []
+ },
+ {
+  "id": "k211",
+  "word": "owca",
+  "aliases": [
+   "baran"
+  ]
+ },
+ {
+  "id": "k212",
+  "word": "koza",
+  "aliases": []
+ },
+ {
+  "id": "k213",
+  "word": "osioł",
+  "aliases": []
+ },
+ {
+  "id": "k214",
+  "word": "wiewiórka",
+  "aliases": []
+ },
+ {
+  "id": "k215",
+  "word": "lis",
+  "aliases": []
+ },
+ {
+  "id": "k216",
+  "word": "wilk",
+  "aliases": []
+ },
+ {
+  "id": "k217",
+  "word": "niedźwiedź",
+  "aliases": [
+   "miś"
+  ]
+ },
+ {
+  "id": "k218",
+  "word": "panda",
+  "aliases": []
+ },
+ {
+  "id": "k219",
+  "word": "koala",
+  "aliases": []
+ },
+ {
+  "id": "k220",
+  "word": "hipopotam",
+  "aliases": []
+ },
+ {
+  "id": "k221",
+  "word": "nosorożec",
+  "aliases": []
+ },
+ {
+  "id": "k222",
+  "word": "foka",
+  "aliases": []
+ },
+ {
+  "id": "k223",
+  "word": "mors",
+  "aliases": []
+ },
+ {
+  "id": "k224",
+  "word": "delfin",
+  "aliases": []
+ },
+ {
+  "id": "k225",
+  "word": "krab",
+  "aliases": []
+ },
+ {
+  "id": "k226",
+  "word": "homar",
+  "aliases": []
+ },
+ {
+  "id": "k227",
+  "word": "meduza",
+  "aliases": []
+ },
+ {
+  "id": "k228",
+  "word": "rozgwiazda",
+  "aliases": []
+ },
+ {
+  "id": "k229",
+  "word": "konik morski",
+  "aliases": []
+ },
+ {
+  "id": "k230",
+  "word": "pszczoła",
+  "aliases": []
+ },
+ {
+  "id": "k231",
+  "word": "mrówka",
+  "aliases": []
+ },
+ {
+  "id": "k232",
+  "word": "biedronka",
+  "aliases": []
+ },
+ {
+  "id": "k233",
+  "word": "komar",
+  "aliases": []
+ },
+ {
+  "id": "k234",
+  "word": "mucha",
+  "aliases": []
+ },
+ {
+  "id": "k235",
+  "word": "gąsienica",
+  "aliases": []
+ },
+ {
+  "id": "k236",
+  "word": "dżdżownica",
+  "aliases": [
+   "robak"
+  ]
+ },
+ {
+  "id": "k237",
+  "word": "skorpion",
+  "aliases": []
+ },
+ {
+  "id": "k238",
+  "word": "kameleon",
+  "aliases": []
+ },
+ {
+  "id": "k239",
+  "word": "paw",
+  "aliases": []
+ },
+ {
+  "id": "k240",
+  "word": "struś",
+  "aliases": []
+ },
+ {
+  "id": "k241",
+  "word": "jeleń",
+  "aliases": []
+ },
+ {
+  "id": "k242",
+  "word": "łoś",
+  "aliases": []
+ },
+ {
+  "id": "k243",
+  "word": "sarna",
+  "aliases": []
+ },
+ {
+  "id": "k244",
+  "word": "bóbr",
+  "aliases": []
+ },
+ {
+  "id": "k245",
+  "word": "borsuk",
+  "aliases": []
+ },
+ {
+  "id": "k246",
+  "word": "kret",
+  "aliases": []
+ },
+ {
+  "id": "k247",
+  "word": "chomik",
+  "aliases": []
+ },
+ {
+  "id": "k248",
+  "word": "złota rybka",
+  "aliases": [
+   "rybka"
+  ]
+ },
+ {
+  "id": "k249",
+  "word": "akwarium",
+  "aliases": []
+ },
+ {
+  "id": "k250",
+  "word": "budka dla ptaków",
+  "aliases": []
+ },
+ {
+  "id": "k251",
+  "word": "gniazdo",
+  "aliases": []
+ },
+ {
+  "id": "k252",
+  "word": "pajęczyna",
+  "aliases": []
+ },
+ {
+  "id": "k253",
+  "word": "anioł",
+  "aliases": []
+ },
+ {
+  "id": "k254",
+  "word": "diabeł",
+  "aliases": []
+ },
+ {
+  "id": "k255",
+  "word": "czarodziej",
+  "aliases": [
+   "mag"
+  ]
+ },
+ {
+  "id": "k256",
+  "word": "wróżka",
+  "aliases": []
+ },
+ {
+  "id": "k257",
+  "word": "olbrzym",
+  "aliases": []
+ },
+ {
+  "id": "k258",
+  "word": "krasnoludek",
+  "aliases": [
+   "krasnal"
+  ]
+ },
+ {
+  "id": "k259",
+  "word": "zombie",
+  "aliases": []
+ },
+ {
+  "id": "k260",
+  "word": "mumia",
+  "aliases": []
+ },
+ {
+  "id": "k261",
+  "word": "szkielet",
+  "aliases": []
+ },
+ {
+  "id": "k262",
+  "word": "ninja",
+  "aliases": []
+ },
+ {
+  "id": "k263",
+  "word": "kowboj",
+  "aliases": []
+ },
+ {
+  "id": "k265",
+  "word": "policjant",
+  "aliases": []
+ },
+ {
+  "id": "k266",
+  "word": "lekarz",
+  "aliases": []
+ },
+ {
+  "id": "k267",
+  "word": "pielęgniarka",
+  "aliases": []
+ },
+ {
+  "id": "k268",
+  "word": "listonosz",
+  "aliases": []
+ },
+ {
+  "id": "k269",
+  "word": "żołnierz",
+  "aliases": []
+ },
+ {
+  "id": "k270",
+  "word": "pilot",
+  "aliases": []
+ },
+ {
+  "id": "k271",
+  "word": "astronauta",
+  "aliases": [
+   "kosmonauta"
+  ]
+ },
+ {
+  "id": "k272",
+  "word": "nurek",
+  "aliases": []
+ },
+ {
+  "id": "k273",
+  "word": "górnik",
+  "aliases": []
+ },
+ {
+  "id": "k274",
+  "word": "rolnik",
+  "aliases": []
+ },
+ {
+  "id": "k275",
+  "word": "malarz",
+  "aliases": []
+ },
+ {
+  "id": "k276",
+  "word": "fotograf",
+  "aliases": []
+ },
+ {
+  "id": "k277",
+  "word": "sędzia",
+  "aliases": []
+ },
+ {
+  "id": "k278",
+  "word": "nauczyciel",
+  "aliases": []
+ },
+ {
+  "id": "k279",
+  "word": "piekarz",
+  "aliases": []
+ },
+ {
+  "id": "k280",
+  "word": "kelner",
+  "aliases": []
+ },
+ {
+  "id": "k281",
+  "word": "baletnica",
+  "aliases": []
+ },
+ {
+  "id": "k282",
+  "word": "bokser",
+  "aliases": []
+ },
+ {
+  "id": "k283",
+  "word": "piłkarz",
+  "aliases": []
+ },
+ {
+  "id": "k284",
+  "word": "narciarz",
+  "aliases": []
+ },
+ {
+  "id": "k285",
+  "word": "pływak",
+  "aliases": []
+ },
+ {
+  "id": "k286",
+  "word": "surfer",
+  "aliases": []
+ },
+ {
+  "id": "k287",
+  "word": "cyrkowiec",
+  "aliases": []
+ },
+ {
+  "id": "k288",
+  "word": "żongler",
+  "aliases": []
+ },
+ {
+  "id": "k289",
+  "word": "mim",
+  "aliases": []
+ },
+ {
+  "id": "k290",
+  "word": "superbohater",
+  "aliases": []
+ },
+ {
+  "id": "k291",
+  "word": "Batman",
+  "aliases": []
+ },
+ {
+  "id": "k292",
+  "word": "Spider-Man",
+  "aliases": [
+   "spiderman",
+   "człowiek pająk"
+  ]
+ },
+ {
+  "id": "k293",
+  "word": "Superman",
+  "aliases": []
+ },
+ {
+  "id": "k294",
+  "word": "Myszka Miki",
+  "aliases": []
+ },
+ {
+  "id": "k295",
+  "word": "Kubuś Puchatek",
+  "aliases": [
+   "puchatek"
+  ]
+ },
+ {
+  "id": "k296",
+  "word": "Shrek",
+  "aliases": []
+ },
+ {
+  "id": "k297",
+  "word": "Pinokio",
+  "aliases": []
+ },
+ {
+  "id": "k298",
+  "word": "Śpiąca królewna",
+  "aliases": []
+ },
+ {
+  "id": "k299",
+  "word": "Królewna Śnieżka",
+  "aliases": [
+   "śnieżka"
+  ]
+ },
+ {
+  "id": "k300",
+  "word": "Jaś i Małgosia",
+  "aliases": []
+ },
+ {
+  "id": "k301",
+  "word": "Bolek i Lolek",
+  "aliases": []
+ },
+ {
+  "id": "k302",
+  "word": "Reksio",
+  "aliases": []
+ },
+ {
+  "id": "k303",
+  "word": "Smerfy",
+  "aliases": [
+   "smerf"
+  ]
+ },
+ {
+  "id": "k304",
+  "word": "Muminki",
+  "aliases": [
+   "muminek"
+  ]
+ },
+ {
+  "id": "k305",
+  "word": "Harry Potter",
+  "aliases": []
+ },
+ {
+  "id": "k306",
+  "word": "Pikachu",
+  "aliases": []
+ },
+ {
+  "id": "k308",
+  "word": "autobus",
+  "aliases": []
+ },
+ {
+  "id": "k309",
+  "word": "taksówka",
+  "aliases": []
+ },
+ {
+  "id": "k310",
+  "word": "motocykl",
+  "aliases": []
+ },
+ {
+  "id": "k311",
+  "word": "skuter",
+  "aliases": []
+ },
+ {
+  "id": "k312",
+  "word": "ciężarówka",
+  "aliases": []
+ },
+ {
+  "id": "k313",
+  "word": "koparka",
+  "aliases": []
+ },
+ {
+  "id": "k314",
+  "word": "dźwig",
+  "aliases": []
+ },
+ {
+  "id": "k315",
+  "word": "wóz strażacki",
+  "aliases": [
+   "straż pożarna"
+  ]
+ },
+ {
+  "id": "k316",
+  "word": "radiowóz",
+  "aliases": []
+ },
+ {
+  "id": "k317",
+  "word": "statek",
+  "aliases": []
+ },
+ {
+  "id": "k318",
+  "word": "kajak",
+  "aliases": []
+ },
+ {
+  "id": "k319",
+  "word": "łódka",
+  "aliases": [
+   "łódź"
+  ]
+ },
+ {
+  "id": "k320",
+  "word": "żaglowiec",
+  "aliases": []
+ },
+ {
+  "id": "k321",
+  "word": "kolej górska",
+  "aliases": [
+   "kolejka górska"
+  ]
+ },
+ {
+  "id": "k322",
+  "word": "wagon",
+  "aliases": []
+ },
+ {
+  "id": "k323",
+  "word": "rower wodny",
+  "aliases": []
+ },
+ {
+  "id": "k324",
+  "word": "sterowiec",
+  "aliases": []
+ },
+ {
+  "id": "k325",
+  "word": "lotnisko",
+  "aliases": []
+ },
+ {
+  "id": "k326",
+  "word": "latarnia",
+  "aliases": []
+ },
+ {
+  "id": "k327",
+  "word": "sygnalizacja świetlna",
+  "aliases": [
+   "światła",
+   "sygnalizator"
+  ]
+ },
+ {
+  "id": "k328",
+  "word": "rondo",
+  "aliases": []
+ },
+ {
+  "id": "k329",
+  "word": "skrzyżowanie",
+  "aliases": []
+ },
+ {
+  "id": "k330",
+  "word": "przejście dla pieszych",
+  "aliases": [
+   "zebra na jezdni",
+   "pasy"
+  ]
+ },
+ {
+  "id": "k331",
+  "word": "parking",
+  "aliases": []
+ },
+ {
+  "id": "k332",
+  "word": "stacja benzynowa",
+  "aliases": []
+ },
+ {
+  "id": "k333",
+  "word": "garaż",
+  "aliases": []
+ },
+ {
+  "id": "k334",
+  "word": "kamienica",
+  "aliases": []
+ },
+ {
+  "id": "k335",
+  "word": "wieżowiec",
+  "aliases": []
+ },
+ {
+  "id": "k336",
+  "word": "blok",
+  "aliases": []
+ },
+ {
+  "id": "k337",
+  "word": "domek letniskowy",
+  "aliases": [
+   "działka"
+  ]
+ },
+ {
+  "id": "k338",
+  "word": "stodoła",
+  "aliases": []
+ },
+ {
+  "id": "k339",
+  "word": "szałas",
+  "aliases": []
+ },
+ {
+  "id": "k340",
+  "word": "zamek z piasku",
+  "aliases": []
+ },
+ {
+  "id": "k341",
+  "word": "plac zabaw",
+  "aliases": []
+ },
+ {
+  "id": "k342",
+  "word": "zjeżdżalnia",
+  "aliases": []
+ },
+ {
+  "id": "k343",
+  "word": "piaskownica",
+  "aliases": []
+ },
+ {
+  "id": "k344",
+  "word": "basen",
+  "aliases": []
+ },
+ {
+  "id": "k345",
+  "word": "fontanna",
+  "aliases": []
+ },
+ {
+  "id": "k346",
+  "word": "pomnik",
+  "aliases": []
+ },
+ {
+  "id": "k347",
+  "word": "cmentarz",
+  "aliases": []
+ },
+ {
+  "id": "k348",
+  "word": "szpital",
+  "aliases": []
+ },
+ {
+  "id": "k349",
+  "word": "apteka",
+  "aliases": []
+ },
+ {
+  "id": "k350",
+  "word": "piekarnia",
+  "aliases": []
+ },
+ {
+  "id": "k351",
+  "word": "sklep",
+  "aliases": []
+ },
+ {
+  "id": "k352",
+  "word": "kino",
+  "aliases": []
+ },
+ {
+  "id": "k353",
+  "word": "teatr",
+  "aliases": []
+ },
+ {
+  "id": "k354",
+  "word": "cyrk",
+  "aliases": []
+ },
+ {
+  "id": "k355",
+  "word": "zoo",
+  "aliases": []
+ },
+ {
+  "id": "k356",
+  "word": "muzeum",
+  "aliases": []
+ },
+ {
+  "id": "k357",
+  "word": "biblioteka",
+  "aliases": []
+ },
+ {
+  "id": "k358",
+  "word": "szkoła",
+  "aliases": []
+ },
+ {
+  "id": "k360",
+  "word": "ratusz",
+  "aliases": []
+ },
+ {
+  "id": "k361",
+  "word": "wiadukt",
+  "aliases": []
+ },
+ {
+  "id": "k362",
+  "word": "tunel",
+  "aliases": []
+ },
+ {
+  "id": "k363",
+  "word": "tama",
+  "aliases": []
+ },
+ {
+  "id": "k364",
+  "word": "studnia",
+  "aliases": []
+ },
+ {
+  "id": "k365",
+  "word": "płot",
+  "aliases": []
+ },
+ {
+  "id": "k366",
+  "word": "brama",
+  "aliases": []
+ },
+ {
+  "id": "k367",
+  "word": "okno",
+  "aliases": []
+ },
+ {
+  "id": "k368",
+  "word": "drzwi",
+  "aliases": []
+ },
+ {
+  "id": "k369",
+  "word": "schody",
+  "aliases": []
+ },
+ {
+  "id": "k370",
+  "word": "komin",
+  "aliases": []
+ },
+ {
+  "id": "k371",
+  "word": "dach",
+  "aliases": []
+ },
+ {
+  "id": "k372",
+  "word": "kanapa",
+  "aliases": [
+   "sofa"
+  ]
+ },
+ {
+  "id": "k373",
+  "word": "fotel",
+  "aliases": []
+ },
+ {
+  "id": "k374",
+  "word": "stół",
+  "aliases": []
+ },
+ {
+  "id": "k375",
+  "word": "szafa",
+  "aliases": []
+ },
+ {
+  "id": "k376",
+  "word": "lustro",
+  "aliases": []
+ },
+ {
+  "id": "k377",
+  "word": "dywan",
+  "aliases": []
+ },
+ {
+  "id": "k378",
+  "word": "zasłony",
+  "aliases": [
+   "firanka"
+  ]
+ },
+ {
+  "id": "k379",
+  "word": "poduszka",
+  "aliases": []
+ },
+ {
+  "id": "k380",
+  "word": "kołdra",
+  "aliases": []
+ },
+ {
+  "id": "k381",
+  "word": "kołyska",
+  "aliases": []
+ },
+ {
+  "id": "k382",
+  "word": "wózek dziecięcy",
+  "aliases": [
+   "wózek"
+  ]
+ },
+ {
+  "id": "k383",
+  "word": "pluszowy miś",
+  "aliases": [
+   "miś"
+  ]
+ },
+ {
+  "id": "k384",
+  "word": "lalka",
+  "aliases": []
+ },
+ {
+  "id": "k385",
+  "word": "klocki",
+  "aliases": []
+ },
+ {
+  "id": "k386",
+  "word": "bańki mydlane",
+  "aliases": []
+ },
+ {
+  "id": "k387",
+  "word": "kredki",
+  "aliases": []
+ },
+ {
+  "id": "k388",
+  "word": "pędzel",
+  "aliases": []
+ },
+ {
+  "id": "k389",
+  "word": "ołówek",
+  "aliases": []
+ },
+ {
+  "id": "k390",
+  "word": "gumka",
+  "aliases": []
+ },
+ {
+  "id": "k391",
+  "word": "linijka",
+  "aliases": []
+ },
+ {
+  "id": "k392",
+  "word": "nożyczki do papieru",
+  "aliases": []
+ },
+ {
+  "id": "k393",
+  "word": "kalkulator",
+  "aliases": []
+ },
+ {
+  "id": "k394",
+  "word": "globus",
+  "aliases": []
+ },
+ {
+  "id": "k395",
+  "word": "plecak szkolny",
+  "aliases": []
+ },
+ {
+  "id": "k396",
+  "word": "tablica",
+  "aliases": []
+ },
+ {
+  "id": "k397",
+  "word": "dzwonek",
+  "aliases": []
+ },
+ {
+  "id": "k398",
+  "word": "zegar",
+  "aliases": []
+ },
+ {
+  "id": "k399",
+  "word": "klepsydra",
+  "aliases": []
+ },
+ {
+  "id": "k400",
+  "word": "kalendarz",
+  "aliases": []
+ },
+ {
+  "id": "k401",
+  "word": "koperta",
+  "aliases": []
+ },
+ {
+  "id": "k402",
+  "word": "list",
+  "aliases": []
+ },
+ {
+  "id": "k403",
+  "word": "paczka",
+  "aliases": []
+ },
+ {
+  "id": "k404",
+  "word": "znaczek",
+  "aliases": []
+ },
+ {
+  "id": "k405",
+  "word": "mapa",
+  "aliases": []
+ },
+ {
+  "id": "k406",
+  "word": "kompas",
+  "aliases": []
+ },
+ {
+  "id": "k407",
+  "word": "lornetka",
+  "aliases": []
+ },
+ {
+  "id": "k408",
+  "word": "lupa",
+  "aliases": []
+ },
+ {
+  "id": "k409",
+  "word": "mikroskop",
+  "aliases": []
+ },
+ {
+  "id": "k410",
+  "word": "żarówka",
+  "aliases": []
+ },
+ {
+  "id": "k411",
+  "word": "latarka",
+  "aliases": []
+ },
+ {
+  "id": "k412",
+  "word": "bateria",
+  "aliases": []
+ },
+ {
+  "id": "k413",
+  "word": "gniazdko",
+  "aliases": []
+ },
+ {
+  "id": "k414",
+  "word": "kabel",
+  "aliases": []
+ },
+ {
+  "id": "k415",
+  "word": "wtyczka",
+  "aliases": []
+ },
+ {
+  "id": "k416",
+  "word": "słuchawki",
+  "aliases": []
+ },
+ {
+  "id": "k417",
+  "word": "radio",
+  "aliases": []
+ },
+ {
+  "id": "k418",
+  "word": "aparat fotograficzny",
+  "aliases": [
+   "aparat"
+  ]
+ },
+ {
+  "id": "k419",
+  "word": "projektor",
+  "aliases": []
+ },
+ {
+  "id": "k420",
+  "word": "drukarka",
+  "aliases": []
+ },
+ {
+  "id": "k421",
+  "word": "myszka komputerowa",
+  "aliases": []
+ },
+ {
+  "id": "k422",
+  "word": "klawiatura",
+  "aliases": []
+ },
+ {
+  "id": "k423",
+  "word": "joystick",
+  "aliases": [
+   "pad"
+  ]
+ },
+ {
+  "id": "k424",
+  "word": "konsola",
+  "aliases": []
+ },
+ {
+  "id": "k425",
+  "word": "robot kuchenny",
+  "aliases": [
+   "mikser"
+  ]
+ },
+ {
+  "id": "k426",
+  "word": "toster",
+  "aliases": []
+ },
+ {
+  "id": "k427",
+  "word": "czajnik",
+  "aliases": []
+ },
+ {
+  "id": "k428",
+  "word": "garnek",
+  "aliases": []
+ },
+ {
+  "id": "k429",
+  "word": "patelnia",
+  "aliases": []
+ },
+ {
+  "id": "k430",
+  "word": "widelec",
+  "aliases": []
+ },
+ {
+  "id": "k431",
+  "word": "łyżka",
+  "aliases": []
+ },
+ {
+  "id": "k432",
+  "word": "nóż",
+  "aliases": []
+ },
+ {
+  "id": "k433",
+  "word": "talerz",
+  "aliases": []
+ },
+ {
+  "id": "k434",
+  "word": "kubek",
+  "aliases": []
+ },
+ {
+  "id": "k435",
+  "word": "butelka",
+  "aliases": []
+ },
+ {
+  "id": "k436",
+  "word": "słoik",
+  "aliases": []
+ },
+ {
+  "id": "k437",
+  "word": "puszka",
+  "aliases": []
+ },
+ {
+  "id": "k438",
+  "word": "kieliszek",
+  "aliases": []
+ },
+ {
+  "id": "k439",
+  "word": "kufel",
+  "aliases": []
+ },
+ {
+  "id": "k440",
+  "word": "korkociąg",
+  "aliases": []
+ },
+ {
+  "id": "k441",
+  "word": "dzbanek",
+  "aliases": []
+ },
+ {
+  "id": "k442",
+  "word": "termos",
+  "aliases": []
+ },
+ {
+  "id": "k443",
+  "word": "lodówka turystyczna",
+  "aliases": []
+ },
+ {
+  "id": "k444",
+  "word": "koszyk",
+  "aliases": []
+ },
+ {
+  "id": "k445",
+  "word": "torebka",
+  "aliases": []
+ },
+ {
+  "id": "k446",
+  "word": "portfel",
+  "aliases": []
+ },
+ {
+  "id": "k447",
+  "word": "pieniądze",
+  "aliases": [
+   "kasa"
+  ]
+ },
+ {
+  "id": "k448",
+  "word": "skarbonka",
+  "aliases": []
+ },
+ {
+  "id": "k449",
+  "word": "moneta",
+  "aliases": []
+ },
+ {
+  "id": "k450",
+  "word": "klucz francuski",
+  "aliases": []
+ },
+ {
+  "id": "k451",
+  "word": "śrubokręt",
+  "aliases": []
+ },
+ {
+  "id": "k452",
+  "word": "wiertarka",
+  "aliases": []
+ },
+ {
+  "id": "k453",
+  "word": "piła",
+  "aliases": []
+ },
+ {
+  "id": "k454",
+  "word": "siekiera",
+  "aliases": []
+ },
+ {
+  "id": "k455",
+  "word": "łopata",
+  "aliases": []
+ },
+ {
+  "id": "k456",
+  "word": "grabie",
+  "aliases": []
+ },
+ {
+  "id": "k457",
+  "word": "taczka",
+  "aliases": []
+ },
+ {
+  "id": "k458",
+  "word": "konewka",
+  "aliases": []
+ },
+ {
+  "id": "k459",
+  "word": "kosiarka",
+  "aliases": []
+ },
+ {
+  "id": "k460",
+  "word": "wąż ogrodowy",
+  "aliases": []
+ },
+ {
+  "id": "k461",
+  "word": "szlafrok",
+  "aliases": []
+ },
+ {
+  "id": "k462",
+  "word": "piżama",
+  "aliases": []
+ },
+ {
+  "id": "k463",
+  "word": "rękawiczki",
+  "aliases": []
+ },
+ {
+  "id": "k464",
+  "word": "szalik",
+  "aliases": []
+ },
+ {
+  "id": "k465",
+  "word": "czapka",
+  "aliases": []
+ },
+ {
+  "id": "k466",
+  "word": "kalosze",
+  "aliases": []
+ },
+ {
+  "id": "k467",
+  "word": "kozaki",
+  "aliases": []
+ },
+ {
+  "id": "k468",
+  "word": "sandały",
+  "aliases": []
+ },
+ {
+  "id": "k469",
+  "word": "klapki",
+  "aliases": []
+ },
+ {
+  "id": "k470",
+  "word": "bikini",
+  "aliases": []
+ },
+ {
+  "id": "k471",
+  "word": "kąpielówki",
+  "aliases": []
+ },
+ {
+  "id": "k472",
+  "word": "spódnica",
+  "aliases": []
+ },
+ {
+  "id": "k473",
+  "word": "sukienka",
+  "aliases": []
+ },
+ {
+  "id": "k474",
+  "word": "koszula",
+  "aliases": []
+ },
+ {
+  "id": "k475",
+  "word": "garnitur",
+  "aliases": []
+ },
+ {
+  "id": "k476",
+  "word": "mucha do garnituru",
+  "aliases": [
+   "muszka"
+  ]
+ },
+ {
+  "id": "k477",
+  "word": "okulary przeciwsłoneczne",
+  "aliases": []
+ },
+ {
+  "id": "k478",
+  "word": "zegarek",
+  "aliases": []
+ },
+ {
+  "id": "k479",
+  "word": "naszyjnik",
+  "aliases": []
+ },
+ {
+  "id": "k480",
+  "word": "kolczyki",
+  "aliases": []
+ },
+ {
+  "id": "k481",
+  "word": "bransoletka",
+  "aliases": []
+ },
+ {
+  "id": "k482",
+  "word": "szminka",
+  "aliases": []
+ },
+ {
+  "id": "k483",
+  "word": "lakier do paznokci",
+  "aliases": []
+ },
+ {
+  "id": "k484",
+  "word": "grzebień",
+  "aliases": []
+ },
+ {
+  "id": "k485",
+  "word": "szczotka do włosów",
+  "aliases": []
+ },
+ {
+  "id": "k486",
+  "word": "golarka",
+  "aliases": [
+   "maszynka do golenia"
+  ]
+ },
+ {
+  "id": "k487",
+  "word": "pasta do zębów",
+  "aliases": []
+ },
+ {
+  "id": "k488",
+  "word": "mydło",
+  "aliases": []
+ },
+ {
+  "id": "k489",
+  "word": "ręcznik",
+  "aliases": []
+ },
+ {
+  "id": "k490",
+  "word": "gąbka",
+  "aliases": []
+ },
+ {
+  "id": "k491",
+  "word": "kaczuszka do kąpieli",
+  "aliases": []
+ },
+ {
+  "id": "k492",
+  "word": "sedes",
+  "aliases": []
+ },
+ {
+  "id": "k493",
+  "word": "umywalka",
+  "aliases": []
+ },
+ {
+  "id": "k494",
+  "word": "kran",
+  "aliases": []
+ },
+ {
+  "id": "k495",
+  "word": "jabłko",
+  "aliases": []
+ },
+ {
+  "id": "k496",
+  "word": "gruszka",
+  "aliases": []
+ },
+ {
+  "id": "k497",
+  "word": "śliwka",
+  "aliases": []
+ },
+ {
+  "id": "k498",
+  "word": "wiśnie",
+  "aliases": [
+   "czereśnie"
+  ]
+ },
+ {
+  "id": "k499",
+  "word": "truskawka",
+  "aliases": []
+ },
+ {
+  "id": "k500",
+  "word": "malina",
+  "aliases": []
+ },
+ {
+  "id": "k501",
+  "word": "winogrona",
+  "aliases": []
+ },
+ {
+  "id": "k502",
+  "word": "cytryna",
+  "aliases": []
+ },
+ {
+  "id": "k503",
+  "word": "pomarańcza",
+  "aliases": []
+ },
+ {
+  "id": "k504",
+  "word": "ananas",
+  "aliases": []
+ },
+ {
+  "id": "k505",
+  "word": "kokos",
+  "aliases": []
+ },
+ {
+  "id": "k506",
+  "word": "awokado",
+  "aliases": []
+ },
+ {
+  "id": "k507",
+  "word": "brokuł",
+  "aliases": []
+ },
+ {
+  "id": "k508",
+  "word": "kalafior",
+  "aliases": []
+ },
+ {
+  "id": "k509",
+  "word": "kapusta",
+  "aliases": []
+ },
+ {
+  "id": "k510",
+  "word": "pomidor",
+  "aliases": []
+ },
+ {
+  "id": "k511",
+  "word": "papryka",
+  "aliases": []
+ },
+ {
+  "id": "k512",
+  "word": "cebula",
+  "aliases": []
+ },
+ {
+  "id": "k513",
+  "word": "czosnek",
+  "aliases": []
+ },
+ {
+  "id": "k514",
+  "word": "ziemniak",
+  "aliases": []
+ },
+ {
+  "id": "k515",
+  "word": "kukurydza",
+  "aliases": []
+ },
+ {
+  "id": "k516",
+  "word": "groszek",
+  "aliases": []
+ },
+ {
+  "id": "k517",
+  "word": "dynia",
+  "aliases": []
+ },
+ {
+  "id": "k518",
+  "word": "bakłażan",
+  "aliases": []
+ },
+ {
+  "id": "k519",
+  "word": "rzodkiewka",
+  "aliases": []
+ },
+ {
+  "id": "k520",
+  "word": "sałata",
+  "aliases": []
+ },
+ {
+  "id": "k521",
+  "word": "chleb",
+  "aliases": []
+ },
+ {
+  "id": "k522",
+  "word": "bagietka",
+  "aliases": []
+ },
+ {
+  "id": "k523",
+  "word": "rogalik",
+  "aliases": []
+ },
+ {
+  "id": "k524",
+  "word": "pączek",
+  "aliases": []
+ },
+ {
+  "id": "k525",
+  "word": "donut",
+  "aliases": []
+ },
+ {
+  "id": "k526",
+  "word": "babeczka",
+  "aliases": [
+   "muffinka"
+  ]
+ },
+ {
+  "id": "k527",
+  "word": "naleśnik",
+  "aliases": []
+ },
+ {
+  "id": "k528",
+  "word": "gofr",
+  "aliases": []
+ },
+ {
+  "id": "k529",
+  "word": "kanapka",
+  "aliases": []
+ },
+ {
+  "id": "k530",
+  "word": "hot dog",
+  "aliases": []
+ },
+ {
+  "id": "k531",
+  "word": "frytki",
+  "aliases": []
+ },
+ {
+  "id": "k532",
+  "word": "kebab",
+  "aliases": []
+ },
+ {
+  "id": "k533",
+  "word": "sushi",
+  "aliases": []
+ },
+ {
+  "id": "k534",
+  "word": "spaghetti",
+  "aliases": [
+   "makaron"
+  ]
+ },
+ {
+  "id": "k535",
+  "word": "zupa",
+  "aliases": []
+ },
+ {
+  "id": "k536",
+  "word": "jajko sadzone",
+  "aliases": []
+ },
+ {
+  "id": "k537",
+  "word": "kotlet schabowy",
+  "aliases": [
+   "schabowy"
+  ]
+ },
+ {
+  "id": "k538",
+  "word": "rosół",
+  "aliases": []
+ },
+ {
+  "id": "k539",
+  "word": "lizak",
+  "aliases": []
+ },
+ {
+  "id": "k540",
+  "word": "cukierek",
+  "aliases": []
+ },
+ {
+  "id": "k541",
+  "word": "czekolada",
+  "aliases": []
+ },
+ {
+  "id": "k542",
+  "word": "guma do żucia",
+  "aliases": []
+ },
+ {
+  "id": "k543",
+  "word": "lody na patyku",
+  "aliases": []
+ },
+ {
+  "id": "k544",
+  "word": "wata cukrowa",
+  "aliases": []
+ },
+ {
+  "id": "k545",
+  "word": "ciasteczko",
+  "aliases": []
+ },
+ {
+  "id": "k546",
+  "word": "tort weselny",
+  "aliases": []
+ },
+ {
+  "id": "k547",
+  "word": "szampan",
+  "aliases": []
+ },
+ {
+  "id": "k548",
+  "word": "wino",
+  "aliases": []
+ },
+ {
+  "id": "k549",
+  "word": "drink z parasolką",
+  "aliases": []
+ },
+ {
+  "id": "k550",
+  "word": "herbata z cytryną",
+  "aliases": []
+ },
+ {
+  "id": "k551",
+  "word": "kawa z mlekiem",
+  "aliases": []
+ },
+ {
+  "id": "k552",
+  "word": "mleko",
+  "aliases": []
+ },
+ {
+  "id": "k553",
+  "word": "ser szwajcarski",
+  "aliases": [
+   "ser"
+  ]
+ },
+ {
+  "id": "k554",
+  "word": "masło",
+  "aliases": []
+ },
+ {
+  "id": "k555",
+  "word": "miód",
+  "aliases": []
+ },
+ {
+  "id": "k556",
+  "word": "dżem",
+  "aliases": []
+ },
+ {
+  "id": "k557",
+  "word": "ketchup",
+  "aliases": []
+ },
+ {
+  "id": "k558",
+  "word": "musztarda",
+  "aliases": []
+ },
+ {
+  "id": "k559",
+  "word": "sól",
+  "aliases": []
+ },
+ {
+  "id": "k560",
+  "word": "pieprz",
+  "aliases": []
+ },
+ {
+  "id": "k561",
+  "word": "chmura",
+  "aliases": []
+ },
+ {
+  "id": "k562",
+  "word": "deszcz",
+  "aliases": []
+ },
+ {
+  "id": "k563",
+  "word": "śnieg",
+  "aliases": []
+ },
+ {
+  "id": "k564",
+  "word": "błyskawica",
+  "aliases": [
+   "piorun"
+  ]
+ },
+ {
+  "id": "k565",
+  "word": "tornado",
+  "aliases": []
+ },
+ {
+  "id": "k566",
+  "word": "wiatr",
+  "aliases": []
+ },
+ {
+  "id": "k567",
+  "word": "mgła",
+  "aliases": []
+ },
+ {
+  "id": "k568",
+  "word": "lód",
+  "aliases": []
+ },
+ {
+  "id": "k569",
+  "word": "sopel",
+  "aliases": []
+ },
+ {
+  "id": "k570",
+  "word": "płatek śniegu",
+  "aliases": []
+ },
+ {
+  "id": "k571",
+  "word": "gwiazda",
+  "aliases": []
+ },
+ {
+  "id": "k572",
+  "word": "kometa",
+  "aliases": []
+ },
+ {
+  "id": "k573",
+  "word": "planeta",
+  "aliases": []
+ },
+ {
+  "id": "k574",
+  "word": "Saturn",
+  "aliases": []
+ },
+ {
+  "id": "k575",
+  "word": "Ziemia",
+  "aliases": []
+ },
+ {
+  "id": "k576",
+  "word": "zaćmienie słońca",
+  "aliases": [
+   "zaćmienie"
+  ]
+ },
+ {
+  "id": "k577",
+  "word": "zachód słońca",
+  "aliases": []
+ },
+ {
+  "id": "k578",
+  "word": "wschód słońca",
+  "aliases": []
+ },
+ {
+  "id": "k579",
+  "word": "noc",
+  "aliases": []
+ },
+ {
+  "id": "k580",
+  "word": "morze",
+  "aliases": []
+ },
+ {
+  "id": "k581",
+  "word": "fala",
+  "aliases": []
+ },
+ {
+  "id": "k582",
+  "word": "plaża z palmą",
+  "aliases": [
+   "palma"
+  ]
+ },
+ {
+  "id": "k583",
+  "word": "jezioro",
+  "aliases": []
+ },
+ {
+  "id": "k584",
+  "word": "rzeka",
+  "aliases": []
+ },
+ {
+  "id": "k585",
+  "word": "wyspa bezludna",
+  "aliases": []
+ },
+ {
+  "id": "k586",
+  "word": "jaskinia",
+  "aliases": []
+ },
+ {
+  "id": "k587",
+  "word": "skała",
+  "aliases": []
+ },
+ {
+  "id": "k588",
+  "word": "kamień",
+  "aliases": []
+ },
+ {
+  "id": "k589",
+  "word": "liść",
+  "aliases": []
+ },
+ {
+  "id": "k590",
+  "word": "kwiatek w doniczce",
+  "aliases": [
+   "doniczka"
+  ]
+ },
+ {
+  "id": "k591",
+  "word": "róża",
+  "aliases": []
+ },
+ {
+  "id": "k592",
+  "word": "słonecznik",
+  "aliases": []
+ },
+ {
+  "id": "k593",
+  "word": "tulipan",
+  "aliases": []
+ },
+ {
+  "id": "k594",
+  "word": "mlecz",
+  "aliases": [
+   "dmuchawiec"
+  ]
+ },
+ {
+  "id": "k595",
+  "word": "koniczyna",
+  "aliases": []
+ },
+ {
+  "id": "k596",
+  "word": "trawa",
+  "aliases": []
+ },
+ {
+  "id": "k597",
+  "word": "krzak",
+  "aliases": []
+ },
+ {
+  "id": "k598",
+  "word": "pień",
+  "aliases": []
+ },
+ {
+  "id": "k599",
+  "word": "szyszka",
+  "aliases": []
+ },
+ {
+  "id": "k600",
+  "word": "żołądź",
+  "aliases": []
+ },
+ {
+  "id": "k601",
+  "word": "kasztan",
+  "aliases": []
+ },
+ {
+  "id": "k602",
+  "word": "orzech",
+  "aliases": []
+ },
+ {
+  "id": "k603",
+  "word": "gniazdo os",
+  "aliases": [
+   "osa"
+  ]
+ },
+ {
+  "id": "k604",
+  "word": "ul",
+  "aliases": []
+ },
+ {
+  "id": "k605",
+  "word": "pajączek",
+  "aliases": []
+ },
+ {
+  "id": "k606",
+  "word": "siatka na motyle",
+  "aliases": []
+ },
+ {
+  "id": "k607",
+  "word": "wędkarz",
+  "aliases": []
+ },
+ {
+  "id": "k608",
+  "word": "myśliwy",
+  "aliases": []
+ },
+ {
+  "id": "k609",
+  "word": "strzelba",
+  "aliases": []
+ },
+ {
+  "id": "k610",
+  "word": "łuk",
+  "aliases": [
+   "łucznik"
+  ]
+ },
+ {
+  "id": "k611",
+  "word": "miecz",
+  "aliases": []
+ },
+ {
+  "id": "k612",
+  "word": "tarcza",
+  "aliases": []
+ },
+ {
+  "id": "k613",
+  "word": "zbroja",
+  "aliases": []
+ },
+ {
+  "id": "k614",
+  "word": "armata",
+  "aliases": []
+ },
+ {
+  "id": "k615",
+  "word": "pistolet na wodę",
+  "aliases": []
+ },
+ {
+  "id": "k616",
+  "word": "katapulta",
+  "aliases": []
+ },
+ {
+  "id": "k617",
+  "word": "kostka do gry",
+  "aliases": []
+ },
+ {
+  "id": "k618",
+  "word": "karty do gry",
+  "aliases": [
+   "karty"
+  ]
+ },
+ {
+  "id": "k619",
+  "word": "puzzle",
+  "aliases": []
+ },
+ {
+  "id": "k620",
+  "word": "domino",
+  "aliases": []
+ },
+ {
+  "id": "k621",
+  "word": "kostka Rubika",
+  "aliases": []
+ },
+ {
+  "id": "k622",
+  "word": "hula-hop",
+  "aliases": []
+ },
+ {
+  "id": "k623",
+  "word": "skakanka",
+  "aliases": []
+ },
+ {
+  "id": "k624",
+  "word": "piłka nożna",
+  "aliases": []
+ },
+ {
+  "id": "k625",
+  "word": "kosz do koszykówki",
+  "aliases": [
+   "koszykówka"
+  ]
+ },
+ {
+  "id": "k626",
+  "word": "rakieta tenisowa",
+  "aliases": [
+   "tenis"
+  ]
+ },
+ {
+  "id": "k627",
+  "word": "kij golfowy",
+  "aliases": [
+   "golf"
+  ]
+ },
+ {
+  "id": "k628",
+  "word": "hokej",
+  "aliases": []
+ },
+ {
+  "id": "k629",
+  "word": "ping-pong",
+  "aliases": [
+   "tenis stołowy"
+  ]
+ },
+ {
+  "id": "k630",
+  "word": "kręgle",
+  "aliases": []
+ },
+ {
+  "id": "k631",
+  "word": "bilard",
+  "aliases": []
+ },
+ {
+  "id": "k632",
+  "word": "dart",
+  "aliases": [
+   "rzutki"
+  ]
+ },
+ {
+  "id": "k633",
+  "word": "boks",
+  "aliases": []
+ },
+ {
+  "id": "k634",
+  "word": "rugby",
+  "aliases": []
+ },
+ {
+  "id": "k635",
+  "word": "siatkówka",
+  "aliases": []
+ },
+ {
+  "id": "k636",
+  "word": "podnoszenie ciężarów",
+  "aliases": [
+   "sztanga"
+  ]
+ },
+ {
+  "id": "k637",
+  "word": "bieg przez płotki",
+  "aliases": [
+   "płotki"
+  ]
+ },
+ {
+  "id": "k638",
+  "word": "skok w dal",
+  "aliases": []
+ },
+ {
+  "id": "k639",
+  "word": "skok o tyczce",
+  "aliases": []
+ },
+ {
+  "id": "k640",
+  "word": "skoki narciarskie",
+  "aliases": []
+ },
+ {
+  "id": "k641",
+  "word": "jazda konna",
+  "aliases": []
+ },
+ {
+  "id": "k642",
+  "word": "wspinaczka",
+  "aliases": []
+ },
+ {
+  "id": "k643",
+  "word": "nurkowanie",
+  "aliases": []
+ },
+ {
+  "id": "k644",
+  "word": "rafting",
+  "aliases": [
+   "spływ pontonem"
+  ]
+ },
+ {
+  "id": "k645",
+  "word": "paralotnia",
+  "aliases": []
+ },
+ {
+  "id": "k646",
+  "word": "bungee",
+  "aliases": []
+ },
+ {
+  "id": "k647",
+  "word": "spadochroniarz",
+  "aliases": []
+ },
+ {
+  "id": "k648",
+  "word": "jazda na rolkach",
+  "aliases": [
+   "rolki"
+  ]
+ },
+ {
+  "id": "k649",
+  "word": "taniec",
+  "aliases": []
+ },
+ {
+  "id": "k650",
+  "word": "balet",
+  "aliases": []
+ },
+ {
+  "id": "k651",
+  "word": "tango",
+  "aliases": []
+ },
+ {
+  "id": "k652",
+  "word": "breakdance",
+  "aliases": []
+ },
+ {
+  "id": "k654",
+  "word": "dyskoteka",
+  "aliases": []
+ },
+ {
+  "id": "k655",
+  "word": "DJ",
+  "aliases": []
+ },
+ {
+  "id": "k656",
+  "word": "orkiestra",
+  "aliases": []
+ },
+ {
+  "id": "k657",
+  "word": "dyrygent",
+  "aliases": []
+ },
+ {
+  "id": "k658",
+  "word": "skrzypce",
+  "aliases": []
+ },
+ {
+  "id": "k659",
+  "word": "flet",
+  "aliases": []
+ },
+ {
+  "id": "k660",
+  "word": "harmonijka",
+  "aliases": []
+ },
+ {
+  "id": "k661",
+  "word": "akordeon",
+  "aliases": []
+ },
+ {
+  "id": "k662",
+  "word": "saksofon",
+  "aliases": []
+ },
+ {
+  "id": "k663",
+  "word": "bęben",
+  "aliases": []
+ },
+ {
+  "id": "k664",
+  "word": "dzwon",
+  "aliases": []
+ },
+ {
+  "id": "k665",
+  "word": "gwizdek",
+  "aliases": []
+ },
+ {
+  "id": "k666",
+  "word": "megafon",
+  "aliases": []
+ },
+ {
+  "id": "k667",
+  "word": "selfie",
+  "aliases": []
+ },
+ {
+  "id": "k668",
+  "word": "telefon komórkowy",
+  "aliases": [
+   "komórka",
+   "smartfon"
+  ]
+ },
+ {
+  "id": "k669",
+  "word": "SMS",
+  "aliases": []
+ },
+ {
+  "id": "k670",
+  "word": "e-mail",
+  "aliases": [
+   "mail",
+   "list elektroniczny"
+  ]
+ },
+ {
+  "id": "k671",
+  "word": "Wi-Fi",
+  "aliases": [
+   "wifi"
+  ]
+ },
+ {
+  "id": "k672",
+  "word": "YouTube",
+  "aliases": []
+ },
+ {
+  "id": "k673",
+  "word": "hasło",
+  "aliases": []
+ },
+ {
+  "id": "k675",
+  "word": "złamane serce",
+  "aliases": []
+ },
+ {
+  "id": "k676",
+  "word": "ślub",
+  "aliases": []
+ },
+ {
+  "id": "k677",
+  "word": "rozwód",
+  "aliases": []
+ },
+ {
+  "id": "k678",
+  "word": "ciąża",
+  "aliases": []
+ },
+ {
+  "id": "k679",
+  "word": "poród",
+  "aliases": []
+ },
+ {
+  "id": "k680",
+  "word": "chrzest",
+  "aliases": []
+ },
+ {
+  "id": "k681",
+  "word": "urodziny",
+  "aliases": []
+ },
+ {
+  "id": "k682",
+  "word": "imieniny",
+  "aliases": []
+ },
+ {
+  "id": "k683",
+  "word": "sylwester",
+  "aliases": []
+ },
+ {
+  "id": "k684",
+  "word": "Wielkanoc",
+  "aliases": []
+ },
+ {
+  "id": "k685",
+  "word": "pisanka",
+  "aliases": []
+ },
+ {
+  "id": "k686",
+  "word": "zajączek wielkanocny",
+  "aliases": []
+ },
+ {
+  "id": "k687",
+  "word": "Boże Narodzenie",
+  "aliases": [
+   "święta"
+  ]
+ },
+ {
+  "id": "k688",
+  "word": "Mikołajki",
+  "aliases": []
+ },
+ {
+  "id": "k689",
+  "word": "Halloween",
+  "aliases": []
+ },
+ {
+  "id": "k690",
+  "word": "walentynki",
+  "aliases": []
+ },
+ {
+  "id": "k691",
+  "word": "dzień matki",
+  "aliases": []
+ },
+ {
+  "id": "k692",
+  "word": "wakacje",
+  "aliases": []
+ },
+ {
+  "id": "k693",
+  "word": "ferie zimowe",
+  "aliases": []
+ },
+ {
+  "id": "k694",
+  "word": "podróż poślubna",
+  "aliases": []
+ },
+ {
+  "id": "k695",
+  "word": "lot samolotem",
+  "aliases": []
+ },
+ {
+  "id": "k696",
+  "word": "odprawa na lotnisku",
+  "aliases": [
+   "odprawa"
+  ]
+ },
+ {
+  "id": "k697",
+  "word": "zgubiony bagaż",
+  "aliases": []
+ },
+ {
+  "id": "k698",
+  "word": "korek w mieście",
+  "aliases": []
+ },
+ {
+  "id": "k699",
+  "word": "mandat",
+  "aliases": []
+ },
+ {
+  "id": "k700",
+  "word": "fotoradar",
+  "aliases": []
+ },
+ {
+  "id": "k701",
+  "word": "stłuczka",
+  "aliases": []
+ },
+ {
+  "id": "k702",
+  "word": "tankowanie",
+  "aliases": []
+ },
+ {
+  "id": "k703",
+  "word": "myjnia samochodowa",
+  "aliases": [
+   "myjnia"
+  ]
+ },
+ {
+  "id": "k704",
+  "word": "przebita opona",
+  "aliases": [
+   "kapeć",
+   "guma"
+  ]
+ },
+ {
+  "id": "k705",
+  "word": "autostop",
+  "aliases": []
+ },
+ {
+  "id": "k706",
+  "word": "spanie w namiocie",
+  "aliases": []
+ },
+ {
+  "id": "k707",
+  "word": "ognisko z kiełbaskami",
+  "aliases": []
+ },
+ {
+  "id": "k708",
+  "word": "rejs",
+  "aliases": []
+ },
+ {
+  "id": "k709",
+  "word": "wędkowanie",
+  "aliases": []
+ },
+ {
+  "id": "k710",
+  "word": "zbieranie grzybów",
+  "aliases": []
+ },
+ {
+  "id": "k711",
+  "word": "sprzątanie",
+  "aliases": []
+ },
+ {
+  "id": "k712",
+  "word": "pranie",
+  "aliases": []
+ },
+ {
+  "id": "k713",
+  "word": "prasowanie",
+  "aliases": []
+ },
+ {
+  "id": "k714",
+  "word": "gotowanie",
+  "aliases": []
+ },
+ {
+  "id": "k715",
+  "word": "odkurzanie",
+  "aliases": []
+ },
+ {
+  "id": "k716",
+  "word": "koszenie trawy",
+  "aliases": []
+ },
+ {
+  "id": "k717",
+  "word": "mycie okien",
+  "aliases": []
+ },
+ {
+  "id": "k718",
+  "word": "malowanie ścian",
+  "aliases": [
+   "malowanie"
+  ]
+ },
+ {
+  "id": "k719",
+  "word": "przeprowadzka",
+  "aliases": []
+ },
+ {
+  "id": "k720",
+  "word": "remont",
+  "aliases": []
+ },
+ {
+  "id": "k721",
+  "word": "budowanie domu",
+  "aliases": []
+ },
+ {
+  "id": "k722",
+  "word": "kąpiel",
+  "aliases": []
+ },
+ {
+  "id": "k723",
+  "word": "drzemka",
+  "aliases": []
+ },
+ {
+  "id": "k724",
+  "word": "lunatykowanie",
+  "aliases": []
+ },
+ {
+  "id": "k725",
+  "word": "koszmar",
+  "aliases": []
+ },
+ {
+  "id": "k726",
+  "word": "ziewanie",
+  "aliases": []
+ },
+ {
+  "id": "k727",
+  "word": "kichanie",
+  "aliases": []
+ },
+ {
+  "id": "k728",
+  "word": "czkawka",
+  "aliases": []
+ },
+ {
+  "id": "k729",
+  "word": "płacz",
+  "aliases": []
+ },
+ {
+  "id": "k730",
+  "word": "śmiech",
+  "aliases": []
+ },
+ {
+  "id": "k731",
+  "word": "złość",
+  "aliases": []
+ },
+ {
+  "id": "k732",
+  "word": "strach",
+  "aliases": []
+ },
+ {
+  "id": "k733",
+  "word": "zdziwienie",
+  "aliases": []
+ },
+ {
+  "id": "k734",
+  "word": "wstyd",
+  "aliases": []
+ },
+ {
+  "id": "k735",
+  "word": "nuda",
+  "aliases": []
+ },
+ {
+  "id": "k736",
+  "word": "głód",
+  "aliases": []
+ },
+ {
+  "id": "k737",
+  "word": "pragnienie",
+  "aliases": []
+ },
+ {
+  "id": "k738",
+  "word": "zimno",
+  "aliases": []
+ },
+ {
+  "id": "k739",
+  "word": "upał",
+  "aliases": []
+ },
+ {
+  "id": "k740",
+  "word": "ból głowy",
+  "aliases": []
+ },
+ {
+  "id": "k741",
+  "word": "ból zęba",
+  "aliases": []
+ },
+ {
+  "id": "k742",
+  "word": "gorączka",
+  "aliases": []
+ },
+ {
+  "id": "k743",
+  "word": "katar",
+  "aliases": []
+ },
+ {
+  "id": "k744",
+  "word": "złamana noga",
+  "aliases": []
+ },
+ {
+  "id": "k745",
+  "word": "gips",
+  "aliases": []
+ },
+ {
+  "id": "k746",
+  "word": "zastrzyk",
+  "aliases": []
+ },
+ {
+  "id": "k747",
+  "word": "tabletka",
+  "aliases": []
+ },
+ {
+  "id": "k748",
+  "word": "plaster",
+  "aliases": []
+ },
+ {
+  "id": "k749",
+  "word": "termometr lekarski",
+  "aliases": []
+ },
+ {
+  "id": "k750",
+  "word": "wózek inwalidzki",
+  "aliases": []
+ },
+ {
+  "id": "k751",
+  "word": "kule",
+  "aliases": []
+ },
+ {
+  "id": "k752",
+  "word": "proteza",
+  "aliases": []
+ },
+ {
+  "id": "k753",
+  "word": "dentysta wyrywa ząb",
+  "aliases": []
+ },
+ {
+  "id": "k754",
+  "word": "fryzjer obcina włosy",
+  "aliases": [
+   "strzyżenie"
+  ]
+ },
+ {
+  "id": "k755",
+  "word": "manicure",
+  "aliases": []
+ },
+ {
+  "id": "k756",
+  "word": "masaż",
+  "aliases": []
+ },
+ {
+  "id": "k757",
+  "word": "sauna",
+  "aliases": []
+ },
+ {
+  "id": "k758",
+  "word": "joga",
+  "aliases": []
+ },
+ {
+  "id": "k759",
+  "word": "medytacja",
+  "aliases": []
+ },
+ {
+  "id": "k760",
+  "word": "siłownia z hantlami",
+  "aliases": [
+   "hantle"
+  ]
+ },
+ {
+  "id": "k761",
+  "word": "bieganie",
+  "aliases": []
+ },
+ {
+  "id": "k762",
+  "word": "spacer z psem",
+  "aliases": []
+ },
+ {
+  "id": "k763",
+  "word": "pies szczeka",
+  "aliases": []
+ },
+ {
+  "id": "k764",
+  "word": "kot mruczy",
+  "aliases": []
+ },
+ {
+  "id": "k765",
+  "word": "krowa daje mleko",
+  "aliases": [
+   "dojenie krowy",
+   "dojenie"
+  ]
+ },
+ {
+  "id": "k766",
+  "word": "kura znosi jajko",
+  "aliases": []
+ },
+ {
+  "id": "k767",
+  "word": "kogut pieje",
+  "aliases": []
+ },
+ {
+  "id": "k768",
+  "word": "owca w swetrze",
+  "aliases": []
+ },
+ {
+  "id": "k769",
+  "word": "żółw na plecach",
+  "aliases": []
  }
 ]

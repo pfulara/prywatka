@@ -2231,5 +2231,2986 @@
    "nagroda",
    "kupon"
   ]
+ },
+ {
+  "id": "t204",
+  "word": "Lekarz",
+  "forbidden": [
+   "szpital",
+   "chory",
+   "recepta",
+   "fartuch",
+   "pacjent"
+  ]
+ },
+ {
+  "id": "t205",
+  "word": "Pielęgniarka",
+  "forbidden": [
+   "szpital",
+   "zastrzyk",
+   "lekarz",
+   "pacjent",
+   "dyżur"
+  ]
+ },
+ {
+  "id": "t206",
+  "word": "Nauczyciel",
+  "forbidden": [
+   "szkoła",
+   "uczeń",
+   "lekcja",
+   "klasa",
+   "tablica"
+  ]
+ },
+ {
+  "id": "t207",
+  "word": "Kucharz",
+  "forbidden": [
+   "kuchnia",
+   "gotować",
+   "restauracja",
+   "czapka",
+   "jedzenie"
+  ]
+ },
+ {
+  "id": "t208",
+  "word": "Piekarz",
+  "forbidden": [
+   "chleb",
+   "bułka",
+   "piec",
+   "mąka",
+   "rano"
+  ]
+ },
+ {
+  "id": "t209",
+  "word": "Rolnik",
+  "forbidden": [
+   "wieś",
+   "pole",
+   "traktor",
+   "krowa",
+   "zboże"
+  ]
+ },
+ {
+  "id": "t210",
+  "word": "Pilot samolotu",
+  "forbidden": [
+   "samolot",
+   "latać",
+   "kabina",
+   "lotnisko",
+   "kapitan"
+  ]
+ },
+ {
+  "id": "t211",
+  "word": "Stewardesa",
+  "forbidden": [
+   "samolot",
+   "pasażer",
+   "lot",
+   "obsługa",
+   "wózek"
+  ]
+ },
+ {
+  "id": "t212",
+  "word": "Żołnierz",
+  "forbidden": [
+   "wojsko",
+   "mundur",
+   "karabin",
+   "armia",
+   "wojna"
+  ]
+ },
+ {
+  "id": "t213",
+  "word": "Detektyw",
+  "forbidden": [
+   "śledztwo",
+   "zagadka",
+   "Sherlock",
+   "zbrodnia",
+   "lupa"
+  ]
+ },
+ {
+  "id": "t214",
+  "word": "Sprzątaczka",
+  "forbidden": [
+   "sprzątać",
+   "mop",
+   "kurz",
+   "odkurzacz",
+   "czysto"
+  ]
+ },
+ {
+  "id": "t215",
+  "word": "Mechanik",
+  "forbidden": [
+   "samochód",
+   "naprawa",
+   "warsztat",
+   "klucz",
+   "olej"
+  ]
+ },
+ {
+  "id": "t216",
+  "word": "Hydraulik",
+  "forbidden": [
+   "rura",
+   "woda",
+   "kran",
+   "cieknie",
+   "toaleta"
+  ]
+ },
+ {
+  "id": "t217",
+  "word": "Elektryk",
+  "forbidden": [
+   "prąd",
+   "kabel",
+   "gniazdko",
+   "żarówka",
+   "kontakt"
+  ]
+ },
+ {
+  "id": "t218",
+  "word": "Weterynarz",
+  "forbidden": [
+   "zwierzę",
+   "pies",
+   "kot",
+   "lekarz",
+   "chory"
+  ]
+ },
+ {
+  "id": "t219",
+  "word": "Aktor",
+  "forbidden": [
+   "film",
+   "teatr",
+   "rola",
+   "scena",
+   "grać"
+  ]
+ },
+ {
+  "id": "t220",
+  "word": "Piosenkarz",
+  "forbidden": [
+   "śpiewać",
+   "piosenka",
+   "mikrofon",
+   "koncert",
+   "głos"
+  ]
+ },
+ {
+  "id": "t221",
+  "word": "Prezydent",
+  "forbidden": [
+   "państwo",
+   "wybory",
+   "kraj",
+   "głowa",
+   "pałac"
+  ]
+ },
+ {
+  "id": "t222",
+  "word": "Papież",
+  "forbidden": [
+   "Watykan",
+   "Rzym",
+   "kościół",
+   "biały",
+   "Jan Paweł"
+  ]
+ },
+ {
+  "id": "t223",
+  "word": "Król",
+  "forbidden": [
+   "korona",
+   "tron",
+   "zamek",
+   "królowa",
+   "władca"
+  ]
+ },
+ {
+  "id": "t224",
+  "word": "Królowa",
+  "forbidden": [
+   "król",
+   "korona",
+   "Anglia",
+   "Elżbieta",
+   "tron"
+  ]
+ },
+ {
+  "id": "t225",
+  "word": "Księżniczka",
+  "forbidden": [
+   "król",
+   "zamek",
+   "bajka",
+   "korona",
+   "książę"
+  ]
+ },
+ {
+  "id": "t226",
+  "word": "Pirat",
+  "forbidden": [
+   "statek",
+   "skarb",
+   "morze",
+   "opaska",
+   "papuga"
+  ]
+ },
+ {
+  "id": "t227",
+  "word": "Rycerz",
+  "forbidden": [
+   "zbroja",
+   "miecz",
+   "koń",
+   "zamek",
+   "średniowiecze"
+  ]
+ },
+ {
+  "id": "t228",
+  "word": "Kowboj",
+  "forbidden": [
+   "kapelusz",
+   "koń",
+   "Dziki Zachód",
+   "lasso",
+   "rewolwer"
+  ]
+ },
+ {
+  "id": "t229",
+  "word": "Astronauta",
+  "forbidden": [
+   "kosmos",
+   "rakieta",
+   "skafander",
+   "Księżyc",
+   "NASA"
+  ]
+ },
+ {
+  "id": "t230",
+  "word": "Superbohater",
+  "forbidden": [
+   "moc",
+   "peleryna",
+   "ratować",
+   "Superman",
+   "Batman"
+  ]
+ },
+ {
+  "id": "t231",
+  "word": "Klaun",
+  "forbidden": [
+   "cyrk",
+   "czerwony nos",
+   "śmieszny",
+   "peruka",
+   "balon"
+  ]
+ },
+ {
+  "id": "t232",
+  "word": "Magik",
+  "forbidden": [
+   "sztuczka",
+   "królik",
+   "kapelusz",
+   "różdżka",
+   "czary"
+  ]
+ },
+ {
+  "id": "t233",
+  "word": "Mim",
+  "forbidden": [
+   "cisza",
+   "biała twarz",
+   "niewidzialna ściana",
+   "pantomima",
+   "gest"
+  ]
+ },
+ {
+  "id": "t234",
+  "word": "Bliźniaki",
+  "forbidden": [
+   "dwa",
+   "podobni",
+   "rodzeństwo",
+   "identyczni",
+   "ciąża"
+  ]
+ },
+ {
+  "id": "t235",
+  "word": "Teść",
+  "forbidden": [
+   "żona",
+   "mąż",
+   "ojciec",
+   "rodzina",
+   "ślub"
+  ]
+ },
+ {
+  "id": "t236",
+  "word": "Wujek",
+  "forbidden": [
+   "ciocia",
+   "rodzina",
+   "brat",
+   "wesele",
+   "mama"
+  ]
+ },
+ {
+  "id": "t237",
+  "word": "Babcia",
+  "forbidden": [
+   "dziadek",
+   "wnuczek",
+   "stara",
+   "mama",
+   "rosół"
+  ]
+ },
+ {
+  "id": "t238",
+  "word": "Dziadek",
+  "forbidden": [
+   "babcia",
+   "wnuczek",
+   "stary",
+   "tata",
+   "emeryt"
+  ]
+ },
+ {
+  "id": "t239",
+  "word": "Sąsiad",
+  "forbidden": [
+   "blok",
+   "obok",
+   "dom",
+   "drzwi",
+   "ściana"
+  ]
+ },
+ {
+  "id": "t240",
+  "word": "Emeryt",
+  "forbidden": [
+   "stary",
+   "praca",
+   "emerytura",
+   "ZUS",
+   "działka"
+  ]
+ },
+ {
+  "id": "t241",
+  "word": "Nastolatek",
+  "forbidden": [
+   "młody",
+   "szkoła",
+   "bunt",
+   "telefon",
+   "trądzik"
+  ]
+ },
+ {
+  "id": "t242",
+  "word": "Influencer",
+  "forbidden": [
+   "Instagram",
+   "zdjęcia",
+   "obserwujący",
+   "reklama",
+   "internet"
+  ]
+ },
+ {
+  "id": "t243",
+  "word": "Youtuber",
+  "forbidden": [
+   "YouTube",
+   "film",
+   "kanał",
+   "subskrypcja",
+   "internet"
+  ]
+ },
+ {
+  "id": "t244",
+  "word": "Hipster",
+  "forbidden": [
+   "broda",
+   "kawa",
+   "okulary",
+   "modny",
+   "rower"
+  ]
+ },
+ {
+  "id": "t245",
+  "word": "Bałagan",
+  "forbidden": [
+   "porządek",
+   "sprzątać",
+   "pokój",
+   "nieład",
+   "rzeczy"
+  ]
+ },
+ {
+  "id": "t246",
+  "word": "Lenistwo",
+  "forbidden": [
+   "leniwy",
+   "kanapa",
+   "nic",
+   "robić",
+   "odpoczynek"
+  ]
+ },
+ {
+  "id": "t247",
+  "word": "Zazdrość",
+  "forbidden": [
+   "zazdrosny",
+   "chcieć",
+   "miłość",
+   "inny",
+   "uczucie"
+  ]
+ },
+ {
+  "id": "t248",
+  "word": "Strach",
+  "forbidden": [
+   "bać się",
+   "horror",
+   "lęk",
+   "ciemność",
+   "krzyk"
+  ]
+ },
+ {
+  "id": "t249",
+  "word": "Szczęście",
+  "forbidden": [
+   "radość",
+   "szczęśliwy",
+   "uśmiech",
+   "los",
+   "wesoły"
+  ]
+ },
+ {
+  "id": "t250",
+  "word": "Nostalgia",
+  "forbidden": [
+   "tęsknota",
+   "przeszłość",
+   "wspomnienia",
+   "dawniej",
+   "stare"
+  ]
+ },
+ {
+  "id": "t251",
+  "word": "Wstyd",
+  "forbidden": [
+   "czerwony",
+   "zawstydzony",
+   "głupio",
+   "rumieniec",
+   "wpadka"
+  ]
+ },
+ {
+  "id": "t252",
+  "word": "Plotka",
+  "forbidden": [
+   "plotkować",
+   "sąsiadka",
+   "mówić",
+   "tajemnica",
+   "słyszeć"
+  ]
+ },
+ {
+  "id": "t253",
+  "word": "Tajemnica",
+  "forbidden": [
+   "sekret",
+   "nikt",
+   "wiedzieć",
+   "ukryty",
+   "zdradzić"
+  ]
+ },
+ {
+  "id": "t254",
+  "word": "Kłamstwo",
+  "forbidden": [
+   "kłamać",
+   "prawda",
+   "nos",
+   "Pinokio",
+   "oszukać"
+  ]
+ },
+ {
+  "id": "t255",
+  "word": "Zakład",
+  "forbidden": [
+   "wygrać",
+   "stawka",
+   "przegrać",
+   "bukmacher",
+   "założyć się"
+  ]
+ },
+ {
+  "id": "t256",
+  "word": "Kłótnia",
+  "forbidden": [
+   "krzyk",
+   "sprzeczka",
+   "pokłócić",
+   "awantura",
+   "zgoda"
+  ]
+ },
+ {
+  "id": "t257",
+  "word": "Przeprosiny",
+  "forbidden": [
+   "przepraszać",
+   "przykro",
+   "błąd",
+   "wybaczyć",
+   "sorry"
+  ]
+ },
+ {
+  "id": "t258",
+  "word": "Komplement",
+  "forbidden": [
+   "ładny",
+   "miły",
+   "pochwała",
+   "mówić",
+   "piękna"
+  ]
+ },
+ {
+  "id": "t259",
+  "word": "Spóźnienie",
+  "forbidden": [
+   "późno",
+   "czas",
+   "zegarek",
+   "punktualny",
+   "autobus"
+  ]
+ },
+ {
+  "id": "t260",
+  "word": "Deadline",
+  "forbidden": [
+   "termin",
+   "praca",
+   "zdążyć",
+   "projekt",
+   "szef"
+  ]
+ },
+ {
+  "id": "t261",
+  "word": "Poniedziałek",
+  "forbidden": [
+   "tydzień",
+   "niedziela",
+   "praca",
+   "dzień",
+   "weekend"
+  ]
+ },
+ {
+  "id": "t262",
+  "word": "Weekend",
+  "forbidden": [
+   "sobota",
+   "niedziela",
+   "wolne",
+   "piątek",
+   "odpoczynek"
+  ]
+ },
+ {
+  "id": "t263",
+  "word": "Piątek",
+  "forbidden": [
+   "tydzień",
+   "weekend",
+   "trzynasty",
+   "dzień",
+   "sobota"
+  ]
+ },
+ {
+  "id": "t264",
+  "word": "Wakacje",
+  "forbidden": [
+   "lato",
+   "szkoła",
+   "urlop",
+   "morze",
+   "wolne"
+  ]
+ },
+ {
+  "id": "t265",
+  "word": "Ferie",
+  "forbidden": [
+   "zima",
+   "szkoła",
+   "wolne",
+   "narty",
+   "dwa tygodnie"
+  ]
+ },
+ {
+  "id": "t266",
+  "word": "Majówka",
+  "forbidden": [
+   "maj",
+   "grill",
+   "wolne",
+   "długi weekend",
+   "wyjazd"
+  ]
+ },
+ {
+  "id": "t267",
+  "word": "Boże Ciało",
+  "forbidden": [
+   "procesja",
+   "kwiatki",
+   "czerwiec",
+   "ołtarze",
+   "kościół"
+  ]
+ },
+ {
+  "id": "t268",
+  "word": "Wigilia",
+  "forbidden": [
+   "grudzień",
+   "kolacja",
+   "opłatek",
+   "karp",
+   "święta"
+  ]
+ },
+ {
+  "id": "t269",
+  "word": "Opłatek",
+  "forbidden": [
+   "Wigilia",
+   "łamać",
+   "życzenia",
+   "kościół",
+   "biały"
+  ]
+ },
+ {
+  "id": "t270",
+  "word": "Kolęda",
+  "forbidden": [
+   "śpiewać",
+   "święta",
+   "ksiądz",
+   "Boże Narodzenie",
+   "piosenka"
+  ]
+ },
+ {
+  "id": "t271",
+  "word": "Bombka",
+  "forbidden": [
+   "choinka",
+   "szkło",
+   "ozdoba",
+   "święta",
+   "wieszać"
+  ]
+ },
+ {
+  "id": "t272",
+  "word": "Pisanka",
+  "forbidden": [
+   "Wielkanoc",
+   "jajko",
+   "malować",
+   "kolor",
+   "koszyczek"
+  ]
+ },
+ {
+  "id": "t273",
+  "word": "Święconka",
+  "forbidden": [
+   "koszyk",
+   "Wielkanoc",
+   "kościół",
+   "jajka",
+   "sobota"
+  ]
+ },
+ {
+  "id": "t274",
+  "word": "Fajerwerki",
+  "forbidden": [
+   "sylwester",
+   "niebo",
+   "wybuch",
+   "petardy",
+   "kolorowe"
+  ]
+ },
+ {
+  "id": "t275",
+  "word": "Konfetti",
+  "forbidden": [
+   "papier",
+   "kolorowe",
+   "impreza",
+   "rzucać",
+   "sypać"
+  ]
+ },
+ {
+  "id": "t276",
+  "word": "Balon",
+  "forbidden": [
+   "powietrze",
+   "dmuchać",
+   "pęknąć",
+   "hel",
+   "urodziny"
+  ]
+ },
+ {
+  "id": "t277",
+  "word": "Świeczka",
+  "forbidden": [
+   "ogień",
+   "wosk",
+   "tort",
+   "zdmuchnąć",
+   "płomień"
+  ]
+ },
+ {
+  "id": "t278",
+  "word": "Życzenia",
+  "forbidden": [
+   "urodziny",
+   "święta",
+   "składać",
+   "zdrowie",
+   "sto lat"
+  ]
+ },
+ {
+  "id": "t279",
+  "word": "Sto lat",
+  "forbidden": [
+   "śpiewać",
+   "urodziny",
+   "piosenka",
+   "niech żyje",
+   "tort"
+  ]
+ },
+ {
+  "id": "t281",
+  "word": "Abstynent",
+  "forbidden": [
+   "alkohol",
+   "pić",
+   "nie",
+   "trzeźwy",
+   "wódka"
+  ]
+ },
+ {
+  "id": "t282",
+  "word": "Kieliszek",
+  "forbidden": [
+   "wódka",
+   "szkło",
+   "pić",
+   "toast",
+   "stół"
+  ]
+ },
+ {
+  "id": "t283",
+  "word": "Bimber",
+  "forbidden": [
+   "wódka",
+   "domowy",
+   "nielegalny",
+   "wieś",
+   "alkohol"
+  ]
+ },
+ {
+  "id": "t284",
+  "word": "Nalewka",
+  "forbidden": [
+   "wiśnie",
+   "alkohol",
+   "babcia",
+   "domowa",
+   "owoce"
+  ]
+ },
+ {
+  "id": "t285",
+  "word": "Grzaniec",
+  "forbidden": [
+   "wino",
+   "gorące",
+   "zima",
+   "przyprawy",
+   "jarmark"
+  ]
+ },
+ {
+  "id": "t286",
+  "word": "Kebab z budki",
+  "forbidden": [
+   "mięso",
+   "bułka",
+   "sos",
+   "noc",
+   "turecki"
+  ]
+ },
+ {
+  "id": "t287",
+  "word": "Hot dog",
+  "forbidden": [
+   "parówka",
+   "bułka",
+   "ketchup",
+   "Żabka",
+   "stacja"
+  ]
+ },
+ {
+  "id": "t288",
+  "word": "Zapiekanka",
+  "forbidden": [
+   "bułka",
+   "pieczarki",
+   "ser",
+   "ketchup",
+   "Kraków"
+  ]
+ },
+ {
+  "id": "t289",
+  "word": "Frytki",
+  "forbidden": [
+   "ziemniaki",
+   "smażone",
+   "McDonald’s",
+   "keczup",
+   "olej"
+  ]
+ },
+ {
+  "id": "t290",
+  "word": "Sushi",
+  "forbidden": [
+   "ryż",
+   "ryba",
+   "Japonia",
+   "surowa",
+   "pałeczki"
+  ]
+ },
+ {
+  "id": "t291",
+  "word": "Spaghetti",
+  "forbidden": [
+   "makaron",
+   "Włochy",
+   "sos",
+   "bolognese",
+   "długi"
+  ]
+ },
+ {
+  "id": "t292",
+  "word": "Naleśnik",
+  "forbidden": [
+   "ciasto",
+   "patelnia",
+   "dżem",
+   "ser",
+   "zwijać"
+  ]
+ },
+ {
+  "id": "t293",
+  "word": "Placki ziemniaczane",
+  "forbidden": [
+   "ziemniaki",
+   "smażyć",
+   "śmietana",
+   "tarka",
+   "patelnia"
+  ]
+ },
+ {
+  "id": "t294",
+  "word": "Kaszanka",
+  "forbidden": [
+   "krew",
+   "kasza",
+   "grill",
+   "kiełbasa",
+   "wieprzowa"
+  ]
+ },
+ {
+  "id": "t295",
+  "word": "Galaretka",
+  "forbidden": [
+   "drżeć",
+   "owoce",
+   "żelatyna",
+   "deser",
+   "nóżki"
+  ]
+ },
+ {
+  "id": "t296",
+  "word": "Żurek",
+  "forbidden": [
+   "zakwas",
+   "jajko",
+   "kiełbasa",
+   "zupa",
+   "Wielkanoc"
+  ]
+ },
+ {
+  "id": "t297",
+  "word": "Barszcz",
+  "forbidden": [
+   "buraki",
+   "czerwony",
+   "uszka",
+   "zupa",
+   "Wigilia"
+  ]
+ },
+ {
+  "id": "t298",
+  "word": "Kompot",
+  "forbidden": [
+   "owoce",
+   "napój",
+   "babcia",
+   "gotować",
+   "szklanka"
+  ]
+ },
+ {
+  "id": "t299",
+  "word": "Twaróg",
+  "forbidden": [
+   "ser",
+   "biały",
+   "sernik",
+   "mleko",
+   "krowa"
+  ]
+ },
+ {
+  "id": "t300",
+  "word": "Jajecznica",
+  "forbidden": [
+   "jajka",
+   "patelnia",
+   "śniadanie",
+   "smażyć",
+   "boczek"
+  ]
+ },
+ {
+  "id": "t301",
+  "word": "Majonez",
+  "forbidden": [
+   "jajko",
+   "olej",
+   "sałatka",
+   "Kielecki",
+   "biały"
+  ]
+ },
+ {
+  "id": "t302",
+  "word": "Ketchup",
+  "forbidden": [
+   "pomidory",
+   "czerwony",
+   "frytki",
+   "sos",
+   "butelka"
+  ]
+ },
+ {
+  "id": "t303",
+  "word": "Popcorn",
+  "forbidden": [
+   "kino",
+   "kukurydza",
+   "film",
+   "mikrofala",
+   "prażyć"
+  ]
+ },
+ {
+  "id": "t304",
+  "word": "Chipsy",
+  "forbidden": [
+   "ziemniaki",
+   "paczka",
+   "słone",
+   "chrupać",
+   "przekąska"
+  ]
+ },
+ {
+  "id": "t305",
+  "word": "Gumy do żucia",
+  "forbidden": [
+   "żuć",
+   "mięta",
+   "balon",
+   "kieszeń",
+   "Donald"
+  ]
+ },
+ {
+  "id": "t306",
+  "word": "Lizak",
+  "forbidden": [
+   "cukierek",
+   "patyk",
+   "lizać",
+   "słodki",
+   "dziecko"
+  ]
+ },
+ {
+  "id": "t307",
+  "word": "Wata cukrowa",
+  "forbidden": [
+   "różowa",
+   "cukier",
+   "patyk",
+   "wesołe miasteczko",
+   "chmurka"
+  ]
+ },
+ {
+  "id": "t309",
+  "word": "Kawiarnia",
+  "forbidden": [
+   "kawa",
+   "ciastko",
+   "siedzieć",
+   "latte",
+   "kelner"
+  ]
+ },
+ {
+  "id": "t310",
+  "word": "Bar mleczny",
+  "forbidden": [
+   "PRL",
+   "obiad",
+   "tani",
+   "pierogi",
+   "stołówka"
+  ]
+ },
+ {
+  "id": "t311",
+  "word": "Stołówka",
+  "forbidden": [
+   "obiad",
+   "szkoła",
+   "jedzenie",
+   "tacka",
+   "kucharka"
+  ]
+ },
+ {
+  "id": "t312",
+  "word": "Fast food",
+  "forbidden": [
+   "szybki",
+   "McDonald’s",
+   "burger",
+   "frytki",
+   "tanie"
+  ]
+ },
+ {
+  "id": "t313",
+  "word": "Restauracja",
+  "forbidden": [
+   "jedzenie",
+   "kelner",
+   "menu",
+   "stolik",
+   "rachunek"
+  ]
+ },
+ {
+  "id": "t314",
+  "word": "Rachunek",
+  "forbidden": [
+   "płacić",
+   "restauracja",
+   "kelner",
+   "pieniądze",
+   "faktura"
+  ]
+ },
+ {
+  "id": "t315",
+  "word": "Promocja",
+  "forbidden": [
+   "taniej",
+   "sklep",
+   "rabat",
+   "okazja",
+   "cena"
+  ]
+ },
+ {
+  "id": "t316",
+  "word": "Black Friday",
+  "forbidden": [
+   "zakupy",
+   "promocja",
+   "piątek",
+   "listopad",
+   "taniej"
+  ]
+ },
+ {
+  "id": "t317",
+  "word": "Paragon",
+  "forbidden": [
+   "sklep",
+   "kasa",
+   "zakupy",
+   "papier",
+   "zwrot"
+  ]
+ },
+ {
+  "id": "t318",
+  "word": "Koszyk",
+  "forbidden": [
+   "zakupy",
+   "sklep",
+   "wózek",
+   "wkładać",
+   "wiklina"
+  ]
+ },
+ {
+  "id": "t319",
+  "word": "Bankomat",
+  "forbidden": [
+   "pieniądze",
+   "karta",
+   "PIN",
+   "wypłacić",
+   "bank"
+  ]
+ },
+ {
+  "id": "t320",
+  "word": "Karta kredytowa",
+  "forbidden": [
+   "bank",
+   "płacić",
+   "plastik",
+   "PIN",
+   "dług"
+  ]
+ },
+ {
+  "id": "t321",
+  "word": "Kredyt",
+  "forbidden": [
+   "bank",
+   "pożyczka",
+   "rata",
+   "dług",
+   "mieszkanie"
+  ]
+ },
+ {
+  "id": "t322",
+  "word": "Skarbonka",
+  "forbidden": [
+   "pieniądze",
+   "świnka",
+   "oszczędzać",
+   "monety",
+   "dziecko"
+  ]
+ },
+ {
+  "id": "t323",
+  "word": "Spadek",
+  "forbidden": [
+   "testament",
+   "umrzeć",
+   "rodzina",
+   "dostać",
+   "majątek"
+  ]
+ },
+ {
+  "id": "t324",
+  "word": "Milioner",
+  "forbidden": [
+   "bogaty",
+   "pieniądze",
+   "milion",
+   "luksus",
+   "jacht"
+  ]
+ },
+ {
+  "id": "t325",
+  "word": "Bezdomny",
+  "forbidden": [
+   "dom",
+   "ulica",
+   "biedny",
+   "ławka",
+   "żebrać"
+  ]
+ },
+ {
+  "id": "t326",
+  "word": "Kasyno",
+  "forbidden": [
+   "ruletka",
+   "hazard",
+   "żetony",
+   "Las Vegas",
+   "wygrać"
+  ]
+ },
+ {
+  "id": "t327",
+  "word": "Ruletka",
+  "forbidden": [
+   "kasyno",
+   "kula",
+   "kręcić",
+   "czerwone",
+   "czarne"
+  ]
+ },
+ {
+  "id": "t328",
+  "word": "Poker",
+  "forbidden": [
+   "karty",
+   "blef",
+   "kasyno",
+   "żetony",
+   "twarz"
+  ]
+ },
+ {
+  "id": "t329",
+  "word": "Monopoly",
+  "forbidden": [
+   "gra",
+   "plansza",
+   "ulice",
+   "pieniądze",
+   "hotel"
+  ]
+ },
+ {
+  "id": "t330",
+  "word": "Chińczyk",
+  "forbidden": [
+   "gra",
+   "kostka",
+   "pionki",
+   "plansza",
+   "dom"
+  ]
+ },
+ {
+  "id": "t331",
+  "word": "Kalambury",
+  "forbidden": [
+   "rysować",
+   "zgadywać",
+   "gra",
+   "hasło",
+   "pokazywać"
+  ]
+ },
+ {
+  "id": "t332",
+  "word": "Puzzle",
+  "forbidden": [
+   "układać",
+   "kawałki",
+   "obrazek",
+   "tysiąc",
+   "pasować"
+  ]
+ },
+ {
+  "id": "t333",
+  "word": "Kostka Rubika",
+  "forbidden": [
+   "kolory",
+   "układać",
+   "kwadrat",
+   "kręcić",
+   "ścianki"
+  ]
+ },
+ {
+  "id": "t334",
+  "word": "Lego",
+  "forbidden": [
+   "klocki",
+   "budować",
+   "duńskie",
+   "plastik",
+   "zestaw"
+  ]
+ },
+ {
+  "id": "t335",
+  "word": "Lalka Barbie",
+  "forbidden": [
+   "lalka",
+   "blondynka",
+   "Ken",
+   "różowy",
+   "zabawka"
+  ]
+ },
+ {
+  "id": "t336",
+  "word": "Huśtawka",
+  "forbidden": [
+   "bujać",
+   "plac zabaw",
+   "dziecko",
+   "łańcuch",
+   "siedzieć"
+  ]
+ },
+ {
+  "id": "t337",
+  "word": "Zjeżdżalnia",
+  "forbidden": [
+   "plac zabaw",
+   "zjeżdżać",
+   "aquapark",
+   "dziecko",
+   "w dół"
+  ]
+ },
+ {
+  "id": "t338",
+  "word": "Trampolina",
+  "forbidden": [
+   "skakać",
+   "wysoko",
+   "ogród",
+   "sprężyna",
+   "odbijać"
+  ]
+ },
+ {
+  "id": "t339",
+  "word": "Piaskownica",
+  "forbidden": [
+   "piasek",
+   "dziecko",
+   "łopatka",
+   "babki",
+   "plac zabaw"
+  ]
+ },
+ {
+  "id": "t340",
+  "word": "Chowany",
+  "forbidden": [
+   "szukać",
+   "chować",
+   "zabawa",
+   "liczyć",
+   "znaleźć"
+  ]
+ },
+ {
+  "id": "t341",
+  "word": "Berek",
+  "forbidden": [
+   "gonić",
+   "zabawa",
+   "dotknąć",
+   "uciekać",
+   "dziecko"
+  ]
+ },
+ {
+  "id": "t342",
+  "word": "Klasy",
+  "forbidden": [
+   "skakać",
+   "kreda",
+   "zabawa",
+   "kwadraty",
+   "podwórko"
+  ]
+ },
+ {
+  "id": "t343",
+  "word": "Gra w butelkę",
+  "forbidden": [
+   "kręcić",
+   "pocałunek",
+   "impreza",
+   "zabawa",
+   "butelka"
+  ]
+ },
+ {
+  "id": "t344",
+  "word": "Twister",
+  "forbidden": [
+   "kolory",
+   "ręce",
+   "nogi",
+   "mata",
+   "gra"
+  ]
+ },
+ {
+  "id": "t346",
+  "word": "Koncert",
+  "forbidden": [
+   "muzyka",
+   "scena",
+   "zespół",
+   "bilety",
+   "publiczność"
+  ]
+ },
+ {
+  "id": "t347",
+  "word": "Festiwal",
+  "forbidden": [
+   "muzyka",
+   "lato",
+   "namiot",
+   "Opole",
+   "scena"
+  ]
+ },
+ {
+  "id": "t348",
+  "word": "Eurowizja",
+  "forbidden": [
+   "piosenka",
+   "konkurs",
+   "Europa",
+   "punkty",
+   "głosowanie"
+  ]
+ },
+ {
+  "id": "t349",
+  "word": "Opera",
+  "forbidden": [
+   "śpiewać",
+   "teatr",
+   "soprany",
+   "wysokie",
+   "aria"
+  ]
+ },
+ {
+  "id": "t350",
+  "word": "Balet",
+  "forbidden": [
+   "taniec",
+   "baletnica",
+   "palce",
+   "Jezioro łabędzie",
+   "scena"
+  ]
+ },
+ {
+  "id": "t351",
+  "word": "Cyrk",
+  "forbidden": [
+   "klaun",
+   "namiot",
+   "akrobata",
+   "lew",
+   "arena"
+  ]
+ },
+ {
+  "id": "t352",
+  "word": "Wesołe miasteczko",
+  "forbidden": [
+   "karuzela",
+   "kolejka",
+   "zabawa",
+   "wata",
+   "bilet"
+  ]
+ },
+ {
+  "id": "t353",
+  "word": "Diabelski młyn",
+  "forbidden": [
+   "koło",
+   "wysoko",
+   "kręcić",
+   "wesołe miasteczko",
+   "Londyn"
+  ]
+ },
+ {
+  "id": "t354",
+  "word": "Rollercoaster",
+  "forbidden": [
+   "kolejka",
+   "szybko",
+   "krzyk",
+   "pętla",
+   "wesołe miasteczko"
+  ]
+ },
+ {
+  "id": "t355",
+  "word": "Aquapark",
+  "forbidden": [
+   "woda",
+   "zjeżdżalnia",
+   "basen",
+   "kąpielówki",
+   "fale"
+  ]
+ },
+ {
+  "id": "t356",
+  "word": "Kemping",
+  "forbidden": [
+   "namiot",
+   "przyczepa",
+   "wakacje",
+   "las",
+   "biwak"
+  ]
+ },
+ {
+  "id": "t357",
+  "word": "Plecak",
+  "forbidden": [
+   "nosić",
+   "plecy",
+   "szkoła",
+   "turysta",
+   "torba"
+  ]
+ },
+ {
+  "id": "t358",
+  "word": "Mapa",
+  "forbidden": [
+   "droga",
+   "kraj",
+   "kompas",
+   "papier",
+   "GPS"
+  ]
+ },
+ {
+  "id": "t359",
+  "word": "GPS",
+  "forbidden": [
+   "nawigacja",
+   "droga",
+   "mapa",
+   "samochód",
+   "satelita"
+  ]
+ },
+ {
+  "id": "t360",
+  "word": "Kierowca",
+  "forbidden": [
+   "samochód",
+   "jechać",
+   "prawo jazdy",
+   "kierownica",
+   "droga"
+  ]
+ },
+ {
+  "id": "t361",
+  "word": "Stłuczka",
+  "forbidden": [
+   "samochód",
+   "wypadek",
+   "zderzenie",
+   "ubezpieczenie",
+   "policja"
+  ]
+ },
+ {
+  "id": "t362",
+  "word": "Pasy bezpieczeństwa",
+  "forbidden": [
+   "samochód",
+   "zapiąć",
+   "bezpieczeństwo",
+   "wypadek",
+   "kierowca"
+  ]
+ },
+ {
+  "id": "t363",
+  "word": "Opona",
+  "forbidden": [
+   "koło",
+   "samochód",
+   "guma",
+   "przebita",
+   "zmiana"
+  ]
+ },
+ {
+  "id": "t364",
+  "word": "Benzyna",
+  "forbidden": [
+   "paliwo",
+   "stacja",
+   "samochód",
+   "tankować",
+   "litr"
+  ]
+ },
+ {
+  "id": "t365",
+  "word": "Parkowanie",
+  "forbidden": [
+   "parking",
+   "miejsce",
+   "samochód",
+   "tyłem",
+   "zaparkować"
+  ]
+ },
+ {
+  "id": "t366",
+  "word": "Metro",
+  "forbidden": [
+   "pociąg",
+   "podziemny",
+   "Warszawa",
+   "stacja",
+   "linia"
+  ]
+ },
+ {
+  "id": "t367",
+  "word": "Lotnisko",
+  "forbidden": [
+   "samolot",
+   "odprawa",
+   "lot",
+   "bagaż",
+   "odlot"
+  ]
+ },
+ {
+  "id": "t368",
+  "word": "Bagaż podręczny",
+  "forbidden": [
+   "walizka",
+   "samolot",
+   "kabina",
+   "limit",
+   "torba"
+  ]
+ },
+ {
+  "id": "t369",
+  "word": "Pociąg Intercity",
+  "forbidden": [
+   "PKP",
+   "szybki",
+   "wagon",
+   "bilet",
+   "stacja"
+  ]
+ },
+ {
+  "id": "t370",
+  "word": "Konduktor",
+  "forbidden": [
+   "bilet",
+   "pociąg",
+   "kontrola",
+   "kasować",
+   "PKP"
+  ]
+ },
+ {
+  "id": "t371",
+  "word": "Statek pasażerski",
+  "forbidden": [
+   "morze",
+   "rejs",
+   "kapitan",
+   "płynąć",
+   "kabina"
+  ]
+ },
+ {
+  "id": "t372",
+  "word": "Prom",
+  "forbidden": [
+   "statek",
+   "samochód",
+   "przeprawa",
+   "Szwecja",
+   "morze"
+  ]
+ },
+ {
+  "id": "t373",
+  "word": "Kajak",
+  "forbidden": [
+   "wiosło",
+   "rzeka",
+   "płynąć",
+   "łódka",
+   "spływ"
+  ]
+ },
+ {
+  "id": "t374",
+  "word": "Żagle",
+  "forbidden": [
+   "wiatr",
+   "łódź",
+   "Mazury",
+   "maszt",
+   "płynąć"
+  ]
+ },
+ {
+  "id": "t375",
+  "word": "Hulajnoga elektryczna",
+  "forbidden": [
+   "jeździć",
+   "miasto",
+   "prąd",
+   "chodnik",
+   "wynajem"
+  ]
+ },
+ {
+  "id": "t376",
+  "word": "Deskorolka",
+  "forbidden": [
+   "jeździć",
+   "kółka",
+   "deska",
+   "skatepark",
+   "trik"
+  ]
+ },
+ {
+  "id": "t377",
+  "word": "Rolki",
+  "forbidden": [
+   "jeździć",
+   "kółka",
+   "buty",
+   "łyżwy",
+   "park"
+  ]
+ },
+ {
+  "id": "t378",
+  "word": "Sanki",
+  "forbidden": [
+   "śnieg",
+   "zjeżdżać",
+   "górka",
+   "zima",
+   "ciągnąć"
+  ]
+ },
+ {
+  "id": "t380",
+  "word": "Śnieżka",
+  "forbidden": [
+   "śnieg",
+   "rzucać",
+   "kula",
+   "bitwa",
+   "zima"
+  ]
+ },
+ {
+  "id": "t381",
+  "word": "Igloo",
+  "forbidden": [
+   "śnieg",
+   "lód",
+   "dom",
+   "Eskimos",
+   "zimno"
+  ]
+ },
+ {
+  "id": "t382",
+  "word": "Sopel",
+  "forbidden": [
+   "lód",
+   "dach",
+   "zima",
+   "zwisać",
+   "zimno"
+  ]
+ },
+ {
+  "id": "t383",
+  "word": "Mróz",
+  "forbidden": [
+   "zimno",
+   "zima",
+   "temperatura",
+   "minus",
+   "lód"
+  ]
+ },
+ {
+  "id": "t384",
+  "word": "Upał",
+  "forbidden": [
+   "gorąco",
+   "lato",
+   "słońce",
+   "pot",
+   "temperatura"
+  ]
+ },
+ {
+  "id": "t385",
+  "word": "Klimatyzacja",
+  "forbidden": [
+   "chłodzić",
+   "zimno",
+   "lato",
+   "urządzenie",
+   "upał"
+  ]
+ },
+ {
+  "id": "t386",
+  "word": "Wentylator",
+  "forbidden": [
+   "wiatr",
+   "chłodzić",
+   "łopatki",
+   "kręcić",
+   "lato"
+  ]
+ },
+ {
+  "id": "t387",
+  "word": "Parasolka",
+  "forbidden": [
+   "deszcz",
+   "mokro",
+   "otwierać",
+   "chronić",
+   "pogoda"
+  ]
+ },
+ {
+  "id": "t388",
+  "word": "Tęczowa flaga",
+  "forbidden": [
+   "kolory",
+   "tęcza",
+   "parada",
+   "duma",
+   "flaga"
+  ]
+ },
+ {
+  "id": "t389",
+  "word": "Krem do opalania",
+  "forbidden": [
+   "słońce",
+   "plaża",
+   "skóra",
+   "filtr",
+   "smarować"
+  ]
+ },
+ {
+  "id": "t390",
+  "word": "Okulary przeciwsłoneczne",
+  "forbidden": [
+   "słońce",
+   "ciemne",
+   "oczy",
+   "lato",
+   "nosić"
+  ]
+ },
+ {
+  "id": "t391",
+  "word": "Leżak",
+  "forbidden": [
+   "plaża",
+   "leżeć",
+   "krzesło",
+   "odpoczywać",
+   "basen"
+  ]
+ },
+ {
+  "id": "t392",
+  "word": "Parawan",
+  "forbidden": [
+   "plaża",
+   "Bałtyk",
+   "wiatr",
+   "zasłona",
+   "Polacy"
+  ]
+ },
+ {
+  "id": "t393",
+  "word": "Gofry",
+  "forbidden": [
+   "bita śmietana",
+   "nad morzem",
+   "ciasto",
+   "owoce",
+   "słodkie"
+  ]
+ },
+ {
+  "id": "t394",
+  "word": "Ryba z frytkami",
+  "forbidden": [
+   "morze",
+   "smażona",
+   "dorsz",
+   "nad morzem",
+   "obiad"
+  ]
+ },
+ {
+  "id": "t395",
+  "word": "Mewa",
+  "forbidden": [
+   "ptak",
+   "morze",
+   "krzyk",
+   "frytki",
+   "plaża"
+  ]
+ },
+ {
+  "id": "t396",
+  "word": "Bursztyn",
+  "forbidden": [
+   "Bałtyk",
+   "kamień",
+   "żółty",
+   "biżuteria",
+   "plaża"
+  ]
+ },
+ {
+  "id": "t397",
+  "word": "Latarnia morska",
+  "forbidden": [
+   "światło",
+   "morze",
+   "statek",
+   "wieża",
+   "wybrzeże"
+  ]
+ },
+ {
+  "id": "t398",
+  "word": "Kosmita",
+  "forbidden": [
+   "UFO",
+   "planeta",
+   "zielony",
+   "kosmos",
+   "obcy"
+  ]
+ },
+ {
+  "id": "t399",
+  "word": "UFO",
+  "forbidden": [
+   "kosmita",
+   "latający",
+   "spodek",
+   "niebo",
+   "obcy"
+  ]
+ },
+ {
+  "id": "t400",
+  "word": "Dinozaur",
+  "forbidden": [
+   "wymarły",
+   "T-rex",
+   "jajo",
+   "Jurassic",
+   "prehistoria"
+  ]
+ },
+ {
+  "id": "t401",
+  "word": "Mamut",
+  "forbidden": [
+   "słoń",
+   "futro",
+   "kły",
+   "wymarły",
+   "lód"
+  ]
+ },
+ {
+  "id": "t402",
+  "word": "Jednorożec",
+  "forbidden": [
+   "koń",
+   "róg",
+   "tęcza",
+   "bajka",
+   "magiczny"
+  ]
+ },
+ {
+  "id": "t403",
+  "word": "Syrena",
+  "forbidden": [
+   "ryba",
+   "ogon",
+   "morze",
+   "Warszawa",
+   "kobieta"
+  ]
+ },
+ {
+  "id": "t404",
+  "word": "Wilkołak",
+  "forbidden": [
+   "wilk",
+   "księżyc",
+   "pełnia",
+   "człowiek",
+   "wyć"
+  ]
+ },
+ {
+  "id": "t405",
+  "word": "Zombie",
+  "forbidden": [
+   "trup",
+   "mózg",
+   "chodzić",
+   "apokalipsa",
+   "żywy"
+  ]
+ },
+ {
+  "id": "t406",
+  "word": "Mumia",
+  "forbidden": [
+   "Egipt",
+   "bandaże",
+   "faraon",
+   "grób",
+   "piramida"
+  ]
+ },
+ {
+  "id": "t407",
+  "word": "Piramida",
+  "forbidden": [
+   "Egipt",
+   "faraon",
+   "trójkąt",
+   "kamień",
+   "Gizy"
+  ]
+ },
+ {
+  "id": "t408",
+  "word": "Wieża Eiffla",
+  "forbidden": [
+   "Paryż",
+   "Francja",
+   "wysoka",
+   "metal",
+   "wieża"
+  ]
+ },
+ {
+  "id": "t409",
+  "word": "Koloseum",
+  "forbidden": [
+   "Rzym",
+   "gladiatorzy",
+   "Włochy",
+   "arena",
+   "starożytny"
+  ]
+ },
+ {
+  "id": "t410",
+  "word": "Statua Wolności",
+  "forbidden": [
+   "Nowy Jork",
+   "Ameryka",
+   "pochodnia",
+   "zielona",
+   "pomnik"
+  ]
+ },
+ {
+  "id": "t411",
+  "word": "Wawel",
+  "forbidden": [
+   "Kraków",
+   "zamek",
+   "smok",
+   "król",
+   "wzgórze"
+  ]
+ },
+ {
+  "id": "t412",
+  "word": "Smok Wawelski",
+  "forbidden": [
+   "Kraków",
+   "Wawel",
+   "baran",
+   "siarka",
+   "Szewczyk"
+  ]
+ },
+ {
+  "id": "t413",
+  "word": "Syrenka warszawska",
+  "forbidden": [
+   "Warszawa",
+   "pomnik",
+   "miecz",
+   "tarcza",
+   "ryba"
+  ]
+ },
+ {
+  "id": "t414",
+  "word": "Pałac Kultury",
+  "forbidden": [
+   "Warszawa",
+   "wieżowiec",
+   "Stalin",
+   "PRL",
+   "wysoki"
+  ]
+ },
+ {
+  "id": "t415",
+  "word": "Malbork",
+  "forbidden": [
+   "zamek",
+   "krzyżacy",
+   "cegła",
+   "Nogat",
+   "twierdza"
+  ]
+ },
+ {
+  "id": "t416",
+  "word": "Wieliczka",
+  "forbidden": [
+   "kopalnia",
+   "sól",
+   "Kraków",
+   "pod ziemią",
+   "kaplica"
+  ]
+ },
+ {
+  "id": "t417",
+  "word": "Hel",
+  "forbidden": [
+   "półwysep",
+   "morze",
+   "foki",
+   "Bałtyk",
+   "cypel"
+  ]
+ },
+ {
+  "id": "t418",
+  "word": "Giewont",
+  "forbidden": [
+   "Tatry",
+   "krzyż",
+   "góra",
+   "śpiący rycerz",
+   "Zakopane"
+  ]
+ },
+ {
+  "id": "t419",
+  "word": "Morskie Oko",
+  "forbidden": [
+   "Tatry",
+   "jezioro",
+   "Zakopane",
+   "góry",
+   "szlak"
+  ]
+ },
+ {
+  "id": "t420",
+  "word": "Krupówki",
+  "forbidden": [
+   "Zakopane",
+   "ulica",
+   "deptak",
+   "oscypki",
+   "turyści"
+  ]
+ },
+ {
+  "id": "t421",
+  "word": "Gdańsk",
+  "forbidden": [
+   "morze",
+   "Neptun",
+   "Motława",
+   "Westerplatte",
+   "stocznia"
+  ]
+ },
+ {
+  "id": "t422",
+  "word": "Poznań",
+  "forbidden": [
+   "koziołki",
+   "rogale",
+   "Warta",
+   "Lech",
+   "Wielkopolska"
+  ]
+ },
+ {
+  "id": "t423",
+  "word": "Wrocław",
+  "forbidden": [
+   "krasnale",
+   "Odra",
+   "rynek",
+   "Dolny Śląsk",
+   "mosty"
+  ]
+ },
+ {
+  "id": "t424",
+  "word": "Toruń",
+  "forbidden": [
+   "pierniki",
+   "Kopernik",
+   "Wisła",
+   "krzywa wieża",
+   "starówka"
+  ]
+ },
+ {
+  "id": "t425",
+  "word": "Częstochowa",
+  "forbidden": [
+   "Jasna Góra",
+   "obraz",
+   "pielgrzymka",
+   "Matka Boska",
+   "klasztor"
+  ]
+ },
+ {
+  "id": "t426",
+  "word": "Bieszczady",
+  "forbidden": [
+   "góry",
+   "połoniny",
+   "wschód",
+   "dzikie",
+   "Bieszczadzki"
+  ]
+ },
+ {
+  "id": "t427",
+  "word": "Puszcza Białowieska",
+  "forbidden": [
+   "żubr",
+   "las",
+   "Podlasie",
+   "stary",
+   "park"
+  ]
+ },
+ {
+  "id": "t428",
+  "word": "Ameryka",
+  "forbidden": [
+   "USA",
+   "Stany",
+   "Nowy Jork",
+   "dolar",
+   "kontynent"
+  ]
+ },
+ {
+  "id": "t429",
+  "word": "Anglia",
+  "forbidden": [
+   "Londyn",
+   "królowa",
+   "herbata",
+   "Wielka Brytania",
+   "angielski"
+  ]
+ },
+ {
+  "id": "t430",
+  "word": "Niemcy",
+  "forbidden": [
+   "Berlin",
+   "piwo",
+   "niemiecki",
+   "sąsiad",
+   "autostrada"
+  ]
+ },
+ {
+  "id": "t431",
+  "word": "Grecja",
+  "forbidden": [
+   "Ateny",
+   "wyspy",
+   "oliwki",
+   "gyros",
+   "Zeus"
+  ]
+ },
+ {
+  "id": "t432",
+  "word": "Turcja",
+  "forbidden": [
+   "Stambuł",
+   "kebab",
+   "all inclusive",
+   "wakacje",
+   "lira"
+  ]
+ },
+ {
+  "id": "t433",
+  "word": "Chorwacja",
+  "forbidden": [
+   "Adriatyk",
+   "Dubrownik",
+   "wakacje",
+   "morze",
+   "Split"
+  ]
+ },
+ {
+  "id": "t434",
+  "word": "Czechy",
+  "forbidden": [
+   "Praga",
+   "knedliki",
+   "piwo",
+   "sąsiad",
+   "Czesi"
+  ]
+ },
+ {
+  "id": "t435",
+  "word": "Chiny",
+  "forbidden": [
+   "Pekin",
+   "mur",
+   "ryż",
+   "pałeczki",
+   "Azja"
+  ]
+ },
+ {
+  "id": "t436",
+  "word": "Indie",
+  "forbidden": [
+   "Delhi",
+   "curry",
+   "Ganges",
+   "słoń",
+   "Bollywood"
+  ]
+ },
+ {
+  "id": "t437",
+  "word": "Afryka",
+  "forbidden": [
+   "kontynent",
+   "safari",
+   "lew",
+   "gorąco",
+   "Sahara"
+  ]
+ },
+ {
+  "id": "t438",
+  "word": "Australia",
+  "forbidden": [
+   "kangur",
+   "koala",
+   "Sydney",
+   "kontynent",
+   "daleko"
+  ]
+ },
+ {
+  "id": "t439",
+  "word": "Brazylia",
+  "forbidden": [
+   "samba",
+   "karnawał",
+   "Rio",
+   "piłka",
+   "Amazonka"
+  ]
+ },
+ {
+  "id": "t440",
+  "word": "Meksyk",
+  "forbidden": [
+   "sombrero",
+   "tequila",
+   "tacos",
+   "Ameryka",
+   "pustynia"
+  ]
+ },
+ {
+  "id": "t441",
+  "word": "Kanada",
+  "forbidden": [
+   "klon",
+   "niedźwiedź",
+   "Toronto",
+   "hokej",
+   "zimno"
+  ]
+ },
+ {
+  "id": "t442",
+  "word": "Islandia",
+  "forbidden": [
+   "wyspa",
+   "gejzer",
+   "wulkan",
+   "zimno",
+   "zorza"
+  ]
+ },
+ {
+  "id": "t443",
+  "word": "Zorza polarna",
+  "forbidden": [
+   "niebo",
+   "światło",
+   "zielona",
+   "północ",
+   "noc"
+  ]
+ },
+ {
+  "id": "t444",
+  "word": "Gwiazda spadająca",
+  "forbidden": [
+   "niebo",
+   "życzenie",
+   "noc",
+   "meteor",
+   "lecieć"
+  ]
+ },
+ {
+  "id": "t445",
+  "word": "Teleskop",
+  "forbidden": [
+   "gwiazdy",
+   "patrzeć",
+   "niebo",
+   "astronom",
+   "lornetka"
+  ]
+ },
+ {
+  "id": "t446",
+  "word": "Mikrofala",
+  "forbidden": [
+   "podgrzewać",
+   "kuchnia",
+   "minuty",
+   "pizza",
+   "piszczeć"
+  ]
+ },
+ {
+  "id": "t447",
+  "word": "Zmywarka",
+  "forbidden": [
+   "naczynia",
+   "myć",
+   "kuchnia",
+   "tabletka",
+   "talerze"
+  ]
+ },
+ {
+  "id": "t448",
+  "word": "Ekspres do kawy",
+  "forbidden": [
+   "kawa",
+   "robić",
+   "kuchnia",
+   "kapsułki",
+   "maszyna"
+  ]
+ },
+ {
+  "id": "t449",
+  "word": "Czajnik",
+  "forbidden": [
+   "woda",
+   "gotować",
+   "herbata",
+   "gwizdać",
+   "kuchnia"
+  ]
+ },
+ {
+  "id": "t450",
+  "word": "Toster",
+  "forbidden": [
+   "chleb",
+   "grzanki",
+   "tost",
+   "pieczywo",
+   "wyskakiwać"
+  ]
+ },
+ {
+  "id": "t451",
+  "word": "Suszarka",
+  "forbidden": [
+   "włosy",
+   "suszyć",
+   "gorące",
+   "powietrze",
+   "łazienka"
+  ]
+ },
+ {
+  "id": "t452",
+  "word": "Lokówka",
+  "forbidden": [
+   "włosy",
+   "loki",
+   "kręcić",
+   "gorąca",
+   "fryzura"
+  ]
+ },
+ {
+  "id": "t453",
+  "word": "Pasta do zębów",
+  "forbidden": [
+   "myć",
+   "zęby",
+   "szczoteczka",
+   "tubka",
+   "mięta"
+  ]
+ },
+ {
+  "id": "t455",
+  "word": "Kapcie",
+  "forbidden": [
+   "buty",
+   "dom",
+   "stopy",
+   "miękkie",
+   "ciepłe"
+  ]
+ },
+ {
+  "id": "t456",
+  "word": "Piżama",
+  "forbidden": [
+   "spać",
+   "noc",
+   "ubranie",
+   "łóżko",
+   "koszula"
+  ]
+ },
+ {
+  "id": "t457",
+  "word": "Szlafrok",
+  "forbidden": [
+   "łazienka",
+   "ciepły",
+   "ubrać",
+   "kąpiel",
+   "frotte"
+  ]
+ },
+ {
+  "id": "t459",
+  "word": "Drzemka",
+  "forbidden": [
+   "spać",
+   "krótko",
+   "popołudnie",
+   "kanapa",
+   "sen"
+  ]
+ },
+ {
+  "id": "t460",
+  "word": "Bezsenność",
+  "forbidden": [
+   "spać",
+   "noc",
+   "nie",
+   "owce",
+   "sen"
+  ]
+ },
+ {
+  "id": "t461",
+  "word": "Lunatyk",
+  "forbidden": [
+   "spać",
+   "chodzić",
+   "noc",
+   "sen",
+   "księżyc"
+  ]
+ },
+ {
+  "id": "t462",
+  "word": "Koszmar",
+  "forbidden": [
+   "sen",
+   "straszny",
+   "noc",
+   "budzić",
+   "strach"
+  ]
+ },
+ {
+  "id": "t463",
+  "word": "Ładowarka",
+  "forbidden": [
+   "telefon",
+   "bateria",
+   "kabel",
+   "prąd",
+   "gniazdko"
+  ]
+ },
+ {
+  "id": "t464",
+  "word": "Powerbank",
+  "forbidden": [
+   "bateria",
+   "telefon",
+   "ładować",
+   "przenośny",
+   "prąd"
+  ]
+ },
+ {
+  "id": "t465",
+  "word": "Słuchawki",
+  "forbidden": [
+   "muzyka",
+   "uszy",
+   "słuchać",
+   "bezprzewodowe",
+   "kabel"
+  ]
+ },
+ {
+  "id": "t466",
+  "word": "Emotikona",
+  "forbidden": [
+   "buźka",
+   "wiadomość",
+   "uśmiech",
+   "telefon",
+   "ikona"
+  ]
+ },
+ {
+  "id": "t467",
+  "word": "Memy",
+  "forbidden": [
+   "internet",
+   "śmieszne",
+   "obrazek",
+   "żart",
+   "udostępniać"
+  ]
+ },
+ {
+  "id": "t468",
+  "word": "Hejt",
+  "forbidden": [
+   "internet",
+   "komentarz",
+   "nienawiść",
+   "hejter",
+   "obrażać"
+  ]
+ },
+ {
+  "id": "t469",
+  "word": "Lajk",
+  "forbidden": [
+   "Facebook",
+   "kciuk",
+   "polubić",
+   "serduszko",
+   "internet"
+  ]
+ },
+ {
+  "id": "t470",
+  "word": "Netflix",
+  "forbidden": [
+   "serial",
+   "film",
+   "oglądać",
+   "streaming",
+   "subskrypcja"
+  ]
+ },
+ {
+  "id": "t471",
+  "word": "Serial",
+  "forbidden": [
+   "odcinek",
+   "telewizja",
+   "sezon",
+   "oglądać",
+   "Netflix"
+  ]
+ },
+ {
+  "id": "t472",
+  "word": "Reklama",
+  "forbidden": [
+   "telewizja",
+   "przerwa",
+   "produkt",
+   "kupić",
+   "spot"
+  ]
+ },
+ {
+  "id": "t473",
+  "word": "Pogoda w telewizji",
+  "forbidden": [
+   "prognoza",
+   "deszcz",
+   "słońce",
+   "pogodynka",
+   "jutro"
+  ]
+ },
+ {
+  "id": "t474",
+  "word": "Teleturniej",
+  "forbidden": [
+   "nagroda",
+   "pytanie",
+   "telewizja",
+   "Familiada",
+   "prowadzący"
+  ]
+ },
+ {
+  "id": "t475",
+  "word": "Familiada",
+  "forbidden": [
+   "Strasburger",
+   "pytania",
+   "teleturniej",
+   "rodziny",
+   "ankieta"
+  ]
+ },
+ {
+  "id": "t476",
+  "word": "Milionerzy",
+  "forbidden": [
+   "teleturniej",
+   "milion",
+   "pytanie",
+   "koło ratunkowe",
+   "Urbański"
+  ]
+ },
+ {
+  "id": "t477",
+  "word": "Kabaret",
+  "forbidden": [
+   "śmieszny",
+   "skecz",
+   "scena",
+   "żart",
+   "występ"
+  ]
+ },
+ {
+  "id": "t478",
+  "word": "Stand-up",
+  "forbidden": [
+   "żart",
+   "mikrofon",
+   "komik",
+   "scena",
+   "śmieszny"
+  ]
+ },
+ {
+  "id": "t479",
+  "word": "Kawał",
+  "forbidden": [
+   "żart",
+   "śmieszny",
+   "opowiadać",
+   "puenta",
+   "dowcip"
+  ]
+ },
+ {
+  "id": "t480",
+  "word": "Suchar",
+  "forbidden": [
+   "żart",
+   "słaby",
+   "śmieszny",
+   "tata",
+   "dowcip"
+  ]
  }
 ]
