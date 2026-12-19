@@ -4,6 +4,7 @@ import type { AnislowaPlayerView, AnislowaScreenView } from "./anislowa";
 import type { SlowozaslowoPlayerView, SlowozaslowoScreenView } from "./slowozaslowo";
 import type { DobranockaPlayerView, DobranockaScreenView } from "./dobranocka";
 import type { KalamburyPlayerView, KalamburyScreenView } from "./kalambury";
+import type { LiteraPlayerView, LiteraScreenView } from "./litera";
 import type { MelodiaPlayerView, MelodiaScreenView } from "./melodia";
 import type { NaokoPlayerView, NaokoScreenView } from "./naoko";
 import type { JednymglosemPlayerView, JednymglosemScreenView } from "./jednymglosem";
@@ -97,6 +98,7 @@ export interface ScreenState extends RoomState {
     | DobranockaScreenView
     | AnislowaScreenView
     | SlowozaslowoScreenView
+    | LiteraScreenView
     | null;
 }
 export interface PlayerState extends RoomState {
@@ -115,6 +117,7 @@ export interface PlayerState extends RoomState {
     | DobranockaPlayerView
     | AnislowaPlayerView
     | SlowozaslowoPlayerView
+    | LiteraPlayerView
     | null;
 }
 

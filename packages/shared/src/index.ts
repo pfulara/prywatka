@@ -14,3 +14,4 @@ export * from "./dobranocka";
 export * from "./teams";
 export * from "./anislowa";
 export * from "./slowozaslowo";
+export * from "./litera";

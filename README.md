@@ -17,7 +17,7 @@ Pytanie i odpowiedzi są na telewizorze, a telefon jest pilotem z dużymi przyci
   <img src="apps/web/public/zrzuty/quiz-telefon.png" alt="Te same odpowiedzi na telefonie" width="25%">
 </p>
 
-Gier jest 12:
+Gier jest 13:
 
 | Gra | Na czym polega | Od ilu osób |
 |---|---|---|
@@ -32,6 +32,7 @@ Gier jest 12:
 | Co to za nuta? | osiem sekund piosenki i cztery tytuły | 2 |
 | Słowo za słowo | drużynowo: naprowadzasz swoich jednym słowem | 4 |
 | Jednym głosem | punkty za odpowiedź taką jak u innych | 3 |
+| Litera po literze | odsłaniacie hasło po literze, a ryzyko się opłaca | 2 |
 | Po dobranocce | karty z odpowiedziami, tylko dla dorosłych | 3 |
 
 <p>
@@ -42,6 +43,10 @@ Gier jest 12:
 W „Słowo za słowo” po jednej osobie z każdej drużyny zna to samo hasło. Podpowiadają na zmianę, po jednym słowie, a lista podpowiedzi rośnie, aż któraś drużyna zgadnie. Na turę jest 90 sekund. Gospodarz ma na telefonie przyciski „Przyznaj punkt” i „Zakończ turę”.
 
 ![Słowo za słowo: lista podpowiedzi obu drużyn](apps/web/public/zrzuty/slowo-za-slowo.png)
+
+W „Litera po literze” każdy gra za siebie. W swojej turze masz 30 sekund na jeden ruch: litera albo całe hasło. Im mniej liter widać, tym więcej punktów w puli, ale złe hasło wyklucza do następnego.
+
+![Litera po literze: odsłonięte litery, pudło i pula punktów](apps/web/public/zrzuty/litera-po-literze.png)
 
 Po każdej grze punkty trafiają do rankingu wieczoru, a Wodzirej komentuje wyniki.
 

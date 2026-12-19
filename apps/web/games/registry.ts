@@ -8,6 +8,8 @@ import { DobranockaPhone } from "./dobranocka/Phone";
 import { DobranockaScreen } from "./dobranocka/Screen";
 import { KalamburyPhone } from "./kalambury/Phone";
 import { KalamburyScreen } from "./kalambury/Screen";
+import { LiteraPhone } from "./litera/Phone";
+import { LiteraScreen } from "./litera/Screen";
 import { MelodiaPhone } from "./melodia/Phone";
 import { MelodiaScreen } from "./melodia/Screen";
 import { NaokoPhone } from "./naoko/Phone";
@@ -42,5 +44,6 @@ export const gameViews: Record<GameId, { Screen: Screen; Phone: Phone }> = {
   szpieg: { Screen: SzpiegScreen as Screen, Phone: SzpiegPhone as Phone },
   dobranocka: { Screen: DobranockaScreen as Screen, Phone: DobranockaPhone as Phone },
   anislowa: { Screen: AnislowaScreen as Screen, Phone: AnislowaPhone as Phone },
+  litera: { Screen: LiteraScreen as Screen, Phone: LiteraPhone as Phone },
   slowozaslowo: { Screen: SlowozaslowoScreen as Screen, Phone: SlowozaslowoPhone as Phone },
 };

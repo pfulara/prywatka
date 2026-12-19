@@ -14,6 +14,7 @@ export const GAME_IDS = [
   "melodia",
   "slowozaslowo",
   "jednymglosem",
+  "litera",
   "dobranocka",
 ] as const;
 export type GameId = (typeof GAME_IDS)[number];
@@ -165,6 +166,18 @@ export const GAMES: Record<GameId, GameInfo> = {
     minPlayers: 4,
     minutes: "ok. 15 min",
     teams: true,
+  },
+  litera: {
+    id: "litera",
+    name: "Litera po literze",
+    pitch: "Odsłaniajcie hasło po literze. Kto zaryzykuje wcześniej, zgarnie więcej.",
+    rules: [
+      "W swojej turze masz 30 sekund na jeden ruch: wybierasz literę albo wpisujesz całe hasło.",
+      "Im mniej liter widać, tym więcej punktów za odgadnięcie.",
+      "Złe hasło? Odpadasz do następnego.",
+    ],
+    minPlayers: 2,
+    minutes: "ok. 12 min",
   },
   dobranocka: {
     id: "dobranocka",

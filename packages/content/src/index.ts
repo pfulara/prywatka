@@ -111,3 +111,25 @@ export const tabuCardSchema = z.object({
 });
 export type TabuCard = z.infer<typeof tabuCardSchema>;
 export const tabuCards: TabuCard[] = z.array(tabuCardSchema).parse(tabuJson);
+
+export interface LiteraPhrase {
+  id: string;
+  category: string;
+  text: string;
+}
+const LITERA_LABELS = { film: "Film", bajka: "Bajka", przysłowie: "Przysłowie", miejsce: "Miejsce" };
+/** Tylko litery z klawiatury gry, bez cyfr, w długości, która mieści się na ekranie. */
+const LITERA_TEXT = /^[a-ząćęłńóśźż ,.'!?-]{6,40}$/iu;
+
+/** Hasła do odgadywania po literze. Piosenki odpadają, bo większość tytułów jest po angielsku. */
+export const literaPhrases: LiteraPhrase[] = [
+  ...emotkiPuzzles.flatMap(({ id, category, answer }) =>
+    category === "piosenka" ? [] : [{ id: `e-${id}`, category: LITERA_LABELS[category], text: answer }],
+  ),
+  ...kalamburyWords
+    .filter(({ word }) => word.includes(" "))
+    .map(({ id, word }) => ({ id: `k-${id}`, category: "Różne", text: word })),
+].filter(
+  ({ text }, i, all) =>
+    LITERA_TEXT.test(text) && all.findIndex((x) => x.text.toLowerCase() === text.toLowerCase()) === i,
+);

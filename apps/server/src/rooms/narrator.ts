@@ -244,6 +244,11 @@ const INTROS: Record<GameId, readonly string[]> = {
     "Co to za nuta? Wujek mówi, że zna wszystkie. Sprawdzimy.",
     "Muzyka, maestro! Osiem sekund i wszystko jasne.",
   ],
+  litera: [
+    "Litera po literze. Kto zna alfabet, ten już ma połowę sukcesu.",
+    "Hasło znam tylko ja i nie dam się przekupić. No, chyba że sernikiem.",
+    "Puste pola czekają. Zupełnie jak krzesła przed przyjściem gości.",
+  ],
   slowozaslowo: [
     "Jedno słowo i ani sylaby więcej. Ciociu, to do cioci.",
     "Słowo za słowo. Krótko i na temat, czyli nie jak toast wujka.",
