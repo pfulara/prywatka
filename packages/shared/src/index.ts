@@ -13,4 +13,4 @@ export * from "./szpieg";
 export * from "./dobranocka";
 export * from "./teams";
 export * from "./anislowa";
-export * from "./ankiety";
+export * from "./slowozaslowo";

@@ -1,7 +1,7 @@
 import { z } from "zod";
 import { AVATAR_IDS, GAME_IDS, NAME_MAX, type AvatarId, type GameId } from "./catalog";
 import type { AnislowaPlayerView, AnislowaScreenView } from "./anislowa";
-import type { AnkietyPlayerView, AnkietyScreenView } from "./ankiety";
+import type { SlowozaslowoPlayerView, SlowozaslowoScreenView } from "./slowozaslowo";
 import type { DobranockaPlayerView, DobranockaScreenView } from "./dobranocka";
 import type { KalamburyPlayerView, KalamburyScreenView } from "./kalambury";
 import type { MelodiaPlayerView, MelodiaScreenView } from "./melodia";
@@ -96,7 +96,7 @@ export interface ScreenState extends RoomState {
     | SzpiegScreenView
     | DobranockaScreenView
     | AnislowaScreenView
-    | AnkietyScreenView
+    | SlowozaslowoScreenView
     | null;
 }
 export interface PlayerState extends RoomState {
@@ -114,7 +114,7 @@ export interface PlayerState extends RoomState {
     | SzpiegPlayerView
     | DobranockaPlayerView
     | AnislowaPlayerView
-    | AnkietyPlayerView
+    | SlowozaslowoPlayerView
     | null;
 }
 

@@ -71,7 +71,7 @@ export default function Home() {
             <h2 className="font-display text-3xl leading-none">W programie {GAME_IDS.length} gier</h2>
             <p className="mt-3 leading-snug text-pretty">
               Quizy z wiedzy i muzyki, zgadywanie liczb i emotek, kalambury rysowane palcem na telefonie, blefowanie w
-              Ściemie i Szpiegu oraz gry drużynowe na cztery osoby i więcej. Każda trwa kilka minut, większość rusza już
+              Ściemie i Szpiegu oraz gry drużynowe, w których naprowadzasz swoich jednym słowem albo opisujesz hasło bez zakazanych słów. Każda trwa kilka minut, większość rusza już
               we dwoje. Na późną godzinę jest też coś tylko dla dorosłych.
             </p>
             <ul className="mt-4 flex flex-wrap gap-2">

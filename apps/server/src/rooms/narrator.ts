@@ -244,10 +244,10 @@ const INTROS: Record<GameId, readonly string[]> = {
     "Co to za nuta? Wujek mówi, że zna wszystkie. Sprawdzimy.",
     "Muzyka, maestro! Osiem sekund i wszystko jasne.",
   ],
-  ankiety: [
-    "Nie pytam, jak jest. Pytam, co ludzie powiedzą!",
-    "Myślcie jak wszyscy. Wiem, że to boli.",
-    "Głos ludu przy waszym stole. Niech lud się skupi.",
+  slowozaslowo: [
+    "Jedno słowo i ani sylaby więcej. Ciociu, to do cioci.",
+    "Słowo za słowo. Krótko i na temat, czyli nie jak toast wujka.",
+    "Podpowiadamy swoim, ale rywale też mają uszy!",
   ],
   jednymglosem: [
     "Jednym głosem! Choć raz się ze sobą zgódźcie.",

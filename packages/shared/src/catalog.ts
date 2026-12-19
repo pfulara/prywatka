@@ -12,7 +12,7 @@ export const GAME_IDS = [
   "refleks",
   "anislowa",
   "melodia",
-  "ankiety",
+  "slowozaslowo",
   "jednymglosem",
   "dobranocka",
 ] as const;
@@ -153,17 +153,17 @@ export const GAMES: Record<GameId, GameInfo> = {
     minutes: "ok. 12 min",
     teams: true,
   },
-  ankiety: {
-    id: "ankiety",
-    name: "Co ludzie powiedzą?",
-    pitch: "Drużynowo: zgadnijcie najpopularniejsze odpowiedzi.",
+  slowozaslowo: {
+    id: "slowozaslowo",
+    name: "Słowo za słowo",
+    pitch: "Drużynowo: naprowadź swoich na hasło jednym słowem.",
     rules: [
-      "Najpierw pojedynek: kto pierwszy kliknie „Wiem!”, ten odpowiada.",
-      "Drużyna z tablicą odpowiada po kolei. Podpowiadajcie sobie na głos!",
-      "Trzy pudła i przeciwnicy mogą przejąć całą pulę.",
+      "Jedna osoba z każdej drużyny zna to samo hasło. Na zmianę podpowiadają jednym słowem.",
+      "Drużyna zgaduje na głos i ma 90 sekund. Pudło? Kolej na rywali, a podpowiedzi zostają na ekranie.",
+      "Gospodarz przyznaje punkt albo kończy turę.",
     ],
     minPlayers: 4,
-    minutes: "ok. 12 min",
+    minutes: "ok. 15 min",
     teams: true,
   },
   dobranocka: {

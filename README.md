@@ -17,12 +17,31 @@ Pytanie i odpowiedzi są na telewizorze, a telefon jest pilotem z dużymi przyci
   <img src="apps/web/public/zrzuty/quiz-telefon.png" alt="Te same odpowiedzi na telefonie" width="25%">
 </p>
 
-Gier jest 12: od quizów i zgadywania piosenek, przez kalambury rysowane palcem na telefonie, po gry drużynowe.
+Gier jest 12:
+
+| Gra | Na czym polega | Od ilu osób |
+|---|---|---|
+| Quiz | dziesięć pytań, cztery odpowiedzi i zegar | 2 |
+| Na oko | odpowiedź to liczba, wygrywa najbliższy strzał | 2 |
+| Ściema | zmyślasz odpowiedzi i szukasz prawdziwej | 3 |
+| Emotki | film, piosenka albo przysłowie zapisane emotkami | 2 |
+| Kalambury | jedna osoba rysuje na telefonie, reszta zgaduje | 2 |
+| Szpieg | wszyscy znają miejsce oprócz jednej osoby | 3 |
+| Refleks | sześć szybkich konkurencji na telefonie | 2 |
+| Ani słowa! | drużynowo: opisujesz hasło bez zakazanych słów | 4 |
+| Co to za nuta? | osiem sekund piosenki i cztery tytuły | 2 |
+| Słowo za słowo | drużynowo: naprowadzasz swoich jednym słowem | 4 |
+| Jednym głosem | punkty za odpowiedź taką jak u innych | 3 |
+| Po dobranocce | karty z odpowiedziami, tylko dla dorosłych | 3 |
 
 <p>
   <img src="apps/web/public/zrzuty/kalambury.png" alt="Kalambury: rysunek z telefonu na telewizorze" width="49%">
   <img src="apps/web/public/zrzuty/melodia.png" alt="Co to za nuta?: głosowanie na kategorię" width="49%">
 </p>
+
+W „Słowo za słowo” po jednej osobie z każdej drużyny zna to samo hasło. Podpowiadają na zmianę, po jednym słowie, a lista podpowiedzi rośnie, aż któraś drużyna zgadnie. Na turę jest 90 sekund. Gospodarz ma na telefonie przyciski „Przyznaj punkt” i „Zakończ turę”.
+
+![Słowo za słowo: lista podpowiedzi obu drużyn](apps/web/public/zrzuty/slowo-za-slowo.png)
 
 Po każdej grze punkty trafiają do rankingu wieczoru, a Wodzirej komentuje wyniki.
 

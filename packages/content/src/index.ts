@@ -1,5 +1,4 @@
 import { z } from "zod";
-import ankietyJson from "./ankiety.json";
 import dobranockaJson from "./dobranocka.json";
 import emotkiJson from "./emotki.json";
 import jednymglosemJson from "./jednymglosem.json";
@@ -104,18 +103,6 @@ export const dobranockaSchema = z.object({
 });
 export type DobranockaCard = z.infer<typeof dobranockaSchema>["cards"][number];
 export const dobranockaContent = dobranockaSchema.parse(dobranockaJson);
-
-/** Odpowiedzi od najwyżej punktowanej. Wyniki „ankiet” są wymyślone. */
-export const ankietaSchema = z.object({
-  id: z.string(),
-  question: z.string().max(80),
-  answers: z
-    .array(z.object({ text: z.string().max(30), points: z.number().int().positive(), aliases: z.array(z.string()) }))
-    .min(5)
-    .max(6),
-});
-export type Ankieta = z.infer<typeof ankietaSchema>;
-export const ankiety: Ankieta[] = z.array(ankietaSchema).parse(ankietyJson);
 
 export const tabuCardSchema = z.object({
   id: z.string(),

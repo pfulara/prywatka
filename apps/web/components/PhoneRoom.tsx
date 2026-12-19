@@ -205,8 +205,8 @@ function Live({ state, left, act, control }: LiveProps) {
         <section aria-label="Sterowanie gospodarza" className="mt-5 border-t-3 border-braz/15 pt-5">
           {running ? (
             <div className="flex gap-3">
-              {/* W Szpiegu gospodarz ma własne przyciski do każdego kroku. */}
-              {state.view?.game !== "szpieg" && (
+              {/* Tu gospodarz ma własne przyciski do każdego kroku. */}
+              {state.view?.game !== "szpieg" && !(state.view?.game === "slowozaslowo" && state.view.phase === "play") && (
                 <Button tone="cichy" className="flex-1" onClick={() => run({ type: "skip" })}>
                   Pomiń
                 </Button>

@@ -40,23 +40,3 @@ export function solves(text: string, target: { answer: string; aliases: string[]
     return wanted.length >= 4 && wanted.filter((w) => words.has(w)).length >= wanted.length * 0.7;
   });
 }
-
-/** Szuka odpowiedzi na tablicy, od dopasowań pewnych do luźnych. Zwraca numer albo -1. */
-export function findAnswer(text: string, answers: { text: string; aliases: string[] }[]): number {
-  const said = answerKey(text);
-  const saidStems = stems(said);
-  const words = saidStems.split(" ");
-  const keys = answers.map((a) => [a.text, ...a.aliases].map(answerKey));
-  const tests: ((key: string) => boolean)[] = [
-    (k) => k === said,
-    (k) => stems(k) === saidStems,
-    (k) => closeEnough(said, k),
-    // „mokry ręcznik” to nadal ręcznik
-    (k) => words.length <= 4 && k.length >= 4 && !k.includes(" ") && words.includes(stem(k)),
-  ];
-  for (const test of tests) {
-    const i = keys.findIndex((list) => list.some(test));
-    if (i >= 0) return i;
-  }
-  return -1;
-}

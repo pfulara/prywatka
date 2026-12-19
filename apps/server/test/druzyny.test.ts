@@ -38,7 +38,7 @@ describe("drużyny", () => {
 
   it("nie zaczyna z pustą drużyną", () => {
     const { room, pick } = table(4);
-    room.control({ type: "start", gameId: "ankiety" });
+    room.control({ type: "start", gameId: "slowozaslowo" });
     for (const i of [0, 1, 2]) pick(i, 0);
     expect(room.control({ type: "begin" })).toBe("not-allowed");
     pick(2, 1);

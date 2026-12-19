@@ -284,8 +284,10 @@ export class Room {
   }
 
   private ctx(): GameCtx {
-    let used = this.used.get(this.gameId!);
-    if (!used) this.used.set(this.gameId!, (used = new Set()));
+    // Obie gry losują z tych samych haseł, więc dzielą też listę użytych.
+    const pool = this.gameId === "slowozaslowo" ? "anislowa" : this.gameId!;
+    let used = this.used.get(pool);
+    if (!used) this.used.set(pool, (used = new Set()));
     return {
       now: Date.now(),
       players: this.players.map(({ id, connected, team }) => ({ id, connected, team })),

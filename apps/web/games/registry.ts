@@ -2,8 +2,8 @@ import type { GameId } from "@imprezownia/shared";
 import type { ComponentType } from "react";
 import { AnislowaPhone } from "./anislowa/Phone";
 import { AnislowaScreen } from "./anislowa/Screen";
-import { AnkietyPhone } from "./ankiety/Phone";
-import { AnkietyScreen } from "./ankiety/Screen";
+import { SlowozaslowoPhone } from "./slowozaslowo/Phone";
+import { SlowozaslowoScreen } from "./slowozaslowo/Screen";
 import { DobranockaPhone } from "./dobranocka/Phone";
 import { DobranockaScreen } from "./dobranocka/Screen";
 import { KalamburyPhone } from "./kalambury/Phone";
@@ -42,5 +42,5 @@ export const gameViews: Record<GameId, { Screen: Screen; Phone: Phone }> = {
   szpieg: { Screen: SzpiegScreen as Screen, Phone: SzpiegPhone as Phone },
   dobranocka: { Screen: DobranockaScreen as Screen, Phone: DobranockaPhone as Phone },
   anislowa: { Screen: AnislowaScreen as Screen, Phone: AnislowaPhone as Phone },
-  ankiety: { Screen: AnkietyScreen as Screen, Phone: AnkietyPhone as Phone },
+  slowozaslowo: { Screen: SlowozaslowoScreen as Screen, Phone: SlowozaslowoPhone as Phone },
 };

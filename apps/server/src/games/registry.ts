@@ -1,6 +1,6 @@
 import type { GameId } from "@imprezownia/shared";
 import { anislowa } from "./anislowa";
-import { ankiety } from "./ankiety";
+import { slowozaslowo } from "./slowozaslowo";
 import { dobranocka } from "./dobranocka";
 import { kalambury } from "./kalambury";
 import { melodia } from "./melodia";
@@ -25,5 +25,5 @@ export const registry: Record<GameId, GameModule> = {
   szpieg: szpieg as GameModule,
   dobranocka: dobranocka as GameModule,
   anislowa: anislowa as GameModule,
-  ankiety: ankiety as GameModule,
+  slowozaslowo: slowozaslowo as GameModule,
 };

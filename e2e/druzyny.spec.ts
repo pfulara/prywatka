@@ -69,64 +69,72 @@ test("Ani słowa: drużyny, hasła tylko dla właściwych osób i punkty", async
   expect(errors).toEqual([]);
 });
 
-test("Co ludzie powiedzą: pojedynek, pudła i przejęcie", async ({ page, browser }) => {
+test("Słowo za słowo: podpowiedzi na zmianę, przyciski gospodarza i punkt", async ({ page, browser }) => {
   const { phones, errors, shot, fits } = await table(page, browser, NAMES);
-  await phones[0]!.getByRole("button", { name: "Zagrajmy: Co ludzie powiedzą?" }).click();
+  const host = phones[0]!;
+  await host.getByRole("button", { name: "Zagrajmy: Słowo za słowo" }).click();
   await pickTeams(phones);
-  await page.getByRole("button", { name: "Zaczynamy" }).click();
+  await host.getByRole("button", { name: "Zaczynamy" }).click();
+  await expect(page.getByRole("heading", { name: "Słowo za słowo" })).toBeVisible();
+  await fits();
+  await shot("slowo-0-zasady");
   await page.getByRole("button", { name: "Pomiń" }).click();
 
-  const holder = async (find: (p: Page) => ReturnType<Page["locator"]>) => {
-    let who: Page | undefined;
+  const CLUES = ["Wakacje", "Lato", "Słodkie", "Babcia"];
+  const clue = async (who: Page, text: string) => {
+    await who.getByRole("textbox").fill(text);
+    await who.getByRole("button", { name: "Pokaż" }).click();
+    await expect(page.getByText(text, { exact: true })).toBeVisible();
+  };
+  for (let round = 1; round <= 6; round++) {
+    await expect(page.getByText(`Hasło ${round} z 6`)).toBeVisible();
+    const start = (p: Page) => p.getByRole("button", { name: "Start" });
+    let giver: Page | undefined;
     await expect
       .poll(async () => {
-        for (const p of phones) if (await find(p).count()) who = p;
-        return !!who;
+        for (const p of phones) if (await start(p).count()) giver = p;
+        return !!giver;
       })
       .toBe(true);
-    return who!;
-  };
-  let previous: Page | undefined;
-  const miss = async (n: number) => {
-    // Telefon poprzedniej osoby może jeszcze przez chwilę pokazywać pole odpowiedzi.
-    if (previous) await expect(previous.getByRole("button", { name: "Odpowiadam" })).toHaveCount(0);
-    const p = await holder((x) => x.getByRole("button", { name: "Odpowiadam" }));
-    previous = p;
-    const text = `xqzw${"abcdefgh"[n]}`;
-    await p.getByRole("textbox").fill(text);
-    await p.getByRole("button", { name: "Odpowiadam" }).click();
-    await expect(page.getByText(`„${text}” pudło`)).toBeVisible();
-    return p;
-  };
-  await expect(page.getByText("Runda 1 z 5")).toBeVisible();
-  await expect(page.getByLabel("zakryta").first()).toBeVisible();
-  const buzzer = await holder((p) => p.getByRole("button", { name: "Wiem!" }));
-  await shot("ankiety-1-pojedynek", buzzer);
-  await buzzer.getByRole("button", { name: "Wiem!" }).click();
-  await expect(buzzer.getByRole("textbox")).toBeFocused();
-  await miss(0);
-  await miss(1);
-  // Dwa kolejne pojedynki bez odpowiedzi oddają tablicę.
-  await page.getByRole("button", { name: "Pomiń" }).click();
-  await page.getByRole("button", { name: "Pomiń" }).click();
-  await miss(2);
-  const typing = await miss(3);
-  await expect(page.getByLabel("Pudła: 2")).toBeVisible();
-  await fits();
-  await shot("ankiety-2-gra", typing);
-  await miss(4);
-  await expect(page.getByText(/^Przejęcie!/)).toBeVisible();
-  const thief = await holder((x) => x.getByRole("button", { name: "Odpowiadam" }));
-  await fits();
-  await shot("ankiety-3-przejecie", thief);
-  await miss(5);
-  await expect(page.getByText(/zgarnia/)).toBeVisible();
-  await expect(page.getByLabel("zakryta")).toHaveCount(0);
-  await fits();
-  await shot("ankiety-4-tablica", thief);
-  await page.getByRole("button", { name: "Zakończ grę" }).click();
-  await page.getByRole("button", { name: "Na pewno?" }).click();
-  await expect(page.getByText("Łapcie za telefony")).toBeVisible();
+    const starts = phones.indexOf(giver!) < 2 ? 0 : 1;
+    expect(starts).toBe((round - 1) % 2);
+    await expect.poll(async () => Promise.all(phones.map((p) => p.getByTestId("haslo").count()))).toContain(1);
+    const knows: Page[] = [];
+    for (const p of phones) if (await p.getByTestId("haslo").count()) knows.push(p);
+    expect(knows).toHaveLength(2);
+    const word = (await giver!.getByTestId("haslo").textContent())!;
+    await start(giver!).click();
+    if (round === 1) {
+      const rival = knows.find((p) => p !== giver)!;
+      await giver!.getByRole("textbox").fill("dwa słowa");
+      await giver!.getByRole("button", { name: "Pokaż" }).click();
+      await expect(giver!.getByText("Tylko jedno słowo!")).toBeVisible();
+      for (const [i, text] of CLUES.entries()) {
+        const who = i % 2 ? rival : giver!;
+        await clue(who, text);
+        if (i === 3) {
+          await expect(page.getByText(word, { exact: true })).toHaveCount(0);
+          await fits();
+          await shot("slowo-1-gra", who);
+        }
+        if (i < 3) await host.getByRole("button", { name: "Zakończ turę" }).click();
+      }
+      await shot("slowo-2-gospodarz", host);
+    }
+    if (round === 2) {
+      await host.getByRole("button", { name: "Odkryj hasło" }).click();
+      await host.getByRole("button", { name: "Bez punktu, na pewno?" }).click();
+      await expect(page.getByText(/Nikt nie zgadł/)).toBeVisible();
+    } else {
+      await host.getByRole("button", { name: "Przyznaj punkt" }).click();
+      await expect(page.getByText(/^Punkt dla drużyny/)).toBeVisible();
+    }
+    await expect(page.getByRole("heading", { name: word, exact: true })).toBeVisible();
+    await fits();
+    if (round === 1) await shot("slowo-3-haslo", host);
+    await page.getByRole("button", { name: "Pomiń" }).click();
+  }
+  await toRanking(page);
   expect(errors).toEqual([]);
 });
 
@@ -140,8 +148,8 @@ test("Gry drużynowe mieszczą 16 osób", async ({ page, browser }) => {
       const { view, me } = s as PlayerState;
       if (view?.game === "anislowa" && view.role === "judge" && view.card && view.card.index < 20)
         bot.emit("action", { type: "card", round: view.round, card: view.card.index, result: "guessed" }, () => {});
-      if (view?.game === "ankiety" && view.phase !== "reveal" && view.activeId === me)
-        bot.emit("action", { type: "answer", step: view.step, text: "bardzo długa i błędna odpowiedź numer 40" }, () => {});
+      if (view?.game === "slowozaslowo" && view.phase === "play" && view.pair[view.team] === me && !view.myClue)
+        bot.emit("action", { type: "clue", step: view.step, text: `Konstantynopolitan${view.clues.length}` }, () => {});
     });
     expect((await botJoin(bot, code, `Długa ksywka${i}`)).ok).toBe(true);
     bots.push(bot);
@@ -164,18 +172,21 @@ test("Gry drużynowe mieszczą 16 osób", async ({ page, browser }) => {
   await page.getByRole("button", { name: "Zakończ grę" }).click();
   await page.getByRole("button", { name: "Na pewno?" }).click();
 
-  await page.getByRole("button", { name: /Co ludzie/ }).click();
+  await page.getByRole("button", { name: /Słowo za/ }).click();
   await page.getByRole("button", { name: "Zaczynamy" }).click();
   await skip.click();
-  for (let round = 1; round <= 5; round++) {
-    await expect(page.getByText(`Runda ${round} z 5`)).toBeVisible();
-    for (let i = 0; i < 3; i++) {
-      await fits();
+  for (let round = 1; round <= 6; round++) {
+    await expect(page.getByText(`Hasło ${round} z 6`)).toBeVisible();
+    await skip.click();
+    // Dziesięć najdłuższych podpowiedzi musi się zmieścić.
+    for (let turn = 1; turn <= 10; turn++) {
+      await expect(page.getByRole("list", { name: "Podpowiedzi" }).getByRole("listitem")).toHaveCount(turn);
+      if (turn === 10) await fits();
+      if (turn === 10 && round === 1) await shot("slowo-16");
       await skip.click();
     }
-    await expect(page.getByText(/zgarnia/)).toBeVisible();
+    await expect(page.getByText(/Nikt nie zgadł/)).toBeVisible();
     await fits();
-    if (round === 5) await shot("ankiety-16");
     await skip.click();
   }
   await toRanking(page);

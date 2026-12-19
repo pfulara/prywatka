@@ -1,5 +1,6 @@
 import { z } from "zod";
-import { ANSWER_MAX } from "./ankiety";
+
+export const ANSWER_MAX = 40;
 
 const round = z.number().int().nonnegative();
 const text = z
