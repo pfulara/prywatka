@@ -22,6 +22,18 @@
   font-size: max(9px, min(1.25vw, 2.2222vh));
 }
 
+/* Strona główna rośnie tak samo na dużym ekranie, ale nigdy nie maleje poniżej zwykłego rozmiaru. */
+:root:has(.start) {
+  font-size: max(100%, min(1.25vw, 2.2222vh));
+}
+/* Ramki w pikselach na telewizorze 4K byłyby cienkie jak włos. */
+.start .border-3 {
+  border-width: 0.1875rem;
+}
+.start .border-2 {
+  border-width: 0.125rem;
+}
+
 body {
   background: var(--color-krem);
   color: var(--color-braz);

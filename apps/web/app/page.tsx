@@ -13,7 +13,7 @@ const STEPS = [
 
 export default function Home() {
   return (
-    <main className="relative flex min-h-dvh flex-col overflow-hidden px-6 py-8 sm:px-12 lg:px-20">
+    <main className="start relative flex min-h-dvh flex-col overflow-hidden px-6 py-8 sm:px-12 lg:px-20 lg:py-6">
       <svg
         aria-hidden
         viewBox="0 0 600 600"
@@ -35,7 +35,7 @@ export default function Home() {
           <p className="mt-6 max-w-[22em] text-[clamp(1.125rem,0.6rem+1.9vw,1.75rem)] leading-snug font-medium text-pretty">
             Telewizor to wspólny ekran, a telefony gości są pilotami. Bez aplikacji i bez kont.
           </p>
-          <div aria-hidden className="mt-8 hidden gap-3 lg:flex">
+          <div aria-hidden className="mt-5 hidden gap-3 lg:flex">
             <Avatar id="pierog" className="w-16 animate-rise" />
             <Avatar id="telewizor" className="mt-4 w-16 animate-rise [animation-delay:120ms]" />
             <Avatar id="ogorek" className="w-16 animate-rise [animation-delay:240ms]" />
