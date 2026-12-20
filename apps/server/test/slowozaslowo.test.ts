@@ -28,17 +28,25 @@ describe("słowo za słowo", () => {
       expect(sees(game.screenView(s))).toBe(false);
     };
     check();
-    expect(act(s.pair[1], "start")).toBe(false);
-    expect(act(s.pair[0], "start")).toBe(true);
+    act("o1", "endTurn");
     check();
     act("o1", "giveUp");
     expect(s.points).toEqual([0, 0]);
     for (const view of [game.screenView(s), ...IDS.map((id) => game.playerView(s, id))]) expect(sees(view)).toBe(true);
   });
 
+  it("pierwsza tura rusza od razu, bez przygotowania", () => {
+    const { s, act } = begin();
+    expect(s.phase).toBe("play");
+    expect(act(s.pair[0], "clue", { text: "trop" })).toBe(true);
+    act("o1", "award");
+    game.onTimer(s, ctx());
+    expect(s).toMatchObject({ phase: "play", round: 1, turn: 0 });
+    expect(game.timer(s)?.duration).toBe(DURATION.play);
+  });
+
   it("podpowiedź to jedno słowo, inne niż hasło, od właściwej osoby", () => {
     const { s, act, word } = begin();
-    act(s.pair[0], "start");
     const clue = (who: string | null, text: string) => act(who, "clue", { text });
     expect(clue(s.pair[1], "trop")).toBe(false);
     for (const bad of ["dwa słowa", word().toUpperCase(), "!?", "  ", "a".repeat(21)]) expect(clue(s.pair[0], bad), bad).toBe(false);
@@ -51,7 +59,6 @@ describe("słowo za słowo", () => {
 
   it("turę kończy czas albo gospodarz, a punkt dostaje drużyna, która zgadywała", () => {
     const { s, act } = begin();
-    act(s.pair[0], "start");
     expect(game.timer(s)?.duration).toBe(90_000);
     for (const type of ["endTurn", "award", "giveUp"])
       for (const id of ["o2", "p1", "p2"]) expect(act(id, type)).toBe(false);
@@ -76,7 +83,7 @@ describe("słowo za słowo", () => {
     const pairs: string[] = [];
     let turns = 0;
     while (!game.isDone(s)) {
-      if (s.phase === "ready") {
+      if (s.phase === "play" && s.turn === 0) {
         starts.push((game.screenView(s) as SlowozaslowoScreenView).team);
         pairs.push(s.pair.join());
       }
@@ -89,17 +96,13 @@ describe("słowo za słowo", () => {
     expect(new Set(s.words).size).toBe(ROUNDS);
   });
 
-  it("zastępuje osobę, która wyszła, ale w trakcie tury czeka na powrót", () => {
-    const { s, act } = begin();
+  it("czeka na powrót osoby podpowiadającej, a zastępuje ją, gdy wyjdzie", () => {
+    const { s } = begin();
     const first = s.pair[0]!;
     game.onPlayersChanged(s, ctx(IDS, [first]));
-    const second = s.pair[0]!;
-    expect(second).not.toBe(first);
-    act(second, "start");
-    game.onPlayersChanged(s, ctx(IDS, [second]));
-    expect(s.pair[0]).toBe(second);
-    game.onPlayersChanged(s, ctx(IDS.filter((id) => id !== second)));
     expect(s.pair[0]).toBe(first);
+    game.onPlayersChanged(s, ctx(IDS.filter((id) => id !== first)));
+    expect(s.pair[0]).toBe(first === "o1" ? "o2" : "o1");
     expect(s.phase).toBe("play");
   });
 

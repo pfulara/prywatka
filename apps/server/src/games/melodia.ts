@@ -34,7 +34,7 @@ export interface MelodiaState {
   totals: Map<string, number>;
 }
 
-const label = (m: { artist: string; title: string }) => `${m.title} – ${m.artist}`;
+const label = (m: { artist: string; title: string }) => `${m.artist} – ${m.title}`;
 
 function enter(s: MelodiaState, phase: MelodiaState["phase"], ctx: GameCtx) {
   s.phase = phase;

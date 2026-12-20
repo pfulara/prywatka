@@ -7,7 +7,7 @@ import type { GameCtx, GameModule } from "./types";
 export const ROUNDS = 6;
 /** Po tylu turach bez trafienia hasło odkrywa się samo. */
 export const MAX_TURNS = 10;
-export const DURATION = { ready: 20_000, play: 90_000, reveal: 8_000 };
+export const DURATION = { play: 90_000, reveal: 8_000 };
 
 type Phase = keyof typeof DURATION;
 
@@ -48,7 +48,7 @@ function startRound(s: SlowozaslowoState, round: number, ctx: GameCtx) {
   s.clues = [];
   s.winner = null;
   s.pair = [s.squads.next(0), s.squads.next(1)];
-  enter(s, "ready", ctx);
+  enter(s, "play", ctx);
 }
 
 function endTurn(s: SlowozaslowoState, ctx: GameCtx) {
@@ -82,7 +82,7 @@ export const slowozaslowo: GameModule<SlowozaslowoState> = {
       round: 0,
       turn: 0,
       step: 0,
-      phase: "ready",
+      phase: "play",
       deadline: 0,
       pair: [null, null],
       clues: [],
@@ -98,11 +98,6 @@ export const slowozaslowo: GameModule<SlowozaslowoState> = {
     const a = parsed.data;
     if (a.step !== s.step || ctx.now > s.deadline) return false;
     const team = teamOnTurn(s);
-    if (a.type === "start") {
-      if (s.phase !== "ready" || playerId !== s.pair[team]) return false;
-      enter(s, "play", ctx);
-      return true;
-    }
     if (s.phase !== "play") return false;
     if (a.type === "clue") {
       const key = normalizeAnswer(a.text);
@@ -124,18 +119,16 @@ export const slowozaslowo: GameModule<SlowozaslowoState> = {
     return true;
   },
   onTimer(s, ctx) {
-    if (s.phase === "ready") enter(s, "play", ctx);
-    else if (s.phase === "play") endTurn(s, ctx);
+    if (s.phase === "play") endTurn(s, ctx);
     else if (s.phase === "reveal") startRound(s, s.round + 1, ctx);
   },
   onPlayersChanged(s, ctx) {
     s.squads.update(ctx);
-    if (s.phase !== "ready" && s.phase !== "play") return;
+    if (s.phase !== "play") return;
     for (const team of [0, 1] as const) {
       const id = s.pair[team];
-      // W trakcie tury zerwane połączenie może wrócić, więc zastępujemy tylko usuniętych.
-      const gone = s.phase === "ready" ? !s.squads.isHere(id) : id === null || s.squads.teamOf(id) === undefined;
-      if (gone) s.pair[team] = s.squads.next(team);
+      // Zerwane połączenie może wrócić, więc zastępujemy tylko usuniętych.
+      if (id === null || s.squads.teamOf(id) === undefined) s.pair[team] = s.squads.next(team);
     }
   },
   timer: (s) => (s.phase === "done" ? null : { deadline: s.deadline, duration: DURATION[s.phase] }),

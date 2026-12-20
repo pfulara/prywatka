@@ -27,19 +27,13 @@ export function SlowozaslowoPhone(props: Props) {
           view.winner === null ? "Nikt nie zgadł" : view.winner === me?.team ? "Punkt dla Was!" : "Punkt dla rywali",
           `Hasło to: ${view.word}.`,
         ]
-      : view.phase === "ready"
-        ? gives
-          ? ["Ty zaczynasz", "Wymyśl jedno słowo, które naprowadzi Twoją drużynę."]
-          : inPair
-            ? ["Znasz hasło", `Zaczyna ${name}. Ty podpowiadasz w następnej turze.`]
-            : ["Zaraz zgadujecie", `Zaczyna ${name}.`]
-        : gives
-          ? ["Twoja podpowiedź", "Powiedz na głos jedno słowo i wpisz je tutaj."]
-          : inPair
-            ? ["Czekaj na turę", `Podpowiada ${name}. Szykuj swoje słowo i nie zdradź hasła!`]
-            : myTurn
-              ? ["Zgaduj!", `Podpowiada ${name}. Mów na głos, co to może być.`]
-              : ["Słuchaj uważnie", `Podpowiada ${name}. Zaraz Wasza kolej.`];
+      : gives
+        ? ["Twoja podpowiedź", "Powiedz na głos jedno słowo i wpisz je tutaj."]
+        : inPair
+          ? ["Czekaj na turę", `Podpowiada ${name}. Szykuj swoje słowo i nie zdradź hasła!`]
+          : myTurn
+            ? ["Zgaduj!", `Podpowiada ${name}. Mów na głos, co to może być.`]
+            : ["Słuchaj uważnie", `Podpowiada ${name}. Zaraz Wasza kolej.`];
 
   return (
     <div className="flex flex-1 flex-col gap-4">
@@ -58,11 +52,6 @@ export function SlowozaslowoPhone(props: Props) {
         </div>
         {/* Klucz czyści pole przy każdej nowej turze. */}
         {view.phase === "play" && gives && <ClueForm key={view.step} {...props} />}
-        {view.phase === "ready" && gives && (
-          <Button className="text-2xl" onClick={() => send("start")}>
-            Start
-          </Button>
-        )}
         {view.clues.length > 0 && (
           <ol aria-label="Podpowiedzi" className="flex flex-wrap gap-1.5">
             {view.clues.map((c, i) => (

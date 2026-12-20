@@ -7,7 +7,6 @@ export const CLUE_MAX = 20;
 /** Numer kroku odrzuca kliknięcia, które dotarły już po zmianie tury. */
 const step = z.number().int().nonnegative();
 export const slowozaslowoAction = z.discriminatedUnion("type", [
-  z.object({ type: z.literal("start"), step }),
   z.object({ type: z.literal("clue"), step, text: typedText(CLUE_MAX).refine((s) => !s.includes(" ")) }),
   /** Poniższe należą do gospodarza. */
   z.object({ type: z.literal("endTurn"), step }),
@@ -22,7 +21,7 @@ export interface Clue {
 
 interface SlowozaslowoCommon {
   game: "slowozaslowo";
-  phase: "ready" | "play" | "reveal";
+  phase: "play" | "reveal";
   /** Numer hasła. */
   round: number;
   rounds: number;

@@ -42,15 +42,15 @@ export function SlowozaslowoScreen({ view, state, left }: ScreenGameProps<Slowoz
               <p className="flex items-center gap-4 text-2xl font-bold">
                 {giver && <Avatar id={giver.avatar} className="w-14 shrink-0" />}
                 <span className="min-w-0 break-words">
-                  {view.phase === "ready" ? "Zaczyna" : "Podpowiada"} {giver?.name ?? "?"}
+                  Podpowiada {giver?.name ?? "?"}
                 </span>
               </p>
               <h2 className="font-display text-5xl leading-[1.1] text-balance">
-                {view.phase === "ready" ? `${team}, przygotujcie się!` : `Zgadują ${team}!`}
+                Zgadują {team}!
               </h2>
             </div>
             <div
-              className={`grid size-32 shrink-0 place-items-center rounded-full border-[0.6rem] font-display text-5xl tabular-nums ${view.phase === "play" && left < 10_000 ? "border-pomidor" : "border-musztarda"}`}
+              className={`grid size-32 shrink-0 place-items-center rounded-full border-[0.6rem] font-display text-5xl tabular-nums ${left < 10_000 ? "border-pomidor" : "border-musztarda"}`}
             >
               {Math.ceil(left / 1000)}
             </div>

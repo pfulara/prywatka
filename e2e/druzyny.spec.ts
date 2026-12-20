@@ -88,11 +88,10 @@ test("Słowo za słowo: podpowiedzi na zmianę, przyciski gospodarza i punkt", a
   };
   for (let round = 1; round <= 6; round++) {
     await expect(page.getByText(`Hasło ${round} z 6`)).toBeVisible();
-    const start = (p: Page) => p.getByRole("button", { name: "Start" });
     let giver: Page | undefined;
     await expect
       .poll(async () => {
-        for (const p of phones) if (await start(p).count()) giver = p;
+        for (const p of phones) if (await p.getByRole("button", { name: "Pokaż" }).count()) giver = p;
         return !!giver;
       })
       .toBe(true);
@@ -103,7 +102,6 @@ test("Słowo za słowo: podpowiedzi na zmianę, przyciski gospodarza i punkt", a
     for (const p of phones) if (await p.getByTestId("haslo").count()) knows.push(p);
     expect(knows).toHaveLength(2);
     const word = (await giver!.getByTestId("haslo").textContent())!;
-    await start(giver!).click();
     if (round === 1) {
       const rival = knows.find((p) => p !== giver)!;
       await giver!.getByRole("textbox").fill("dwa słowa");
@@ -177,7 +175,6 @@ test("Gry drużynowe mieszczą 16 osób", async ({ page, browser }) => {
   await skip.click();
   for (let round = 1; round <= 6; round++) {
     await expect(page.getByText(`Hasło ${round} z 6`)).toBeVisible();
-    await skip.click();
     // Dziesięć najdłuższych podpowiedzi musi się zmieścić.
     for (let turn = 1; turn <= 10; turn++) {
       await expect(page.getByRole("list", { name: "Podpowiedzi" }).getByRole("listitem")).toHaveCount(turn);
