@@ -7,8 +7,9 @@ export const quizAction = z.object({
 });
 export type QuizAction = z.infer<typeof quizAction>;
 
+/** Cytaty z filmów to quiz, w którym pytaniem jest cytat, więc mają te same akcje i widoki. */
 interface QuizCommon {
-  game: "quiz";
+  game: "quiz" | "cytaty";
   phase: "question" | "reveal";
   round: number;
   rounds: number;

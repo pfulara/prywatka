@@ -259,6 +259,11 @@ const INTROS: Record<GameId, readonly string[]> = {
     "Oryginalność zostawcie w przedpokoju, obok butów.",
     "Czytacie sobie w myślach? Zaraz się okaże, co tam jest.",
   ],
+  cytaty: [
+    "Cytaty! Kto mówi tekstami z filmów przy każdej okazji, ten ma dziś swój dzień.",
+    "Kino, telewizja i bajki na dobranoc. Popcornu brak, jest sałatka.",
+    "Zaraz padną kultowe teksty. Proszę nie kończyć ich na głos!",
+  ],
   dobranocka: [
     "Dzieci śpią? Babcia śpi? No to zaczynamy.",
     "Od tej chwili nie znam was i nigdy tu nie było mikrofonu.",

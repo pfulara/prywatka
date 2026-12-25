@@ -213,17 +213,17 @@ function Panel({ state, run }: { state: ScreenState; run: Run }) {
   const next = Math.min(...GAME_IDS.map((id) => GAMES[id].minPlayers).filter((min) => min > present));
   return (
     <div className="flex flex-col gap-2.5">
-      <div className="grid grid-cols-2 gap-x-2.5 gap-y-1.5">
+      <div className="grid grid-cols-2 gap-x-2.5 gap-y-1">
         {GAME_IDS.map((id) => {
           const g = GAMES[id];
           return (
             <Button
               key={id}
-              className="min-w-0 px-2.5! py-1! text-left text-base! leading-tight! last:odd:col-span-2"
+              className="relative min-w-0 px-2.5! py-1! text-left text-base! leading-tight! last:odd:col-span-2"
               disabled={g.minPlayers > present}
               onClick={() => run({ type: "start", gameId: id })}
             >
-              {g.name} {g.adult && <AdultBadge className="px-1! py-0! text-xs" />}
+              {g.name} {g.adult && <AdultBadge className="absolute top-1.5 right-2 px-1! py-0! text-xs" />}
             </Button>
           );
         })}

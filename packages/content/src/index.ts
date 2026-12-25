@@ -1,4 +1,5 @@
 import { z } from "zod";
+import cytatyJson from "./cytaty.json";
 import dobranockaJson from "./dobranocka.json";
 import emotkiJson from "./emotki.json";
 import jednymglosemJson from "./jednymglosem.json";
@@ -20,6 +21,20 @@ export const quizQuestionSchema = z.object({
 export type QuizQuestion = z.infer<typeof quizQuestionSchema>;
 
 export const quizQuestions: QuizQuestion[] = z.array(quizQuestionSchema).parse(quizJson);
+
+/**
+ * Brzmienie cytatów pochodzi z Wikicytatów. Błędne tytuły losujemy z tej samej grupy,
+ * ale nigdy z tej samej serii, bo „Kiler” i „Kiler-ów 2-óch” byłyby nie do odróżnienia.
+ */
+export const cytatSchema = z.object({
+  id: z.string(),
+  group: z.enum(["polski film", "polski serial", "bajka", "film"]),
+  title: z.string().max(36),
+  series: z.string().optional(),
+  quote: z.string().max(120),
+});
+export type Cytat = z.infer<typeof cytatSchema>;
+export const cytaty: Cytat[] = z.array(cytatSchema).parse(cytatyJson);
 
 /** Odpowiedzi to liczby, które się nie zmieniają. Jednostka „rok” oznacza datę. */
 export const naokoSchema = z.object({

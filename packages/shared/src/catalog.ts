@@ -15,6 +15,7 @@ export const GAME_IDS = [
   "slowozaslowo",
   "jednymglosem",
   "litera",
+  "cytaty",
   "dobranocka",
 ] as const;
 export type GameId = (typeof GAME_IDS)[number];
@@ -178,6 +179,18 @@ export const GAMES: Record<GameId, GameInfo> = {
     ],
     minPlayers: 2,
     minutes: "ok. 12 min",
+  },
+  cytaty: {
+    id: "cytaty",
+    name: "Cytaty z filmów",
+    pitch: "Kultowe teksty z filmów, seriali i bajek. Skąd to było?",
+    rules: [
+      "Na ekranie jest cytat i cztery tytuły.",
+      "Wybierz na telefonie film, serial albo bajkę, z której pochodzi. Bez poprawek!",
+      "Im szybciej dobrze odpowiesz, tym więcej punktów.",
+    ],
+    minPlayers: 2,
+    minutes: "ok. 4 min",
   },
   dobranocka: {
     id: "dobranocka",

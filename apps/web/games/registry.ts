@@ -35,6 +35,7 @@ type Phone = ComponentType<PhoneGameProps>;
 export const gameViews: Record<GameId, { Screen: Screen; Phone: Phone }> = {
   quiz: { Screen: QuizScreen as Screen, Phone: QuizPhone as Phone },
   melodia: { Screen: MelodiaScreen as Screen, Phone: MelodiaPhone as Phone },
+  cytaty: { Screen: QuizScreen as Screen, Phone: QuizPhone as Phone },
   naoko: { Screen: NaokoScreen as Screen, Phone: NaokoPhone as Phone },
   jednymglosem: { Screen: JednymglosemScreen as Screen, Phone: JednymglosemPhone as Phone },
   emotki: { Screen: EmotkiScreen as Screen, Phone: EmotkiPhone as Phone },

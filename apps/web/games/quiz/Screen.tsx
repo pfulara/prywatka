@@ -5,16 +5,18 @@ import type { ScreenGameProps } from "../types";
 
 export function QuizScreen({ view, state, left }: ScreenGameProps<QuizScreenView>) {
   const reveal = view.correct !== null;
+  // Cytaty bywają dłuższe od pytań, więc mają mniejsze litery.
+  const quote = view.game === "cytaty";
   return (
     <div className="flex h-full flex-col">
       <div className="flex items-center justify-between text-xl font-bold text-musztarda">
         <span>{view.category}</span>
         <span>
-          Pytanie {view.round + 1} z {view.rounds}
+          {quote ? "Cytat" : "Pytanie"} {view.round + 1} z {view.rounds}
         </span>
       </div>
       <div className="flex flex-1 items-center gap-8">
-        <h2 className="flex-1 font-display text-[2.9rem] leading-[1.08] text-balance">{view.question}</h2>
+        <h2 className={`flex-1 font-display leading-[1.08] text-balance ${quote ? "text-[2.4rem]" : "text-[2.9rem]"}`}>{view.question}</h2>
         {!reveal && (
           <div
             className={`grid size-24 shrink-0 place-items-center rounded-full border-8 font-display text-5xl tabular-nums ${left < 5000 ? "border-pomidor" : "border-musztarda"}`}

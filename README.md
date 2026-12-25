@@ -17,7 +17,7 @@ Pytanie i odpowiedzi są na telewizorze, a telefon jest pilotem z dużymi przyci
   <img src="apps/web/public/zrzuty/quiz-telefon.png" alt="Te same odpowiedzi na telefonie" width="25%">
 </p>
 
-Gier jest 13:
+Gier jest 14:
 
 | Gra | Na czym polega | Od ilu osób |
 |---|---|---|
@@ -33,6 +33,7 @@ Gier jest 13:
 | Słowo za słowo | drużynowo: naprowadzasz swoich jednym słowem | 4 |
 | Jednym głosem | punkty za odpowiedź taką jak u innych | 3 |
 | Litera po literze | odsłaniacie hasło po literze, a ryzyko się opłaca | 2 |
+| Cytaty z filmów | kultowy tekst i cztery tytuły: film, serial albo bajka | 2 |
 | Po dobranocce | karty z odpowiedziami, tylko dla dorosłych | 3 |
 
 <p>
@@ -95,6 +96,10 @@ Widoki wysyłane na telefony nie mogą zawierać sekretów, np. poprawnej odpowi
 ### Piosenki
 
 „Co to za nuta?” potrzebuje internetu: ekran pobiera 30-sekundowe fragmenty z serwerów Apple, a w projekcie są tylko odnośniki. Lista jest w `packages/content/scripts/melodie.txt`. Po jej zmianie, albo gdy odnośniki przestaną działać, uruchom `node packages/content/scripts/melodie.mjs`.
+
+### Cytaty
+
+Cytaty w `packages/content/src/cytaty.json` pochodzą z [Wikicytatów](https://pl.wikiquote.org) (licencja CC BY-SA 4.0). Pole `series` łączy części jednej serii, żeby nie trafiły razem do odpowiedzi.
 
 ## Wdrożenie
 
