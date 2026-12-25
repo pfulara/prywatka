@@ -1,4 +1,5 @@
 import { randomInt } from "node:crypto";
+import type { ServerStatus } from "@imprezownia/shared";
 import { Room } from "./Room";
 
 /** Same spółgłoski bez liter mylących się na ekranie: z samogłosek powstają słowa, także brzydkie. */
@@ -28,6 +29,12 @@ export class RoomManager {
 
   get(code: string): Room | undefined {
     return this.rooms.get(code);
+  }
+
+  status(): ServerStatus {
+    let players = 0;
+    for (const room of this.rooms.values()) players += room.playing;
+    return { rooms: this.rooms.size, players };
   }
 
   sweep(now = Date.now()) {

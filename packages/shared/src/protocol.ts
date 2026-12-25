@@ -152,6 +152,12 @@ export const ERROR_TEXT: Record<ErrorCode, string> = {
 export type Reply<T = object> = ({ ok: true } & T) | { ok: false; error: ErrorCode };
 type Ack<T = object> = (reply: Reply<T>) => void;
 
+/** Odpowiedź GET /status. Jest publiczna, więc same liczby: bez kodów i ksywek. */
+export interface ServerStatus {
+  rooms: number;
+  players: number;
+}
+
 export interface ClientToServer {
   "screen:create": (ack: Ack<{ code: string; token: string }>) => void;
   "screen:resume": (data: { code: string; token: string }, ack: Ack) => void;

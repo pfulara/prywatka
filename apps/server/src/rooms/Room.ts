@@ -114,6 +114,11 @@ export class Room {
     return { player };
   }
 
+  /** Obecni gracze od wybrania gry do powrotu do poczekalni; w poczekalni nikt nie gra. */
+  get playing(): number {
+    return this.gameId ? this.players.filter((p) => p.connected).length : 0;
+  }
+
   get takenAvatars(): AvatarId[] {
     return this.players.map((p) => p.avatar);
   }

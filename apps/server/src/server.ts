@@ -26,6 +26,15 @@ export interface ServerOptions {
 
 export function createGameServer({ origin, trustProxy }: ServerOptions) {
   const http = createServer((req, res) => {
+    if (req.url === "/status") {
+      // Same liczby, bez ciasteczek, więc może je czytać każda strona.
+      res.writeHead(200, {
+        "content-type": "application/json",
+        "cache-control": "no-store",
+        "access-control-allow-origin": "*",
+      });
+      return res.end(JSON.stringify(rooms.status()));
+    }
     const ok = req.url === "/health";
     res.writeHead(ok ? 200 : 404, { "content-type": "text/plain" }).end(ok ? "ok" : "not found");
   });

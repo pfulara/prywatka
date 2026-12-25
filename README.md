@@ -63,6 +63,8 @@ pnpm dev
 
 Otwórz `http://localhost:3100` na laptopie i kliknij „Otwórz pokój”. Kod QR prowadzi na adres laptopa w sieci domowej, więc telefony muszą być w tym samym Wi-Fi. Serwer gry działa na porcie 4100.
 
+Strona `/status` pokazuje, ile pokoi jest otwartych i ile osób właśnie gra. Podaje same liczby, bez kodów i ksywek.
+
 ## Testy
 
 | Polecenie | Co sprawdza |

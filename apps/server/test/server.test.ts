@@ -186,3 +186,20 @@ it("przelicza wynik gry na 0–100 i rozpoznaje remisy", () => {
   ]);
   expect(rankResults(["a"], new Map())[0]!.points).toBe(0);
 });
+
+it("/status podaje tylko liczbę pokoi i obecnych graczy w grach", async () => {
+  const status = async () => (await fetch(`${url}/status`)).json();
+  expect(await status()).toEqual({ rooms: 0, players: 0 });
+  const { screen, code } = await open();
+  await open();
+  await join(code, "Ola");
+  const { c: kuba } = await join(code, "Kuba");
+  expect(await status()).toEqual({ rooms: 2, players: 0 });
+  await screen.emitWithAck("control", { type: "start", gameId: "quiz" });
+  expect(await status()).toEqual({ rooms: 2, players: 2 });
+  kuba.close();
+  await until(() => screen.last?.players.some((p) => !p.connected));
+  expect(await status()).toEqual({ rooms: 2, players: 1 });
+  await screen.emitWithAck("control", { type: "lobby" });
+  expect(await status()).toEqual({ rooms: 2, players: 0 });
+});
