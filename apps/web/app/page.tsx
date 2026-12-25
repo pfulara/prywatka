@@ -70,9 +70,8 @@ export default function Home() {
           <section className="rounded-3xl border-3 border-braz bg-krem p-6">
             <h2 className="font-display text-3xl leading-none">W programie {GAME_IDS.length} gier</h2>
             <p className="mt-3 leading-snug text-pretty">
-              Quizy z wiedzy i muzyki, hasła odkrywane litera po literze, kalambury rysowane palcem na telefonie,
-              blefowanie w Ściemie i Szpiegu oraz gry drużynowe na podpowiedzi. Każda trwa kilka minut, większość rusza
-              już we dwoje. Na późną godzinę jest też coś tylko dla dorosłych.
+              Quizy z wiedzy i muzyki, kalambury rysowane na telefonie, blefowanie w Ściemie i Szpiegu oraz gry
+              drużynowe. Większość rusza już we dwoje. Dzieci mają Postacie z bajek, a dorośli coś na późną godzinę.
             </p>
             <ul className="mt-4 flex flex-wrap gap-2">
               {GAME_IDS.map((id) => {

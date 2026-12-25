@@ -264,6 +264,11 @@ const INTROS: Record<GameId, readonly string[]> = {
     "Kino, telewizja i bajki na dobranoc. Popcornu brak, jest sałatka.",
     "Zaraz padną kultowe teksty. Proszę nie kończyć ich na głos!",
   ],
+  bajki: [
+    "Postacie z bajek! Dzieci do przodu, dorośli udają, że nie wiedzą.",
+    "Pora na bajkę. Kto ogląda najwięcej, ten ma dziś przewagę!",
+    "Kto to taki? Kto pozna, ten dostaje punkty i dokładkę kisielu.",
+  ],
   dobranocka: [
     "Dzieci śpią? Babcia śpi? No to zaczynamy.",
     "Od tej chwili nie znam was i nigdy tu nie było mikrofonu.",

@@ -16,6 +16,7 @@ export const GAME_IDS = [
   "jednymglosem",
   "litera",
   "cytaty",
+  "bajki",
   "dobranocka",
 ] as const;
 export type GameId = (typeof GAME_IDS)[number];
@@ -187,6 +188,18 @@ export const GAMES: Record<GameId, GameInfo> = {
     rules: [
       "Na ekranie jest cytat i cztery tytuły.",
       "Wybierz na telefonie film, serial albo bajkę, z której pochodzi. Bez poprawek!",
+      "Im szybciej dobrze odpowiesz, tym więcej punktów.",
+    ],
+    minPlayers: 2,
+    minutes: "ok. 4 min",
+  },
+  bajki: {
+    id: "bajki",
+    name: "Postacie z bajek",
+    pitch: "Dla dzieci: kto jest na obrazku? Do wyboru są trzy imiona.",
+    rules: [
+      "Na ekranie pojawia się postać z bajki.",
+      "Wybierz na telefonie jedno z trzech imion. Bez poprawek!",
       "Im szybciej dobrze odpowiesz, tym więcej punktów.",
     ],
     minPlayers: 2,

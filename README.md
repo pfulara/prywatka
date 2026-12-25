@@ -17,7 +17,7 @@ Pytanie i odpowiedzi są na telewizorze, a telefon jest pilotem z dużymi przyci
   <img src="apps/web/public/zrzuty/quiz-telefon.png" alt="Te same odpowiedzi na telefonie" width="25%">
 </p>
 
-Gier jest 14:
+Gier jest 15:
 
 | Gra | Na czym polega | Od ilu osób |
 |---|---|---|
@@ -34,6 +34,7 @@ Gier jest 14:
 | Jednym głosem | punkty za odpowiedź taką jak u innych | 3 |
 | Litera po literze | odsłaniacie hasło po literze, a ryzyko się opłaca | 2 |
 | Cytaty z filmów | kultowy tekst i cztery tytuły: film, serial albo bajka | 2 |
+| Postacie z bajek | dla dzieci: obrazek na telewizorze i trzy imiona do wyboru | 2 |
 | Po dobranocce | karty z odpowiedziami, tylko dla dorosłych | 3 |
 
 <p>
@@ -100,6 +101,10 @@ Widoki wysyłane na telefony nie mogą zawierać sekretów, np. poprawnej odpowi
 ### Cytaty
 
 Cytaty w `packages/content/src/cytaty.json` pochodzą z [Wikicytatów](https://pl.wikiquote.org) (licencja CC BY-SA 4.0). Pole `series` łączy części jednej serii, żeby nie trafiły razem do odpowiedzi.
+
+### Postacie z bajek
+
+Ekran pobiera rysunki postaci z Wikipedii i Fandomu, więc gra potrzebuje internetu. Rysunki należą do wytwórni, dlatego w `packages/content/src/bajki.json` są tylko odnośniki. Czy wszystkie działają, sprawdza `node packages/content/scripts/bajki.mjs`.
 
 ## Wdrożenie
 

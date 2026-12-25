@@ -38,15 +38,18 @@ export function AnswerGrid({
   view,
   players,
   picksBelow = false,
+  stacked = false,
 }: {
   view: Pick<QuizScreenView, "answers" | "correct" | "picks">;
   players: PublicPlayer[];
   picksBelow?: boolean;
+  /** Odpowiedzi jedna pod drugą, gdy obok stoi obrazek. */
+  stacked?: boolean;
 }) {
   const reveal = view.correct !== null;
   const player = (id: string) => players.find((p) => p.id === id);
   return (
-    <ul className={`grid grid-cols-2 ${picksBelow ? "auto-rows-fr gap-3" : "gap-4"}`}>
+    <ul className={`grid ${stacked ? "" : "grid-cols-2"} ${picksBelow ? "auto-rows-fr gap-3" : "gap-4"}`}>
       {view.answers.map((text, i) => {
         const a = ANSWERS[i]!;
         const good = view.correct === i;
@@ -61,7 +64,7 @@ export function AnswerGrid({
         return (
           <li
             key={i}
-            className={`flex min-h-24 rounded-3xl px-5 ${picksBelow ? "flex-col gap-1 py-2" : "items-center gap-4 py-2.5"} transition duration-500 ${a.bg} ${a.text} ${reveal && !good ? "opacity-35 saturate-50" : ""} ${good ? "scale-[1.01] ring-6 ring-krem" : ""}`}
+            className={`flex ${stacked ? "" : "min-h-24"} rounded-3xl px-5 ${picksBelow ? "flex-col gap-1 py-2" : "items-center gap-4 py-2.5"} transition duration-500 ${a.bg} ${a.text} ${reveal && !good ? "opacity-35 saturate-50" : ""} ${good ? "scale-[1.01] ring-6 ring-krem" : ""}`}
           >
             {picksBelow ? (
               <>

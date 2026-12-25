@@ -219,7 +219,7 @@ function Panel({ state, run }: { state: ScreenState; run: Run }) {
           return (
             <Button
               key={id}
-              className="relative min-w-0 px-2.5! py-1! text-left text-base! leading-tight! last:odd:col-span-2"
+              className="relative min-w-0 px-2.5! py-1! text-left text-[0.95rem]! leading-[1.1]! last:odd:col-span-2"
               disabled={g.minPlayers > present}
               onClick={() => run({ type: "start", gameId: id })}
             >

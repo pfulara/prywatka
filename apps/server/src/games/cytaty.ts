@@ -1,5 +1,5 @@
 import { cytaty as quotes, type Cytat } from "@imprezownia/content";
-import { pickUnused, shuffle } from "./pick";
+import { pickDistinct, shuffle } from "./pick";
 import { quizGame, ROUNDS, type Question } from "./quiz";
 import type { GameCtx } from "./types";
 
@@ -12,14 +12,8 @@ const LABELS: Record<Cytat["group"], string> = {
 const seriesOf = (q: Cytat) => q.series ?? q.title;
 
 /** Jeden tytuł (albo seria) pada w partii najwyżej raz. */
-export function drawQuotes(ctx: GameCtx): Question[] {
-  const seen = new Set<string>();
-  return Array.from({ length: ROUNDS }, () => {
-    const [q] = pickUnused(quotes.filter((x) => !seen.has(seriesOf(x))), 1, ctx.used, ctx.random);
-    seen.add(seriesOf(q!));
-    return toQuestion(q!, ctx.random);
-  });
-}
+export const drawQuotes = (ctx: GameCtx): Question[] =>
+  pickDistinct(quotes, ROUNDS, seriesOf, ctx.used, ctx.random).map((q) => toQuestion(q, ctx.random));
 
 export function toQuestion(q: Cytat, random: () => number): Question {
   // Z każdej serii najwyżej jeden tytuł, bo para z tej samej od razu wyglądałaby na zmyłkę.

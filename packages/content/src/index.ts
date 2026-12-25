@@ -1,4 +1,5 @@
 import { z } from "zod";
+import bajkiJson from "./bajki.json";
 import cytatyJson from "./cytaty.json";
 import dobranockaJson from "./dobranocka.json";
 import emotkiJson from "./emotki.json";
@@ -35,6 +36,20 @@ export const cytatSchema = z.object({
 });
 export type Cytat = z.infer<typeof cytatSchema>;
 export const cytaty: Cytat[] = z.array(cytatSchema).parse(cytatyJson);
+
+/**
+ * Rysunki należą do wytwórni, więc trzymamy same odnośniki do Wikipedii i Fandomu.
+ * Błędne imiona losujemy z tej samej grupy, żeby zły wybór nie był oczywisty.
+ */
+export const postacSchema = z.object({
+  id: z.string(),
+  group: z.enum(["ona", "on", "zwierzak", "stwór"]),
+  name: z.string().max(20),
+  film: z.string().max(30),
+  url: z.url({ protocol: /^https$/, hostname: /^(upload\.wikimedia\.org|thumb\.wikimedia\.org|static\.wikia\.nocookie\.net)$/ }),
+});
+export type Postac = z.infer<typeof postacSchema>;
+export const postacie: Postac[] = z.array(postacSchema).parse(bajkiJson);
 
 /** Odpowiedzi to liczby, które się nie zmieniają. Jednostka „rok” oznacza datę. */
 export const naokoSchema = z.object({

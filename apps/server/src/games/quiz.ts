@@ -9,12 +9,15 @@ export const REVEAL_MS = 7_000;
 
 export interface Question {
   category: string;
+  /** Zastępuje kategorię po odsłonięciu, gdy wcześniej byłaby podpowiedzią. */
+  source?: string;
+  image?: string;
   question: string;
   answers: string[];
   correct: number;
 }
 export interface QuizState {
-  game: "quiz" | "cytaty";
+  game: "quiz" | "cytaty" | "bajki";
   questions: Question[];
   round: number;
   phase: "question" | "reveal" | "done";
@@ -50,14 +53,14 @@ function common(s: QuizState) {
     phase: open ? ("question" as const) : ("reveal" as const),
     round: s.round,
     rounds: s.questions.length,
-    category: q.category,
+    category: open ? q.category : (q.source ?? q.category),
     question: q.question,
     answers: q.answers,
     correct: open ? null : q.correct,
   };
 }
 
-/** Gra w pytania z czterema odpowiedziami; `draw` losuje pytania na jedną partię. */
+/** Gra w pytania z gotowymi odpowiedziami; `draw` losuje pytania na jedną partię. */
 export const quizGame = (id: QuizState["game"], draw: (ctx: GameCtx) => Question[]): GameModule<QuizState> => ({
   id,
   init(ctx) {
@@ -75,6 +78,7 @@ export const quizGame = (id: QuizState["game"], draw: (ctx: GameCtx) => Question
     const parsed = quizAction.safeParse(raw);
     if (!parsed.success || s.phase !== "question") return false;
     const { round, choice } = parsed.data;
+    if (choice >= s.questions[s.round]!.answers.length) return false;
     if (round !== s.round || s.picks.has(playerId) || ctx.now > s.deadline) return false;
     const correct = choice === s.questions[s.round]!.correct;
     s.picks.set(playerId, { choice, points: quizPoints(correct, s.deadline - ctx.now) });
@@ -104,6 +108,7 @@ export const quizGame = (id: QuizState["game"], draw: (ctx: GameCtx) => Question
     const open = s.phase === "question";
     return {
       ...common(s),
+      image: s.questions[s.round]!.image ?? null,
       answeredIds: [...s.picks.keys()],
       picks: open ? [] : [...s.picks].map(([playerId, p]) => ({ playerId, ...p })),
       scores: Object.fromEntries(s.totals),
