@@ -1,5 +1,6 @@
 import type { EmotkiScreenView } from "@imprezownia/shared";
 import { Avatar } from "@/components/Avatar";
+import { Category } from "@/components/ui";
 import type { ScreenGameProps } from "../types";
 
 export function EmotkiScreen({ view, state, left }: ScreenGameProps<EmotkiScreenView>) {
@@ -7,7 +8,7 @@ export function EmotkiScreen({ view, state, left }: ScreenGameProps<EmotkiScreen
   return (
     <div className="flex h-full flex-col">
       <div className="flex items-center justify-between text-xl font-bold text-musztarda">
-        <span className="first-letter:uppercase">{view.category}</span>
+        <Category name={view.category} />
         <span>
           Zagadka {view.round + 1} z {view.rounds}
         </span>

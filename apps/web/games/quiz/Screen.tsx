@@ -1,6 +1,6 @@
 import type { PublicPlayer, QuizScreenView } from "@imprezownia/shared";
 import { Avatar } from "@/components/Avatar";
-import { ANSWERS, Shape } from "@/components/ui";
+import { ANSWERS, Category, Shape } from "@/components/ui";
 import type { ScreenGameProps } from "../types";
 
 export function QuizScreen({ view, state, left }: ScreenGameProps<QuizScreenView>) {
@@ -10,7 +10,7 @@ export function QuizScreen({ view, state, left }: ScreenGameProps<QuizScreenView
   return (
     <div className="flex h-full flex-col">
       <div className="flex items-center justify-between text-xl font-bold text-musztarda">
-        <span>{view.category}</span>
+        <Category name={view.category} />
         <span>
           {quote ? "Cytat" : "Pytanie"} {view.round + 1} z {view.rounds}
         </span>

@@ -1,5 +1,6 @@
 import type { MelodiaScreenView } from "@imprezownia/shared";
 import { useClip } from "@/lib/clip";
+import { Category } from "@/components/ui";
 import { AnswerGrid } from "../quiz/Screen";
 import type { ScreenGameProps } from "../types";
 
@@ -38,7 +39,7 @@ export function MelodiaScreen({ view, state, left, volume }: ScreenGameProps<Mel
   return (
     <div className="flex h-full flex-col">
       <div className="flex items-center justify-between text-xl font-bold text-musztarda">
-        <span>{view.category}</span>
+        <Category name={view.category} />
         <span>
           Piosenka {view.round + 1} z {view.rounds}
         </span>
