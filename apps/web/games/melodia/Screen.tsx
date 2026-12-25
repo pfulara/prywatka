@@ -58,7 +58,7 @@ export function MelodiaScreen({ view, state, left, volume }: ScreenGameProps<Mel
         </h2>
         {view.phase === "question" && <Clock left={left} />}
       </div>
-      {view.answers.length > 0 && <AnswerGrid view={view} players={state.players} />}
+      {view.answers.length > 0 && <AnswerGrid view={view} players={state.players} picksBelow />}
     </div>
   );
 }
@@ -75,7 +75,7 @@ function Clock({ left }: { left: number }) {
 
 function Record({ spinning, small }: { spinning: boolean; small: boolean }) {
   return (
-    <svg viewBox="0 0 100 100" aria-hidden className={`shrink-0 ${small ? "w-18" : "w-32"} ${spinning ? "animate-[spin_1.8s_linear_infinite]" : ""}`}>
+    <svg viewBox="0 0 100 100" aria-hidden className={`shrink-0 ${small ? "w-18" : "w-24"} ${spinning ? "animate-[spin_1.8s_linear_infinite]" : ""}`}>
       <circle cx="50" cy="50" r="49" className="fill-noc" />
       {[42, 35, 28].map((r) => (
         <circle key={r} cx="50" cy="50" r={r} fill="none" strokeWidth="1" className="stroke-krem/25" />
