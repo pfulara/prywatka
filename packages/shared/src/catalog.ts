@@ -15,6 +15,8 @@ export const GAME_IDS = [
   "slowozaslowo",
   "jednymglosem",
   "litera",
+  "cytaty",
+  "bajki",
   "dobranocka",
 ] as const;
 export type GameId = (typeof GAME_IDS)[number];
@@ -160,7 +162,7 @@ export const GAMES: Record<GameId, GameInfo> = {
     pitch: "Drużynowo: naprowadź swoich na hasło jednym słowem.",
     rules: [
       "Jedna osoba z każdej drużyny zna to samo hasło. Na zmianę podpowiadają jednym słowem.",
-      "Drużyna zgaduje na głos i ma 90 sekund. Pudło? Kolej na rywali, a podpowiedzi zostają na ekranie.",
+      "Drużyna zgaduje na głos i ma 90 sekund. Pudło? Kolej na rywali, więc zapamiętajcie podpowiedzi.",
       "Gospodarz przyznaje punkt albo kończy turę.",
     ],
     minPlayers: 4,
@@ -178,6 +180,30 @@ export const GAMES: Record<GameId, GameInfo> = {
     ],
     minPlayers: 2,
     minutes: "ok. 12 min",
+  },
+  cytaty: {
+    id: "cytaty",
+    name: "Cytaty z filmów",
+    pitch: "Kultowe teksty z filmów, seriali i bajek. Skąd to było?",
+    rules: [
+      "Na ekranie jest cytat i cztery tytuły.",
+      "Wybierz na telefonie film, serial albo bajkę, z której pochodzi. Bez poprawek!",
+      "Im szybciej dobrze odpowiesz, tym więcej punktów.",
+    ],
+    minPlayers: 2,
+    minutes: "ok. 4 min",
+  },
+  bajki: {
+    id: "bajki",
+    name: "Postacie z bajek",
+    pitch: "Dla dzieci: kto jest na obrazku? Do wyboru są trzy imiona.",
+    rules: [
+      "Na ekranie pojawia się postać z bajki.",
+      "Wybierz na telefonie jedno z trzech imion. Bez poprawek!",
+      "Im szybciej dobrze odpowiesz, tym więcej punktów.",
+    ],
+    minPlayers: 2,
+    minutes: "ok. 4 min",
   },
   dobranocka: {
     id: "dobranocka",

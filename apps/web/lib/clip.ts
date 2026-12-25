@@ -38,7 +38,7 @@ export function loudest(data: Float32Array, rate: number): { start: number; rms:
 }
 
 /** Wczytuje fragment z wyprzedzeniem, a gra dopiero w pytaniu i przy odpowiedzi. */
-export function useClip(url: string | null, phase: string, volume: number) {
+export function useClip(url: string | null, phase: string, volume: number, paused = false) {
   const [clip, setClip] = useState<Clip | null>(null);
   const [failed, setFailed] = useState<string | null>(null);
   const [blocked, setBlocked] = useState(false);
@@ -47,6 +47,11 @@ export function useClip(url: string | null, phase: string, volume: number) {
   const level = useRef(volume);
 
   useEffect(() => {
+    // Pauza wstrzymuje cały dźwięk w miejscu, więc piosenka gra potem dalej od tej samej nuty.
+    if (paused) {
+      void context().suspend();
+      return;
+    }
     // Po odświeżeniu strony przeglądarka czeka z dźwiękiem na pierwsze kliknięcie.
     const ctx = context();
     const sync = () => setBlocked(ctx.state !== "running");
@@ -62,7 +67,7 @@ export function useClip(url: string | null, phase: string, volume: number) {
       document.removeEventListener("pointerdown", wake);
       document.removeEventListener("keydown", wake);
     };
-  }, []);
+  }, [paused]);
 
   useEffect(() => {
     if (!url) return;

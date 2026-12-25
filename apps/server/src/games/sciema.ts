@@ -156,6 +156,12 @@ export const sciema: GameModule<SciemaState> = {
   },
   onPlayersChanged: advanceIfEveryoneDone,
   timer: (s) => (s.phase === "done" ? null : { deadline: s.deadline, duration: DURATION[s.phase] }),
+  awaited(s, ctx) {
+    const who = ctx.players.map((p) => p.id);
+    // Kto wpisał prawdę, musi wymyślić coś innego, ale na pewno nie śpi.
+    if (s.phase === "write") return { who, moved: [...s.lies.keys(), ...s.hitTruth] };
+    return s.phase === "vote" ? { who, moved: [...s.votes.keys()] } : null;
+  },
   isDone: (s) => s.phase === "done",
   scores: (s) => s.totals,
   screenView(s) {

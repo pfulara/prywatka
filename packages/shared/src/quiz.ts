@@ -7,8 +7,9 @@ export const quizAction = z.object({
 });
 export type QuizAction = z.infer<typeof quizAction>;
 
+/** Cytaty z filmów i Postacie z bajek to też quizy, więc mają te same akcje i widoki. */
 interface QuizCommon {
-  game: "quiz";
+  game: "quiz" | "cytaty" | "bajki";
   phase: "question" | "reveal";
   round: number;
   rounds: number;
@@ -20,6 +21,8 @@ interface QuizCommon {
 }
 
 export interface QuizScreenView extends QuizCommon {
+  /** Obrazek do pytania. Telefon go nie dostaje, bo nazwa pliku zdradza odpowiedź. */
+  image: string | null;
   answeredIds: string[];
   /** Puste dopóki trwa pytanie. */
   picks: { playerId: string; choice: number; points: number }[];

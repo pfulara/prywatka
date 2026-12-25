@@ -6,7 +6,7 @@ import { storage } from "./storage";
 const KEY = "imprezownia:glos";
 
 /** Czyta kwestie Wodzireja. Bez polskiego głosu milczy, a tekst i tak widać w dymku. */
-export function useNarrator(line: NarratorLine | null) {
+export function useNarrator(line: NarratorLine | null, paused = false) {
   const [volume, setVolumeState] = useState(0.9);
   const [voice, setVoice] = useState<SpeechSynthesisVoice | null>(null);
   const spoken = useRef(0);
@@ -41,6 +41,14 @@ export function useNarrator(line: NarratorLine | null) {
     window.speechSynthesis.cancel();
     window.speechSynthesis.speak(u);
   }, [line, voice, volume]);
+
+  // Pauza zawiesza zdanie w pół słowa, a wznowienie je kończy.
+  useEffect(() => {
+    const synth = window.speechSynthesis;
+    if (!synth || !paused) return;
+    synth.pause();
+    return () => synth.resume();
+  }, [paused]);
 
   const setVolume = (v: number) => {
     setVolumeState(v);

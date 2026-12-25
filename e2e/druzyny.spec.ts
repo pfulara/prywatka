@@ -80,18 +80,12 @@ test("Słowo za słowo: podpowiedzi na zmianę, przyciski gospodarza i punkt", a
   await shot("slowo-0-zasady");
   await page.getByRole("button", { name: "Pomiń" }).click();
 
-  const CLUES = ["Wakacje", "Lato", "Słodkie", "Babcia"];
-  const clue = async (who: Page, text: string) => {
-    await who.getByRole("textbox").fill(text);
-    await who.getByRole("button", { name: "Pokaż" }).click();
-    await expect(page.getByText(text, { exact: true })).toBeVisible();
-  };
   for (let round = 1; round <= 6; round++) {
     await expect(page.getByText(`Hasło ${round} z 6`)).toBeVisible();
     let giver: Page | undefined;
     await expect
       .poll(async () => {
-        for (const p of phones) if (await p.getByRole("button", { name: "Pokaż" }).count()) giver = p;
+        for (const p of phones) if (await p.getByText("Twoja podpowiedź").count()) giver = p;
         return !!giver;
       })
       .toBe(true);
@@ -104,13 +98,12 @@ test("Słowo za słowo: podpowiedzi na zmianę, przyciski gospodarza i punkt", a
     const word = (await giver!.getByTestId("haslo").textContent())!;
     if (round === 1) {
       const rival = knows.find((p) => p !== giver)!;
-      await giver!.getByRole("textbox").fill("dwa słowa");
-      await giver!.getByRole("button", { name: "Pokaż" }).click();
-      await expect(giver!.getByText("Tylko jedno słowo!")).toBeVisible();
-      for (const [i, text] of CLUES.entries()) {
+      for (let i = 0; i < 4; i++) {
         const who = i % 2 ? rival : giver!;
-        await clue(who, text);
+        await expect(who.getByText("Twoja podpowiedź")).toBeVisible();
         if (i === 3) {
+          // Gra się na głos: nikt nie ma gdzie pisać.
+          for (const p of phones) await expect(p.getByRole("textbox")).toHaveCount(0);
           await expect(page.getByText(word, { exact: true })).toHaveCount(0);
           await fits();
           await shot("slowo-1-gra", who);
@@ -143,11 +136,9 @@ test("Gry drużynowe mieszczą 16 osób", async ({ page, browser }) => {
   for (let i = 0; i < 16; i++) {
     const bot: (typeof bots)[number] = io("http://localhost:4100", { transports: ["websocket"], forceNew: true });
     bot.on("state", (s) => {
-      const { view, me } = s as PlayerState;
+      const { view } = s as PlayerState;
       if (view?.game === "anislowa" && view.role === "judge" && view.card && view.card.index < 20)
         bot.emit("action", { type: "card", round: view.round, card: view.card.index, result: "guessed" }, () => {});
-      if (view?.game === "slowozaslowo" && view.phase === "play" && view.pair[view.team] === me && !view.myClue)
-        bot.emit("action", { type: "clue", step: view.step, text: `Konstantynopolitan${view.clues.length}` }, () => {});
     });
     expect((await botJoin(bot, code, `Długa ksywka${i}`)).ok).toBe(true);
     bots.push(bot);
@@ -175,13 +166,10 @@ test("Gry drużynowe mieszczą 16 osób", async ({ page, browser }) => {
   await skip.click();
   for (let round = 1; round <= 6; round++) {
     await expect(page.getByText(`Hasło ${round} z 6`)).toBeVisible();
-    // Dziesięć najdłuższych podpowiedzi musi się zmieścić.
-    for (let turn = 1; turn <= 10; turn++) {
-      await expect(page.getByRole("list", { name: "Podpowiedzi" }).getByRole("listitem")).toHaveCount(turn);
-      if (turn === 10) await fits();
-      if (turn === 10 && round === 1) await shot("slowo-16");
-      await skip.click();
-    }
+    await fits();
+    if (round === 1) await shot("slowo-16");
+    // Po dziesięciu turach bez trafienia hasło odkrywa się samo.
+    for (let turn = 1; turn <= 10; turn++) await skip.click();
     await expect(page.getByText(/Nikt nie zgadł/)).toBeVisible();
     await fits();
     await skip.click();

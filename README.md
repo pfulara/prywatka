@@ -17,7 +17,7 @@ Pytanie i odpowiedzi są na telewizorze, a telefon jest pilotem z dużymi przyci
   <img src="apps/web/public/zrzuty/quiz-telefon.png" alt="Te same odpowiedzi na telefonie" width="25%">
 </p>
 
-Gier jest 13:
+Gier jest 15:
 
 | Gra | Na czym polega | Od ilu osób |
 |---|---|---|
@@ -33,6 +33,8 @@ Gier jest 13:
 | Słowo za słowo | drużynowo: naprowadzasz swoich jednym słowem | 4 |
 | Jednym głosem | punkty za odpowiedź taką jak u innych | 3 |
 | Litera po literze | odsłaniacie hasło po literze, a ryzyko się opłaca | 2 |
+| Cytaty z filmów | kultowy tekst i cztery tytuły: film, serial albo bajka | 2 |
+| Postacie z bajek | dla dzieci: obrazek na telewizorze i trzy imiona do wyboru | 2 |
 | Po dobranocce | karty z odpowiedziami, tylko dla dorosłych | 3 |
 
 <p>
@@ -40,15 +42,17 @@ Gier jest 13:
   <img src="apps/web/public/zrzuty/melodia.png" alt="Co to za nuta?: głosowanie na kategorię" width="49%">
 </p>
 
-W „Słowo za słowo” po jednej osobie z każdej drużyny zna to samo hasło. Podpowiadają na zmianę, po jednym słowie, a lista podpowiedzi rośnie, aż któraś drużyna zgadnie. Na turę jest 90 sekund. Gospodarz ma na telefonie przyciski „Przyznaj punkt” i „Zakończ turę”.
+W „Słowo za słowo” po jednej osobie z każdej drużyny zna to samo hasło. Podpowiadają na zmianę, po jednym słowie, aż któraś drużyna zgadnie. Wszystko dzieje się na głos, nikt niczego nie wpisuje. Na turę jest 90 sekund. Gospodarz ma na telefonie przyciski „Przyznaj punkt” i „Zakończ turę”.
 
-![Słowo za słowo: lista podpowiedzi obu drużyn](apps/web/public/zrzuty/slowo-za-slowo.png)
+![Słowo za słowo: kto podpowiada, kto zgaduje i ile zostało czasu](apps/web/public/zrzuty/slowo-za-slowo.png)
 
 W „Litera po literze” każdy gra za siebie. W swojej turze masz 30 sekund na jeden ruch: litera albo całe hasło. Im mniej liter widać, tym więcej punktów w puli, ale złe hasło wyklucza do następnego.
 
 ![Litera po literze: odsłonięte litery, pudło i pula punktów](apps/web/public/zrzuty/litera-po-literze.png)
 
-Po każdej grze punkty trafiają do rankingu wieczoru, a Wodzirej komentuje wyniki.
+Po każdej grze punkty trafiają do rankingu wieczoru, a Wodzirej komentuje wyniki. W trakcie rundy zaczepia też tych, którzy zwlekają z odpowiedzią. Milczy tylko tam, gdzie by przeszkadzał: w „Szpiegu”, przy piosenkach, w „Refleksie” i gdy podpowiadacie na głos.
+
+Przycisk „Pauza” na laptopie i na telefonie gospodarza zatrzymuje u wszystkich zegar, muzykę i głos Wodzireja. Dopóki nikt nie wznowi gry, każdy ekran pokazuje napis „Gra spauzowana”.
 
 ![Ranking wieczoru](apps/web/public/zrzuty/ranking.png)
 
@@ -60,6 +64,8 @@ pnpm dev
 ```
 
 Otwórz `http://localhost:3100` na laptopie i kliknij „Otwórz pokój”. Kod QR prowadzi na adres laptopa w sieci domowej, więc telefony muszą być w tym samym Wi-Fi. Serwer gry działa na porcie 4100.
+
+Strona `/status` pokazuje, ile pokoi jest otwartych i ile osób właśnie gra. Podaje same liczby, bez kodów i ksywek.
 
 ## Testy
 
@@ -91,6 +97,14 @@ Widoki wysyłane na telefony nie mogą zawierać sekretów, np. poprawnej odpowi
 ### Piosenki
 
 „Co to za nuta?” potrzebuje internetu: ekran pobiera 30-sekundowe fragmenty z serwerów Apple, a w projekcie są tylko odnośniki. Lista jest w `packages/content/scripts/melodie.txt`. Po jej zmianie, albo gdy odnośniki przestaną działać, uruchom `node packages/content/scripts/melodie.mjs`.
+
+### Cytaty
+
+Cytaty w `packages/content/src/cytaty.json` pochodzą z [Wikicytatów](https://pl.wikiquote.org) (licencja CC BY-SA 4.0). Pole `series` łączy części jednej serii, żeby nie trafiły razem do odpowiedzi.
+
+### Postacie z bajek
+
+Ekran pobiera rysunki postaci z Wikipedii i Fandomu, więc gra potrzebuje internetu. Rysunki należą do wytwórni, dlatego w `packages/content/src/bajki.json` są tylko odnośniki. Czy wszystkie działają, sprawdza `node packages/content/scripts/bajki.mjs`.
 
 ## Wdrożenie
 

@@ -1,10 +1,11 @@
 import type { MelodiaScreenView } from "@imprezownia/shared";
 import { useClip } from "@/lib/clip";
+import { Category } from "@/components/ui";
 import { AnswerGrid } from "../quiz/Screen";
 import type { ScreenGameProps } from "../types";
 
 export function MelodiaScreen({ view, state, left, volume }: ScreenGameProps<MelodiaScreenView>) {
-  const { playing, blocked, failed } = useClip(view.clip, view.phase, volume);
+  const { playing, blocked, failed } = useClip(view.clip, view.phase, volume, !!state.pausedAt);
   const sound = blocked
     ? "Kliknij ten ekran, żeby włączyć dźwięk"
     : failed
@@ -38,7 +39,7 @@ export function MelodiaScreen({ view, state, left, volume }: ScreenGameProps<Mel
   return (
     <div className="flex h-full flex-col">
       <div className="flex items-center justify-between text-xl font-bold text-musztarda">
-        <span>{view.category}</span>
+        <Category name={view.category} />
         <span>
           Piosenka {view.round + 1} z {view.rounds}
         </span>
@@ -58,7 +59,7 @@ export function MelodiaScreen({ view, state, left, volume }: ScreenGameProps<Mel
         </h2>
         {view.phase === "question" && <Clock left={left} />}
       </div>
-      {view.answers.length > 0 && <AnswerGrid view={view} players={state.players} />}
+      {view.answers.length > 0 && <AnswerGrid view={view} players={state.players} picksBelow />}
     </div>
   );
 }
@@ -75,7 +76,7 @@ function Clock({ left }: { left: number }) {
 
 function Record({ spinning, small }: { spinning: boolean; small: boolean }) {
   return (
-    <svg viewBox="0 0 100 100" aria-hidden className={`shrink-0 ${small ? "w-18" : "w-32"} ${spinning ? "animate-[spin_1.8s_linear_infinite]" : ""}`}>
+    <svg viewBox="0 0 100 100" aria-hidden className={`shrink-0 ${small ? "w-18" : "w-24"} ${spinning ? "animate-[spin_1.8s_linear_infinite]" : ""}`}>
       <circle cx="50" cy="50" r="49" className="fill-noc" />
       {[42, 35, 28].map((r) => (
         <circle key={r} cx="50" cy="50" r={r} fill="none" strokeWidth="1" className="stroke-krem/25" />

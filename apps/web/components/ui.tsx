@@ -78,6 +78,16 @@ export function Shape({ index, className = "" }: { index: number; className?: st
   );
 }
 
+/** Kategoria w rogu telewizora; nazwa jest duża, bo czyta się ją z kanapy. */
+export function Category({ name }: { name: string }) {
+  return (
+    <div className="flex items-baseline gap-3 leading-none">
+      <span className="text-krem">Kategoria</span>
+      <span className="font-display text-4xl leading-none text-musztarda first-letter:uppercase">{name}</span>
+    </div>
+  );
+}
+
 export function AdultBadge({ className = "" }: { className?: string }) {
   return (
     <span className={`inline-block rounded-md bg-noc px-1.5 py-0.5 font-sans leading-none font-bold tracking-normal text-musztarda ${className}`}>

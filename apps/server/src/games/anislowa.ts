@@ -114,6 +114,8 @@ export const anislowa: GameModule<AnislowaState> = {
     if (s.phase === "play" && s.squads.teamOf(s.describerId) === undefined) enter(s, "recap", ctx);
   },
   timer: (s) => (s.phase === "done" ? null : { deadline: s.deadline, duration: DURATION[s.phase] }),
+  /** Tylko start tury; potem wszystko dzieje się na głos i Wodzirej by przeszkadzał. */
+  awaited: (s) => (s.phase === "ready" ? { who: [s.describerId], moved: [] } : null),
   isDone: (s) => s.phase === "done",
   scores: (s) => s.squads.scores(s.points),
   screenView: (s) => ({

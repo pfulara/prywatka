@@ -1,14 +1,10 @@
 "use client";
-import { CLUE_MAX, normalizeAnswer, TEAMS, type SlowozaslowoPlayerView } from "@imprezownia/shared";
+import { TEAMS, type SlowozaslowoPlayerView } from "@imprezownia/shared";
 import { useState } from "react";
-import { TEAM_BG } from "@/components/Teams";
 import { Button, ConfirmButton } from "@/components/ui";
 import type { PhoneGameProps } from "../types";
 
-type Props = PhoneGameProps<SlowozaslowoPlayerView>;
-
-export function SlowozaslowoPhone(props: Props) {
-  const { view, state, act } = props;
+export function SlowozaslowoPhone({ view, state, act }: PhoneGameProps<SlowozaslowoPlayerView>) {
   const [error, setError] = useState<string | null>(null);
   const me = state.players.find((p) => p.id === state.me);
   const giver = state.players.find((p) => p.id === view.pair[view.team]);
@@ -28,7 +24,7 @@ export function SlowozaslowoPhone(props: Props) {
           `Hasło to: ${view.word}.`,
         ]
       : gives
-        ? ["Twoja podpowiedź", "Powiedz na głos jedno słowo i wpisz je tutaj."]
+        ? ["Twoja podpowiedź", "Powiedz na głos jedno słowo. Nie zdradź hasła!"]
         : inPair
           ? ["Czekaj na turę", `Podpowiada ${name}. Szykuj swoje słowo i nie zdradź hasła!`]
           : myTurn
@@ -50,17 +46,6 @@ export function SlowozaslowoPhone(props: Props) {
           <p className="font-display text-4xl leading-none text-balance text-pomidor">{title}</p>
           <p className="mt-3 text-xl leading-snug font-medium break-words">{text}</p>
         </div>
-        {/* Klucz czyści pole przy każdej nowej turze. */}
-        {view.phase === "play" && gives && <ClueForm key={view.step} {...props} />}
-        {view.clues.length > 0 && (
-          <ol aria-label="Podpowiedzi" className="flex flex-wrap gap-1.5">
-            {view.clues.map((c, i) => (
-              <li key={i} className={`rounded-lg px-2.5 py-1 font-bold text-papier ${TEAM_BG[c.team]}`}>
-                {c.text}
-              </li>
-            ))}
-          </ol>
-        )}
         <p className="text-lg font-bold">{TEAMS.map((t, i) => `${t.name} ${view.teamScores[i]}`).join(" : ")}</p>
       </div>
       {me?.isHost && view.phase === "play" && (
@@ -81,46 +66,5 @@ export function SlowozaslowoPhone(props: Props) {
       )}
       {error && <p role="alert" className="text-center font-bold text-[#a32c18]">{error}</p>}
     </div>
-  );
-}
-
-function ClueForm({ view, act }: Props) {
-  const [text, setText] = useState("");
-  const [busy, setBusy] = useState(false);
-  const [error, setError] = useState<string | null>(null);
-  return (
-    <form
-      className="flex flex-col gap-2"
-      onSubmit={async (e) => {
-        e.preventDefault();
-        const clue = text.trim();
-        if (/\s/.test(clue)) return setError("Tylko jedno słowo!");
-        if (normalizeAnswer(clue) === normalizeAnswer(view.word ?? "")) return setError("To jest hasło, nie podpowiedź!");
-        setBusy(true);
-        const problem = await act({ type: "clue", step: view.step, text: clue });
-        setBusy(false);
-        setError(problem);
-        if (!problem) setText("");
-      }}
-    >
-      <label htmlFor="podpowiedz" className="font-bold">
-        {view.myClue ? `Na ekranie: ${view.myClue}. Literówka? Wpisz jeszcze raz.` : "Jedno słowo"}
-      </label>
-      <div className="flex gap-2">
-        <input
-          id="podpowiedz"
-          value={text}
-          onChange={(e) => setText(e.target.value)}
-          maxLength={CLUE_MAX}
-          autoComplete="off"
-          enterKeyHint="send"
-          className="w-full min-w-0 rounded-2xl border-3 border-braz bg-papier px-3 py-2 text-xl font-bold"
-        />
-        <Button type="submit" className="px-4!" disabled={busy || !normalizeAnswer(text)}>
-          {view.myClue ? "Popraw" : "Pokaż"}
-        </Button>
-      </div>
-      {error && <p role="alert" className="font-bold text-[#a32c18]">{error}</p>}
-    </form>
   );
 }

@@ -28,8 +28,15 @@ export const RESULTS_MS = 12_000;
 export const RANKING_MS = 12_000;
 /** Fazy, które mierzy sam pokój; w grze zegar należy do niej. */
 const ROOM_MS = { intro: INTRO_MS, results: RESULTS_MS, ranking: RANKING_MS };
+/** Pauza ma sens tylko tam, gdzie coś odlicza. */
+const PAUSABLE = new Set<RoomState["phase"]>(["intro", "game", "results", "ranking"]);
+/** W pauzie wolno ją zdjąć, zakończyć grę albo usunąć gościa. */
+const WHILE_PAUSED = new Set<Control["type"]>(["resume", "lobby", "kick"]);
 /** W tych fazach gra pokazuje wynik rundy i Wodzirej może go skomentować. */
 const ROUND_END = new Set(["reveal", "recap", "result"]);
+/** Po takiej części czasu Wodzirej zaczepia tych, którzy zwlekają; drugi raz tylko w długich fazach. */
+const NUDGE_AT = [0.55, 0.8];
+const LONG_PHASE_MS = 45_000;
 
 interface Player {
   id: string;
@@ -64,6 +71,7 @@ export class Room {
   private gameId: GameId | null = null;
   private game: unknown = null;
   private deadline = 0;
+  private pausedAt: number | null = null;
   /** Runda i faza, które Wodzirej już widział, oraz punkty sprzed bieżącej rundy. */
   private beat: { round: number; phase: string } | null = null;
   private before = new Map<string, number>();
@@ -71,8 +79,10 @@ export class Room {
   private line: NarratorLine | null = null;
   private lineCount = 0;
   private lastTeased: string | null = null;
+  private lastNudged: string | null = null;
   private used = new Map<GameId, Set<string>>();
   private timeout: NodeJS.Timeout | null = null;
+  private nudgeTimeout: NodeJS.Timeout | null = null;
   private readonly narrate: Narrator;
 
   constructor(
@@ -109,6 +119,11 @@ export class Room {
     return { player };
   }
 
+  /** Obecni gracze od wybrania gry do powrotu do poczekalni; w poczekalni nikt nie gra. */
+  get playing(): number {
+    return this.gameId ? this.players.filter((p) => p.connected).length : 0;
+  }
+
   get takenAvatars(): AvatarId[] {
     return this.players.map((p) => p.avatar);
   }
@@ -141,13 +156,15 @@ export class Room {
 
   private playersChanged() {
     if (this.inTeamGame && (this.phase === "intro" || this.phase === "game")) this.fillTeams();
-    if (this.phase === "game") registry[this.gameId!].onPlayersChanged(this.game, this.ctx());
+    // W pauzie gra nie może ruszyć dalej; nadrobi to przy wznowieniu.
+    if (this.phase === "game" && !this.pausedAt) registry[this.gameId!].onPlayersChanged(this.game, this.ctx());
     this.advance();
   }
 
   // --- przebieg ---
 
   control(cmd: Control): ErrorCode | null {
+    if (this.pausedAt && !WHILE_PAUSED.has(cmd.type)) return "not-allowed";
     switch (cmd.type) {
       case "start": {
         if (this.phase === "intro" || this.phase === "game") return "not-allowed";
@@ -177,6 +194,14 @@ export class Room {
         if (this.phase === "lobby" || this.phase === "teams") return "not-allowed";
         this.tick();
         return null;
+      case "pause":
+        if (this.pausedAt || !PAUSABLE.has(this.phase)) return "not-allowed";
+        this.pausedAt = Date.now();
+        break;
+      case "resume":
+        if (!this.pausedAt) return "not-allowed";
+        this.resume();
+        break;
       case "lobby":
         this.toLobby();
         break;
@@ -202,7 +227,19 @@ export class Room {
     this.deadline = Date.now() + ROOM_MS[phase];
   }
 
+  /** Wszystkie terminy przesuwają się o czas pauzy, więc nikt nie traci ani sekundy. */
+  private resume() {
+    const ms = Date.now() - this.pausedAt!;
+    this.pausedAt = null;
+    this.deadline += ms;
+    // Każda gra trzyma termin bieżącej fazy w polu `deadline`.
+    const game = this.game as { deadline?: unknown } | null;
+    if (game && typeof game.deadline === "number" && game.deadline > 0) game.deadline += ms;
+    if (this.phase === "game") registry[this.gameId!].onPlayersChanged(this.game, this.ctx());
+  }
+
   private toLobby() {
+    this.pausedAt = null;
     this.phase = "lobby";
     this.gameId = null;
     this.game = null;
@@ -219,7 +256,7 @@ export class Room {
       this.advance();
       return null;
     }
-    if (this.phase !== "game") return "not-allowed";
+    if (this.phase !== "game" || this.pausedAt) return "not-allowed";
     const result = registry[this.gameId!].onAction(this.game, playerId, action, this.ctx());
     if (!result) return "not-allowed";
     this.advance(result === "screen");
@@ -274,13 +311,35 @@ export class Room {
 
   private schedule() {
     if (this.timeout) clearTimeout(this.timeout);
-    const t = this.timer();
+    const t = this.pausedAt ? null : this.timer();
     this.timeout = t ? setTimeout(() => this.tick(), Math.max(0, t.deadline - Date.now())) : null;
+    this.scheduleNudge();
+  }
+
+  /** Chwile zaczepek wynikają z terminu fazy, więc pauza przesuwa je razem z nim. */
+  private scheduleNudge() {
+    if (this.nudgeTimeout) clearTimeout(this.nudgeTimeout);
+    this.nudgeTimeout = null;
+    if (this.phase !== "game" || this.pausedAt || !registry[this.gameId!].awaited) return;
+    const t = this.timer();
+    if (!t) return;
+    const now = Date.now();
+    const at = NUDGE_AT.slice(0, t.duration >= LONG_PHASE_MS ? 2 : 1)
+      .map((share) => t.deadline - t.duration * (1 - share))
+      // Zegar Node potrafi zadzwonić odrobinę za wcześnie; zapas chroni przed powtórką.
+      .find((time) => time > now + 50);
+    if (at === undefined) return;
+    this.nudgeTimeout = setTimeout(() => {
+      this.nudge();
+      this.scheduleNudge();
+    }, at - now);
   }
 
   dispose() {
     if (this.timeout) clearTimeout(this.timeout);
     this.timeout = null;
+    if (this.nudgeTimeout) clearTimeout(this.nudgeTimeout);
+    this.nudgeTimeout = null;
   }
 
   private ctx(): GameCtx {
@@ -351,6 +410,28 @@ export class Room {
     this.say(lucky.length === this.players.filter((p) => p.connected).length ? "everyone" : "some");
   }
 
+  /** Zaczepia tych, na których czeka gra; po imieniu tylko wtedy, gdy została jedna osoba. */
+  private nudge() {
+    const awaited = registry[this.gameId!].awaited?.(this.game, this.ctx());
+    if (!awaited) return;
+    const here = this.players.filter((p) => p.connected && awaited.who.includes(p.id));
+    const idle = here.filter((p) => !awaited.moved.includes(p.id));
+    if (!idle.length) return;
+    if (idle.length > 1) this.say(idle.length === here.length ? "silence" : "stragglers");
+    else {
+      const [slow] = idle;
+      // Dwa razy z rzędu ta sama osoba to już nie żart, tylko dokuczanie.
+      if (slow!.id === this.lastNudged) {
+        this.lastNudged = null;
+        return;
+      }
+      this.lastNudged = slow!.id;
+      this.say("slow", slow);
+    }
+    // Kwestie pokazuje i czyta tylko telewizor.
+    this.onChange(this, true);
+  }
+
   /** Jedyna osoba z najwyższym, dodatnim wynikiem; przy remisie nikt. */
   private leader(score: (p: Player) => number): Player | null {
     const top = Math.max(0, ...this.players.map(score));
@@ -411,6 +492,7 @@ export class Room {
       gameId: this.gameId,
       deadline: t?.deadline ?? null,
       duration: t?.duration ?? null,
+      pausedAt: this.pausedAt,
       serverNow: Date.now(),
       results: this.results,
       line: this.line,

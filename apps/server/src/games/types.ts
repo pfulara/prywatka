@@ -33,6 +33,11 @@ export interface GameModule<S = unknown> {
   onTimer(state: S, ctx: GameCtx): void;
   /** Ktoś wyszedł, wrócił albo został usunięty. */
   onPlayersChanged(state: S, ctx: GameCtx): void;
+  /**
+   * Na czyj ruch gra czeka i kto już go wykonał; Wodzirej zaczepia pozostałych.
+   * Bez tej metody albo przy `null` nikogo nie pogania.
+   */
+  awaited?(state: S, ctx: GameCtx): { who: string[]; moved: string[] } | null;
   timer(state: S): { deadline: number; duration: number } | null;
   isDone(state: S): boolean;
   /** Surowe punkty; Room przelicza je na 0–100. */

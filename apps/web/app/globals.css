@@ -143,3 +143,10 @@ button:not(:disabled) {
   }
   .snieg { display: none; }
 }
+
+/* W pauzie staje też to, co kręci się samo, np. płyta w „Co to za nuta?”. */
+[inert] *,
+[inert] *::before,
+[inert] *::after {
+  animation-play-state: paused !important;
+}

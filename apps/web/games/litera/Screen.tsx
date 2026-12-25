@@ -1,5 +1,6 @@
 import { HIDDEN, LETTERS, type LiteraScreenView } from "@imprezownia/shared";
 import { Avatar } from "@/components/Avatar";
+import { Category } from "@/components/ui";
 import type { ScreenGameProps } from "../types";
 
 /** Długie hasła dostają mniejsze pola, żeby zostało miejsce na resztę ekranu. */
@@ -61,7 +62,7 @@ export function LiteraScreen({ view, state, left }: ScreenGameProps<LiteraScreen
   return (
     <div className="flex h-full flex-col gap-4">
       <div className="flex items-center justify-between text-xl font-bold text-musztarda">
-        <span>{view.category}</span>
+        <Category name={view.category} />
         <span>
           Hasło {view.round + 1} z {view.rounds}
         </span>

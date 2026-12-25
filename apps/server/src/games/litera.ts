@@ -155,6 +155,7 @@ export const litera: GameModule<LiteraState> = {
   },
   timer: (s) =>
     s.phase === "done" ? null : { deadline: s.deadline, duration: s.phase === "guess" ? TURN_MS : REVEAL_MS },
+  awaited: (s) => (s.phase === "guess" ? { who: s.queue.slice(0, 1), moved: [] } : null),
   isDone: (s) => s.phase === "done",
   scores: (s) => s.totals,
   screenView: (s) => ({ ...common(s), answeredIds: [], scores: Object.fromEntries(s.totals) }),

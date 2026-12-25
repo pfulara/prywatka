@@ -1,5 +1,7 @@
+import type { ClientToServer, PlayerState, ServerToClient } from "@imprezownia/shared";
 import { expect, test } from "@playwright/test";
-import { table, toRanking } from "./stol";
+import { io, type Socket } from "socket.io-client";
+import { botJoin, table, toRanking } from "./stol";
 
 /** 30 s cichego tonu jako WAV, żeby test nie zależał od serwerów Apple. */
 function tone() {
@@ -82,5 +84,67 @@ test("Co to za nuta: głosowanie, osiem sekund utworu i ranking", async ({ page,
   await toRanking(page);
   await fits();
   await shot("melodia-4-ranking");
+  expect(errors).toEqual([]);
+});
+
+test("Co to za nuta: przy długich tytułach i pełnym stole ramki nie zmieniają rozmiaru", async ({ page, browser }) => {
+  await page.route(/itunes\.apple\.com/, (r) =>
+    r.fulfill({ body: tone(), contentType: "audio/wav", headers: { "access-control-allow-origin": "*" } }),
+  );
+  const { errors, shot, fits } = await table(page, browser, []);
+  const code = (await page.getByTestId("code").textContent())!;
+  const bots: Socket<ServerToClient, ClientToServer>[] = [];
+  let round = -1;
+  for (let i = 0; i < 16; i++) {
+    const bot: (typeof bots)[number] = io("http://localhost:4100", { transports: ["websocket"], forceNew: true });
+    bot.on("state", (s) => {
+      const { view } = s as PlayerState;
+      if (view?.game === "melodia") round = view.round;
+    });
+    expect((await botJoin(bot, code, `Gość ${i}`)).ok).toBe(true);
+    bots.push(bot);
+  }
+  const skip = page.getByRole("button", { name: "Pomiń" });
+  await page.getByRole("button", { name: "Co to za nuta?" }).click();
+  await skip.click();
+  await expect(page.getByText("Co puszczamy?")).toBeVisible();
+  await skip.click();
+  await expect(page.getByText("Cisza przy stole…")).toBeVisible();
+  await skip.click();
+
+  const frames = page.locator(".kineskop li");
+  await expect(frames).toHaveCount(4);
+  // Najdłuższe tytuły z listy, żeby wynik nie zależał od losowania.
+  const longest = [
+    "John Travolta & Olivia Newton-John – You're the One That I Want",
+    "Bill Medley & Jennifer Warnes – (I've Had) The Time of My Life",
+    "KC and the Sunshine Band – That's the Way (I Like It)",
+    "Krzysztof Krawczyk & Edyta Bartosiewicz – Trudno tak",
+  ];
+  for (const [i, text] of longest.entries())
+    await frames.nth(i).locator("span.break-words").evaluate((el, t) => void (el.firstChild!.nodeValue = t), text);
+  // Układ bez skalowania i przejść, które ma poprawna odpowiedź.
+  const sizes = () => frames.evaluateAll((all) => all.map((el) => [(el as HTMLElement).offsetWidth, (el as HTMLElement).offsetHeight, (el as HTMLElement).offsetTop]));
+  const before = await sizes();
+  expect(new Set(before.map(([, height]) => height)).size).toBe(1);
+  await fits();
+  await shot("melodia-16-pytanie");
+
+  // Prawie wszyscy na jedną odpowiedź, a na ostatnią nikt.
+  for (const [i, bot] of bots.entries())
+    expect((await bot.emitWithAck("action", { type: "answer", round, choice: i < 14 ? 0 : i - 13 })).ok).toBe(true);
+  await expect(page.getByText("Poprawna odpowiedź")).toBeAttached();
+  await expect(frames.nth(0).getByTestId("typy").locator("svg")).toHaveCount(14);
+  await expect(frames.nth(3).getByTestId("typy").locator("svg")).toHaveCount(0);
+  expect(await sizes()).toEqual(before);
+  await fits();
+  // Postacie stoją pod tytułem i nie wychodzą poza ramkę.
+  const frame = (await frames.nth(0).boundingBox())!;
+  const title = (await frames.nth(0).locator("span.break-words").boundingBox())!;
+  const last = (await frames.nth(0).getByTestId("typy").locator("svg").last().boundingBox())!;
+  expect(last.y).toBeGreaterThanOrEqual(title.y + title.height - 1);
+  expect(last.x + last.width).toBeLessThanOrEqual(frame.x + frame.width);
+  await shot("melodia-16-odpowiedz");
+  bots.forEach((b) => b.close());
   expect(errors).toEqual([]);
 });
