@@ -38,6 +38,9 @@ export const controlSchema = z.discriminatedUnion("type", [
   /** Drużyny gotowe, można zaczynać. */
   z.object({ type: z.literal("begin") }),
   z.object({ type: z.literal("skip") }),
+  /** Zatrzymuje zegar, muzykę i głos u wszystkich; tylko gdy coś odlicza. */
+  z.object({ type: z.literal("pause") }),
+  z.object({ type: z.literal("resume") }),
   z.object({ type: z.literal("lobby") }),
   z.object({ type: z.literal("kick"), playerId: z.string() }),
 ]);
@@ -78,6 +81,8 @@ export interface RoomState {
   deadline: number | null;
   /** Łączna długość odliczania w ms, do rysowania paska. */
   duration: number | null;
+  /** Chwila pauzy w czasie serwera; zegar stoi na `deadline - pausedAt`. */
+  pausedAt: number | null;
   serverNow: number;
   results: ResultRow[] | null;
   line: NarratorLine | null;

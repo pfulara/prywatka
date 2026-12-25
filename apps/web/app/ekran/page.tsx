@@ -5,6 +5,7 @@ import { QRCodeSVG } from "qrcode.react";
 import { useEffect, useState } from "react";
 import { Avatar } from "@/components/Avatar";
 import { GameResults } from "@/components/GameResults";
+import { Paused } from "@/components/Paused";
 import { Ranking } from "@/components/Ranking";
 import { TEAM_BG, TeamControls, TeamsScreen } from "@/components/Teams";
 import { AdultBadge, Button, ConfirmButton, TimeBar } from "@/components/ui";
@@ -16,8 +17,9 @@ import { useScreen } from "@/lib/socket";
 
 export default function ScreenPage() {
   const { state, status, offline, offset, error, control } = useScreen();
-  const left = useTimeLeft(state?.deadline ?? null, offset);
-  const narrator = useNarrator(state?.line ?? null);
+  const paused = !!state?.pausedAt;
+  const left = useTimeLeft(state?.deadline ?? null, offset, state?.pausedAt);
+  const narrator = useNarrator(state?.line ?? null, paused);
   const [problem, setProblem] = useState<string | null>(null);
   useWakeLock(!!state);
 
@@ -28,7 +30,7 @@ export default function ScreenPage() {
 
   return (
     <main className="tv tapeta flex h-dvh min-h-[540px] flex-col overflow-hidden text-krem">
-      <div className="fornir relative mx-auto mt-5 flex min-h-0 w-[76rem] max-w-[97vw] flex-1 gap-5 rounded-t-3xl p-5 shadow-2xl">
+      <div inert={paused} className="fornir relative mx-auto mt-5 flex min-h-0 w-[76rem] max-w-[97vw] flex-1 gap-5 rounded-t-3xl p-5 shadow-2xl">
         <section className="kineskop relative min-w-0 flex-1 overflow-hidden rounded-[3.5rem] px-12 py-8">
           {!state ? (
             <div className="grid h-full place-items-center">
@@ -79,12 +81,13 @@ export default function ScreenPage() {
         </aside>
       </div>
 
-      <div className="cerata relative h-44 shrink-0 text-braz shadow-[0_-0.6rem_0_#5b3420]">
+      <div inert={paused} className="cerata relative h-44 shrink-0 text-braz shadow-[0_-0.6rem_0_#5b3420]">
         {state && <Table state={state} onKick={(playerId) => run({ type: "kick", playerId })} />}
         <AnimatePresence>
           {!aside && state?.line && <Bubble key={state.line.id} text={state.line.text} />}
         </AnimatePresence>
       </div>
+      {paused && <Paused big onResume={() => run({ type: "resume" })} />}
     </main>
   );
 }
@@ -178,12 +181,18 @@ type Run = (cmd: Parameters<ReturnType<typeof useScreen>["control"]>[0]) => void
 
 /** Klawisze kanałów telewizora: jeden kanał to jedna gra. */
 function Panel({ state, run }: { state: ScreenState; run: Run }) {
+  const pause = (
+    <Button tone="ciemny" onClick={() => run({ type: "pause" })}>
+      Pauza
+    </Button>
+  );
   if (state.phase === "intro" || state.phase === "game")
     return (
       <div className="flex flex-col gap-4">
         <Button tone="musztarda" onClick={() => run({ type: "skip" })}>
           Pomiń
         </Button>
+        {pause}
         <ConfirmButton tone="ciemny" confirmText="Na pewno?" onConfirm={() => run({ type: "lobby" })}>
           Zakończ grę
         </ConfirmButton>
@@ -191,9 +200,12 @@ function Panel({ state, run }: { state: ScreenState; run: Run }) {
     );
   if (state.phase === "results" || state.phase === "ranking")
     return (
-      <Button tone="musztarda" onClick={() => run({ type: "skip" })}>
-        {state.phase === "results" ? "Ranking wieczoru" : "Do poczekalni"}
-      </Button>
+      <div className="flex flex-col gap-4">
+        <Button tone="musztarda" onClick={() => run({ type: "skip" })}>
+          {state.phase === "results" ? "Ranking wieczoru" : "Do poczekalni"}
+        </Button>
+        {pause}
+      </div>
     );
   if (state.phase === "teams") return <TeamControls players={state.players} run={run} dark />;
   const present = state.players.filter((p) => p.connected).length;

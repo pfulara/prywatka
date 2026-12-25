@@ -4,7 +4,7 @@ import { useState } from "react";
 import type { PhoneGameProps } from "../types";
 import { EVENTS } from "./events";
 
-export function RefleksPhone({ view, act }: PhoneGameProps<RefleksPlayerView>) {
+export function RefleksPhone({ view, state, act }: PhoneGameProps<RefleksPlayerView>) {
   const [sent, setSent] = useState<{ round: number; value: number | null } | null>(null);
   const [error, setError] = useState<string | null>(null);
   const { name, rule } = REFLEKS[view.event];
@@ -37,6 +37,8 @@ export function RefleksPhone({ view, act }: PhoneGameProps<RefleksPlayerView>) {
         <p className="text-lg font-bold">{error ?? "Zapisane. Czekamy na resztę."}</p>
       </div>
     );
+  // Konkurencja liczy czas na telefonie, więc w pauzie znika i po wznowieniu zaczyna się od nowa.
+  if (state.pausedAt) return null;
   const Event = EVENTS[view.event];
   return (
     // Bez zaznaczania, przewijania i przybliżania podczas szybkiego stukania.

@@ -4,7 +4,7 @@ import { AnswerGrid } from "../quiz/Screen";
 import type { ScreenGameProps } from "../types";
 
 export function MelodiaScreen({ view, state, left, volume }: ScreenGameProps<MelodiaScreenView>) {
-  const { playing, blocked, failed } = useClip(view.clip, view.phase, volume);
+  const { playing, blocked, failed } = useClip(view.clip, view.phase, volume, !!state.pausedAt);
   const sound = blocked
     ? "Kliknij ten ekran, żeby włączyć dźwięk"
     : failed

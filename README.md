@@ -50,6 +50,8 @@ W „Litera po literze” każdy gra za siebie. W swojej turze masz 30 sekund na
 
 Po każdej grze punkty trafiają do rankingu wieczoru, a Wodzirej komentuje wyniki.
 
+Przycisk „Pauza” na laptopie i na telefonie gospodarza zatrzymuje u wszystkich zegar, muzykę i głos Wodzireja. Dopóki nikt nie wznowi gry, każdy ekran pokazuje napis „Gra spauzowana”.
+
 ![Ranking wieczoru](apps/web/public/zrzuty/ranking.png)
 
 ## Uruchomienie

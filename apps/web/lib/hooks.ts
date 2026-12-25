@@ -1,17 +1,17 @@
 "use client";
 import { useEffect, useState } from "react";
 
-/** Pozostały czas w ms według zegara serwera. */
-export function useTimeLeft(deadline: number | null, offset: number): number {
+/** Pozostały czas w ms według zegara serwera; w pauzie stoi. */
+export function useTimeLeft(deadline: number | null, offset: number, pausedAt: number | null = null): number {
   const [now, setNow] = useState(() => Date.now());
   useEffect(() => {
-    if (!deadline) return;
+    if (!deadline || pausedAt) return;
     const tick = () => setNow(Date.now());
     tick();
     const t = setInterval(tick, 100);
     return () => clearInterval(t);
-  }, [deadline]);
-  return deadline ? Math.max(0, deadline - (now + offset)) : 0;
+  }, [deadline, pausedAt]);
+  return deadline ? Math.max(0, deadline - (pausedAt ?? now + offset)) : 0;
 }
 
 /** Prawda po upływie `ms`, jeśli `active` nie zgasło wcześniej. */

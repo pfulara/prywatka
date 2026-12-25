@@ -28,6 +28,10 @@ export const RESULTS_MS = 12_000;
 export const RANKING_MS = 12_000;
 /** Fazy, które mierzy sam pokój; w grze zegar należy do niej. */
 const ROOM_MS = { intro: INTRO_MS, results: RESULTS_MS, ranking: RANKING_MS };
+/** Pauza ma sens tylko tam, gdzie coś odlicza. */
+const PAUSABLE = new Set<RoomState["phase"]>(["intro", "game", "results", "ranking"]);
+/** W pauzie wolno ją zdjąć, zakończyć grę albo usunąć gościa. */
+const WHILE_PAUSED = new Set<Control["type"]>(["resume", "lobby", "kick"]);
 /** W tych fazach gra pokazuje wynik rundy i Wodzirej może go skomentować. */
 const ROUND_END = new Set(["reveal", "recap", "result"]);
 
@@ -64,6 +68,7 @@ export class Room {
   private gameId: GameId | null = null;
   private game: unknown = null;
   private deadline = 0;
+  private pausedAt: number | null = null;
   /** Runda i faza, które Wodzirej już widział, oraz punkty sprzed bieżącej rundy. */
   private beat: { round: number; phase: string } | null = null;
   private before = new Map<string, number>();
@@ -141,13 +146,15 @@ export class Room {
 
   private playersChanged() {
     if (this.inTeamGame && (this.phase === "intro" || this.phase === "game")) this.fillTeams();
-    if (this.phase === "game") registry[this.gameId!].onPlayersChanged(this.game, this.ctx());
+    // W pauzie gra nie może ruszyć dalej; nadrobi to przy wznowieniu.
+    if (this.phase === "game" && !this.pausedAt) registry[this.gameId!].onPlayersChanged(this.game, this.ctx());
     this.advance();
   }
 
   // --- przebieg ---
 
   control(cmd: Control): ErrorCode | null {
+    if (this.pausedAt && !WHILE_PAUSED.has(cmd.type)) return "not-allowed";
     switch (cmd.type) {
       case "start": {
         if (this.phase === "intro" || this.phase === "game") return "not-allowed";
@@ -177,6 +184,14 @@ export class Room {
         if (this.phase === "lobby" || this.phase === "teams") return "not-allowed";
         this.tick();
         return null;
+      case "pause":
+        if (this.pausedAt || !PAUSABLE.has(this.phase)) return "not-allowed";
+        this.pausedAt = Date.now();
+        break;
+      case "resume":
+        if (!this.pausedAt) return "not-allowed";
+        this.resume();
+        break;
       case "lobby":
         this.toLobby();
         break;
@@ -202,7 +217,19 @@ export class Room {
     this.deadline = Date.now() + ROOM_MS[phase];
   }
 
+  /** Wszystkie terminy przesuwają się o czas pauzy, więc nikt nie traci ani sekundy. */
+  private resume() {
+    const ms = Date.now() - this.pausedAt!;
+    this.pausedAt = null;
+    this.deadline += ms;
+    // Każda gra trzyma termin bieżącej fazy w polu `deadline`.
+    const game = this.game as { deadline?: unknown } | null;
+    if (game && typeof game.deadline === "number" && game.deadline > 0) game.deadline += ms;
+    if (this.phase === "game") registry[this.gameId!].onPlayersChanged(this.game, this.ctx());
+  }
+
   private toLobby() {
+    this.pausedAt = null;
     this.phase = "lobby";
     this.gameId = null;
     this.game = null;
@@ -219,7 +246,7 @@ export class Room {
       this.advance();
       return null;
     }
-    if (this.phase !== "game") return "not-allowed";
+    if (this.phase !== "game" || this.pausedAt) return "not-allowed";
     const result = registry[this.gameId!].onAction(this.game, playerId, action, this.ctx());
     if (!result) return "not-allowed";
     this.advance(result === "screen");
@@ -274,7 +301,7 @@ export class Room {
 
   private schedule() {
     if (this.timeout) clearTimeout(this.timeout);
-    const t = this.timer();
+    const t = this.pausedAt ? null : this.timer();
     this.timeout = t ? setTimeout(() => this.tick(), Math.max(0, t.deadline - Date.now())) : null;
   }
 
@@ -411,6 +438,7 @@ export class Room {
       gameId: this.gameId,
       deadline: t?.deadline ?? null,
       duration: t?.duration ?? null,
+      pausedAt: this.pausedAt,
       serverNow: Date.now(),
       results: this.results,
       line: this.line,

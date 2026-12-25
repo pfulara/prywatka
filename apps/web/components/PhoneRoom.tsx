@@ -16,6 +16,7 @@ import { useTimeLeft, useWakeLock } from "@/lib/hooks";
 import { usePlayer } from "@/lib/socket";
 import { storage } from "@/lib/storage";
 import { Avatar } from "./Avatar";
+import { Paused } from "./Paused";
 import { RoomForm } from "./RoomForm";
 import { TeamControls, TeamPicker } from "./Teams";
 import { AdultBadge, Button, ConfirmButton, TimeBar } from "./ui";
@@ -23,29 +24,39 @@ import { Waiting } from "./Waiting";
 
 export function PhoneRoom({ code }: { code: string }) {
   const { status, state, offline, offset, error, join, act, control, takenAvatars } = usePlayer(code);
-  const left = useTimeLeft(state?.deadline ?? null, offset);
+  const left = useTimeLeft(state?.deadline ?? null, offset, state?.pausedAt);
   useWakeLock(status === "live");
+  const paused = status === "live" && !!state?.pausedAt;
 
   return (
-    <main className="mx-auto flex min-h-dvh w-full max-w-md flex-col px-5 pt-[max(1rem,env(safe-area-inset-top))] pb-[max(1.25rem,env(safe-area-inset-bottom))]">
-      {offline && status !== "connecting" && (
-        <p role="alert" className="mb-3 rounded-xl bg-pomidor px-4 py-2 text-center font-bold text-papier">
-          Zgubiony sygnał. Próbuję wrócić…
-        </p>
-      )}
-      {status === "live" && state ? (
-        <Live state={state} left={left} act={act} control={control} />
-      ) : status === "join" ? (
-        <JoinForm code={code} join={join} taken={takenAvatars} />
-      ) : status === "connecting" || status === "live" ? (
-        <div className="grid flex-1 place-items-center">
-          <Waiting />
-        </div>
-      ) : (
-        <Gone status={status} error={error} code={code} />
-      )}
-    </main>
+    <>
+      <main inert={paused} className="mx-auto flex min-h-dvh w-full max-w-md flex-col px-5 pt-[max(1rem,env(safe-area-inset-top))] pb-[max(1.25rem,env(safe-area-inset-bottom))]">
+        {offline && status !== "connecting" && (
+          <p role="alert" className="mb-3 rounded-xl bg-pomidor px-4 py-2 text-center font-bold text-papier">
+            Zgubiony sygnał. Próbuję wrócić…
+          </p>
+        )}
+        {status === "live" && state ? (
+          <Live state={state} left={left} act={act} control={control} />
+        ) : status === "join" ? (
+          <JoinForm code={code} join={join} taken={takenAvatars} />
+        ) : status === "connecting" || status === "live" ? (
+          <div className="grid flex-1 place-items-center">
+            <Waiting />
+          </div>
+        ) : (
+          <Gone status={status} error={error} code={code} />
+        )}
+      </main>
+      {paused && <PausedPhone state={state!} control={control} />}
+    </>
   );
+}
+
+/** Wznowić może tylko gospodarz, tak jak pauzę może włączyć tylko on. */
+function PausedPhone({ state, control }: { state: PlayerState; control: (c: Control) => Promise<string | null> }) {
+  const host = state.players.find((p) => p.id === state.me)?.isHost;
+  return <Paused onResume={host ? () => void control({ type: "resume" }) : undefined} />;
 }
 
 function Gone({ status, error, code }: { status: string; error: string | null; code: string }) {
@@ -204,7 +215,10 @@ function Live({ state, left, act, control }: LiveProps) {
       {me.isHost && (
         <section aria-label="Sterowanie gospodarza" className="mt-5 border-t-3 border-braz/15 pt-5">
           {running ? (
-            <div className="flex gap-3">
+            <div className="flex flex-wrap gap-3">
+              <Button tone="cichy" className="w-full" onClick={() => run({ type: "pause" })}>
+                Pauza
+              </Button>
               {/* Tu gospodarz ma własne przyciski do każdego kroku. */}
               {state.view?.game !== "szpieg" && !(state.view?.game === "slowozaslowo" && state.view.phase === "play") && (
                 <Button tone="cichy" className="flex-1" onClick={() => run({ type: "skip" })}>
@@ -216,9 +230,14 @@ function Live({ state, left, act, control }: LiveProps) {
               </ConfirmButton>
             </div>
           ) : summary ? (
-            <Button tone="cichy" className="w-full" onClick={() => run({ type: "skip" })}>
-              {state.phase === "results" ? "Ranking wieczoru" : "Do poczekalni"}
-            </Button>
+            <div className="flex gap-3">
+              <Button tone="cichy" className="flex-1" onClick={() => run({ type: "pause" })}>
+                Pauza
+              </Button>
+              <Button tone="cichy" className="flex-1" onClick={() => run({ type: "skip" })}>
+                {state.phase === "results" ? "Ranking wieczoru" : "Do poczekalni"}
+              </Button>
+            </div>
           ) : state.phase === "teams" ? (
             <TeamControls players={state.players} run={run} />
           ) : (
