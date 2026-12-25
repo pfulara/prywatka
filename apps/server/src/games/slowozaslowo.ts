@@ -1,5 +1,5 @@
 import { tabuCards } from "@imprezownia/content";
-import { normalizeAnswer, slowozaslowoAction, type Clue, type Team } from "@imprezownia/shared";
+import { slowozaslowoAction, type Team } from "@imprezownia/shared";
 import { pickUnused } from "./pick";
 import { Squads } from "./squads";
 import type { GameCtx, GameModule } from "./types";
@@ -23,7 +23,6 @@ export interface SlowozaslowoState {
   phase: Phase | "done";
   deadline: number;
   pair: [string | null, string | null];
-  clues: (Clue & { turn: number })[];
   winner: Team | null;
   points: [number, number];
 }
@@ -45,7 +44,6 @@ function startRound(s: SlowozaslowoState, round: number, ctx: GameCtx) {
   }
   s.round = round;
   s.turn = 0;
-  s.clues = [];
   s.winner = null;
   s.pair = [s.squads.next(0), s.squads.next(1)];
   enter(s, "play", ctx);
@@ -66,7 +64,6 @@ function common(s: SlowozaslowoState) {
     step: s.step,
     team: teamOnTurn(s),
     pair: s.pair,
-    clues: s.clues.map(({ team, text }) => ({ team, text })),
     winner: s.winner,
     teamScores: s.points,
   };
@@ -85,7 +82,6 @@ export const slowozaslowo: GameModule<SlowozaslowoState> = {
       phase: "play",
       deadline: 0,
       pair: [null, null],
-      clues: [],
       winner: null,
       points: [0, 0],
     };
@@ -97,20 +93,11 @@ export const slowozaslowo: GameModule<SlowozaslowoState> = {
     if (!parsed.success) return false;
     const a = parsed.data;
     if (a.step !== s.step || ctx.now > s.deadline) return false;
-    const team = teamOnTurn(s);
-    if (s.phase !== "play") return false;
-    if (a.type === "clue") {
-      const key = normalizeAnswer(a.text);
-      if (playerId !== s.pair[team] || !key || key === normalizeAnswer(word(s))) return false;
-      const mine = s.clues.find((c) => c.turn === s.turn);
-      if (mine) mine.text = a.text;
-      else s.clues.push({ team, text: a.text, turn: s.turn });
-      return true;
-    }
-    if (playerId !== ctx.hostId) return false;
+    if (s.phase !== "play" || playerId !== ctx.hostId) return false;
     if (a.type === "endTurn") endTurn(s, ctx);
     else {
       if (a.type === "award") {
+        const team = teamOnTurn(s);
         s.winner = team;
         s.points[team]++;
       }
@@ -143,7 +130,5 @@ export const slowozaslowo: GameModule<SlowozaslowoState> = {
   playerView: (s, playerId) => ({
     ...common(s),
     word: revealed(s) || s.pair.includes(playerId) ? word(s) : null,
-    myClue:
-      playerId === s.pair[teamOnTurn(s)] ? (s.clues.find((c) => c.turn === s.turn)?.text ?? null) : null,
   }),
 };

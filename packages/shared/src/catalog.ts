@@ -160,7 +160,7 @@ export const GAMES: Record<GameId, GameInfo> = {
     pitch: "Drużynowo: naprowadź swoich na hasło jednym słowem.",
     rules: [
       "Jedna osoba z każdej drużyny zna to samo hasło. Na zmianę podpowiadają jednym słowem.",
-      "Drużyna zgaduje na głos i ma 90 sekund. Pudło? Kolej na rywali, a podpowiedzi zostają na ekranie.",
+      "Drużyna zgaduje na głos i ma 90 sekund. Pudło? Kolej na rywali, więc zapamiętajcie podpowiedzi.",
       "Gospodarz przyznaje punkt albo kończy turę.",
     ],
     minPlayers: 4,

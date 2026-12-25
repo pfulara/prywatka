@@ -1,19 +1,7 @@
-import { TEAMS, type Clue, type SlowozaslowoScreenView } from "@imprezownia/shared";
+import { TEAMS, type SlowozaslowoScreenView } from "@imprezownia/shared";
 import { Avatar } from "@/components/Avatar";
-import { TEAM_BG, TeamScore } from "@/components/Teams";
+import { TeamScore } from "@/components/Teams";
 import type { ScreenGameProps } from "../types";
-
-function Clues({ clues }: { clues: Clue[] }) {
-  return (
-    <ol aria-label="Podpowiedzi" className="flex flex-wrap gap-2">
-      {clues.map((c, i) => (
-        <li key={i} className={`animate-rise rounded-xl px-3 py-1 text-xl font-bold text-papier ${TEAM_BG[c.team]}`}>
-          {c.text}
-        </li>
-      ))}
-    </ol>
-  );
-}
 
 export function SlowozaslowoScreen({ view, state, left }: ScreenGameProps<SlowozaslowoScreenView>) {
   const giver = state.players.find((p) => p.id === view.pair[view.team]);
@@ -33,7 +21,6 @@ export function SlowozaslowoScreen({ view, state, left }: ScreenGameProps<Slowoz
           <p className="text-3xl font-bold">
             {view.winner === null ? "Nikt nie zgadł, punkt przepada." : `Punkt dla drużyny ${TEAMS[view.winner].name}!`}
           </p>
-          <Clues clues={view.clues} />
         </div>
       ) : (
         <div className="flex flex-1 flex-col justify-center gap-5">
@@ -55,11 +42,7 @@ export function SlowozaslowoScreen({ view, state, left }: ScreenGameProps<Slowoz
               {Math.ceil(left / 1000)}
             </div>
           </div>
-          {view.clues.length ? (
-            <Clues clues={view.clues} />
-          ) : (
-            <p className="text-2xl font-medium">Jedno słowo podpowiedzi, potem zgadujecie na głos.</p>
-          )}
+          <p className="text-2xl font-medium">Jedno słowo podpowiedzi, potem zgadujecie na głos.</p>
         </div>
       )}
     </div>

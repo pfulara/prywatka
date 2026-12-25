@@ -40,9 +40,9 @@ Gier jest 13:
   <img src="apps/web/public/zrzuty/melodia.png" alt="Co to za nuta?: głosowanie na kategorię" width="49%">
 </p>
 
-W „Słowo za słowo” po jednej osobie z każdej drużyny zna to samo hasło. Podpowiadają na zmianę, po jednym słowie, a lista podpowiedzi rośnie, aż któraś drużyna zgadnie. Na turę jest 90 sekund. Gospodarz ma na telefonie przyciski „Przyznaj punkt” i „Zakończ turę”.
+W „Słowo za słowo” po jednej osobie z każdej drużyny zna to samo hasło. Podpowiadają na zmianę, po jednym słowie, aż któraś drużyna zgadnie. Wszystko dzieje się na głos, nikt niczego nie wpisuje. Na turę jest 90 sekund. Gospodarz ma na telefonie przyciski „Przyznaj punkt” i „Zakończ turę”.
 
-![Słowo za słowo: lista podpowiedzi obu drużyn](apps/web/public/zrzuty/slowo-za-slowo.png)
+![Słowo za słowo: kto podpowiada, kto zgaduje i ile zostało czasu](apps/web/public/zrzuty/slowo-za-slowo.png)
 
 W „Litera po literze” każdy gra za siebie. W swojej turze masz 30 sekund na jeden ruch: litera albo całe hasło. Im mniej liter widać, tym więcej punktów w puli, ale złe hasło wyklucza do następnego.
 

@@ -14,8 +14,7 @@ const ctx = (ids = IDS, offline: string[] = [], now = 1000): GameCtx => ({
 });
 const begin = () => {
   const s = game.init(ctx());
-  const act = (who: string | null, type: string, extra = {}) =>
-    game.onAction(s, who!, { type, step: s.step, ...extra }, ctx());
+  const act = (who: string, type: string) => game.onAction(s, who, { type, step: s.step }, ctx());
   return { s, act, word: () => s.words[s.round]! };
 };
 
@@ -38,23 +37,10 @@ describe("słowo za słowo", () => {
   it("pierwsza tura rusza od razu, bez przygotowania", () => {
     const { s, act } = begin();
     expect(s.phase).toBe("play");
-    expect(act(s.pair[0], "clue", { text: "trop" })).toBe(true);
     act("o1", "award");
     game.onTimer(s, ctx());
     expect(s).toMatchObject({ phase: "play", round: 1, turn: 0 });
     expect(game.timer(s)?.duration).toBe(DURATION.play);
-  });
-
-  it("podpowiedź to jedno słowo, inne niż hasło, od właściwej osoby", () => {
-    const { s, act, word } = begin();
-    const clue = (who: string | null, text: string) => act(who, "clue", { text });
-    expect(clue(s.pair[1], "trop")).toBe(false);
-    for (const bad of ["dwa słowa", word().toUpperCase(), "!?", "  ", "a".repeat(21)]) expect(clue(s.pair[0], bad), bad).toBe(false);
-    expect(clue(s.pair[0], "trpo")).toBe(true);
-    expect(clue(s.pair[0], "trop")).toBe(true);
-    act("o1", "endTurn");
-    expect(clue(s.pair[1], "ślad")).toBe(true);
-    expect(game.screenView(s)).toMatchObject({ clues: [{ team: 0, text: "trop" }, { team: 1, text: "ślad" }] });
   });
 
   it("turę kończy czas albo gospodarz, a punkt dostaje drużyna, która zgadywała", () => {
