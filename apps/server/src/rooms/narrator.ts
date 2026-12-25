@@ -2,7 +2,8 @@ import { GAMES, type GameId } from "@imprezownia/shared";
 
 /**
  * Kwestie Wodzireja. Nie znamy płci graczy, więc żadna forma nie może jej zakładać
- * (nie: „Ola zdobyła”), a ksywka `{a}` stoi zawsze w mianowniku. Docinki dotyczą wyłącznie wyniku.
+ * (nie: „Ola zdobyła”), a ksywka `{a}` stoi zawsze w mianowniku. Docinki dotyczą wyłącznie wyniku i zwlekania.
+ * `slow` pada też wtedy, gdy ruch należy do jednej osoby, więc nie mówi, że reszta już odpowiedziała.
  */
 const LINES = {
   open: [
@@ -25,6 +26,9 @@ const LINES = {
     "{a} melduje się na imprezie. Kto się przesunie?",
     "Uwaga, {a} wchodzi do gry. Konkurencja nerwowo poprawia obrus.",
     "{a} na liście gości. Było miejsce, nie ma miejsca.",
+    "{a} wchodzi z przytupem. Sąsiedzi z dołu już wiedzą.",
+    "Oto {a}! Proszę podać talerz i nie pytać, co jest w galarecie.",
+    "{a} siada do stołu. Pilot od telewizora zostaje u mnie.",
   ],
   returned: [
     "{a} wraca do gry. Balkon już wywietrzony?",
@@ -33,6 +37,8 @@ const LINES = {
     "Powrót wieczoru: {a}! Tęskniliśmy całe dziesięć sekund.",
     "{a} odzyskuje zasięg i godność.",
     "Proszę państwa, {a} żyje!",
+    "{a} z powrotem! Udajmy, że nikt nie zauważył.",
+    "Zguba się znalazła: {a}! Barszcz jeszcze ciepły.",
   ],
   teams: [
     "Czas na drużyny! Ogórki czy Pomidory?",
@@ -47,6 +53,9 @@ const LINES = {
     "Cisza na sali! Na stół wjeżdża {game}.",
     "Panie, panowie i wujku: {game}!",
     "Teraz {game}. Kto nie słucha zasad, ten pierwszy narzeka.",
+    "Następny punkt programu: {game}. Reklamacji nie przyjmuję.",
+    "Rękawy w górę, telefony w dłoń: {game}!",
+    "Orkiestra tusz! Przed państwem {game}.",
   ],
   half: [
     "Półmetek! Kto chce dolewkę, ten ma sekundę.",
@@ -54,6 +63,9 @@ const LINES = {
     "Jesteśmy w połowie. Jeszcze wszystko da się zepsuć.",
     "Półmetek. Sałatka też już w połowie.",
     "Druga połowa! Teraz gramy na poważnie. Żartowałem.",
+    "Połowa drogi. Kto przegrywa, ten mówi, że dopiero się rozkręca.",
+    "Półmetek! Można poprawić obrus i strategię.",
+    "Za nami połowa. Ta łatwiejsza, oczywiście.",
   ],
   lastRound: [
     "Ostatnia runda! Teraz albo przy następnej imprezie.",
@@ -61,6 +73,9 @@ const LINES = {
     "Finał! Proszę odłożyć widelce.",
     "Ostatnia prosta. Kto prowadzi, niech się nie ogląda.",
     "To już koniec, czyli początek kłótni o wynik. Ostatnia runda!",
+    "Ostatnia runda! Cuda się zdarzają, choć nie przy tym stole.",
+    "Finisz! Potem już tylko ciasto i wzajemne pretensje.",
+    "Ostatni raz w tej grze. Proszę zrobić dobre wrażenie.",
   ],
   nobody: [
     "Zero punktów. Piękna, równa robota.",
@@ -73,6 +88,11 @@ const LINES = {
     "Punktów brak. Za to atmosfera bezcenna.",
     "Gratuluję wszystkim po równo, czyli wcale.",
     "To było trudne. Albo wy jesteście zmęczeni.",
+    "Zero. Gdyby punkty dawali za miny, mielibyśmy rekord.",
+    "Nikt? Naprawdę nikt? Zapiszę ołówkiem, może się zmaże.",
+    "Tabela wyników prosi, żeby jej nie budzić.",
+    "Wynik tej rundy: cisza, konsternacja i kompot.",
+    "Nic. Ale za to jak zgodnie!",
   ],
   solo: [
     "Tylko {a}! Reszta patrzy w obrus.",
@@ -85,6 +105,11 @@ const LINES = {
     "Samotny punkt na horyzoncie: {a}.",
     "{a} wie. Reszta wiedziała, tylko nie zdążyła powiedzieć, prawda?",
     "{a} i cała pula. Cóż, regulamin to regulamin.",
+    "Jedyny punktujący talerz na stole ma {a}.",
+    "{a} trafia, reszta kibicuje. Niechętnie, ale kibicuje.",
+    "Cały stół kontra {a}. Cały stół przegrywa.",
+    "Punktuje {a}. Pozostałym proponuję sojusz.",
+    "Trzeba było ściągać. {a} siedzi przecież obok.",
   ],
   best: [
     "Najwięcej w tej rundzie: {a}!",
@@ -97,6 +122,11 @@ const LINES = {
     "Oklaski dla zwycięskiej osoby tej rundy: {a}!",
     "{a}! Ktoś tu się przygotowywał.",
     "Proszę zapisać w kronice rodzinnej: {a} wygrywa rundę.",
+    "{a} rozdaje karty, choć to wcale nie karty.",
+    "Powód zbiorowej zazdrości w tej rundzie: {a}.",
+    "{a} przyspiesza. Czy ktoś ma hamulec?",
+    "Tu {a}, tam cała reszta. Widać różnicę.",
+    "Najgrubszy kawałek tortu bierze {a}.",
   ],
   some: [
     "Jedni mają punkty, inni mają poczucie humoru.",
@@ -107,6 +137,10 @@ const LINES = {
     "Punkty lecą jak konfetti, tylko nie na wszystkich.",
     "Kto dostał punkty, ten kiwa głową. Kto nie, ten kiwa się na krześle.",
     "Zapisane! Z wynikiem się nie dyskutuje. Z wujkiem też nie.",
+    "Sprawiedliwości stało się zadość. Częściowo.",
+    "Stół podzielony jak przy rozmowie o polityce.",
+    "Jedni w górę, drudzy po dokładkę.",
+    "Kto bez punktów, niech wini oświetlenie.",
   ],
   everyone: [
     "Wszyscy z punktami! Podejrzane.",
@@ -115,6 +149,9 @@ const LINES = {
     "Wszyscy dobrze! Zaraz się wzruszę.",
     "Pełna zgoda przy stole. To się w tej rodzinie nie zdarza.",
     "Punkty dla wszystkich, jak rosół w niedzielę.",
+    "Wszyscy punktują! Szampan albo chociaż oranżada!",
+    "Stół geniuszy. Proszę to uwiecznić, zanim minie.",
+    "Każdy z punktami. I po co było się tak denerwować?",
   ],
   leader: [
     "Zmiana na prowadzeniu! Teraz na czele {a}.",
@@ -123,6 +160,10 @@ const LINES = {
     "Uwaga na zakręcie: {a} na pierwszym miejscu.",
     "Na szczyt tabeli wjeżdża {a}. Bez kolejki!",
     "{a} na czele! Poprzednie prowadzenie idzie po sałatkę.",
+    "Przetasowanie na szczycie! Od teraz rządzi {a}.",
+    "{a} przejmuje prowadzenie i pilota.",
+    "Tron zmienia właściciela. Siada na nim {a}. Tron to taboret.",
+    "Nowy numer jeden: {a}. Stary numer jeden prosi o chusteczkę.",
   ],
   teamRound: [
     "Punkty biorą {a}!",
@@ -130,6 +171,9 @@ const LINES = {
     "Brawo, {a}! Przeciwnicy liczą na cud albo na przerwę.",
     "{a} nie zwalniają. Ktoś im dosypał witamin.",
     "Tę rundę wygrywają {a}. Głośniej się cieszyć proszę!",
+    "{a} zgarniają rundę. Rywale zgarniają okruszki.",
+    "Punkt dla sałatki! Dokładniej: {a}.",
+    "{a} dziś w sosie. W dobrym sosie.",
   ],
   chatter: [
     "Ciekawe, bardzo ciekawe. Gramy dalej!",
@@ -140,6 +184,62 @@ const LINES = {
     "To zostaje między nami. I na ekranie.",
     "Wielkie umysły myślą podobnie. Pozostałe też bywają przy tym stole.",
     "Jeden stół, jedna myśl. No, prawie.",
+    "Proszę bardzo, a podobno znacie się jak łyse konie.",
+    "Kto to napisał, niech się nie przyznaje.",
+    "Jednym głosem, tylko każdy swoim.",
+    "Psycholog miałby tu pracy na cały karnawał.",
+  ],
+  silence: [
+    "Halo, jest tam kto? Telefony służą dziś do odpowiadania.",
+    "Cisza jak makiem zasiał. A makowca nikt nie tknął.",
+    "Nikt nic? Mam odpowiedzieć za was?",
+    "Zegar tyka, stół milczy. Świerszcze już stroją instrumenty.",
+    "Proszę się nie krępować. Ktoś musi być pierwszy.",
+    "Wszyscy patrzą na wszystkich, a czas patrzy na zegarek.",
+    "Widzę głębokie skupienie. Albo drzemkę po obiedzie.",
+    "Przypominam: samo się nie odpowie.",
+    "Czy obraz zamarzł, czy to państwo?",
+    "Tak cicho było tu ostatnio, gdy trzeba było pozmywać.",
+    "Odwagi! Za złą odpowiedź nikt nie odbiera deseru.",
+    "Mogę zaśpiewać, żeby umilić czekanie. Nie? To proszę grać!",
+    "Cały stół w zadumie. Pomnik by z was był piękny.",
+    "Zero ruchu. Paprotka ma dziś większy temperament.",
+    "Dam podpowiedź: trzeba dotknąć telefonu.",
+    "Rozumiem, że strajk. Jakie są postulaty?",
+  ],
+  slow: [
+    "Czekamy na jedną osobę. Nie powiem, kto to, ale to {a}.",
+    "{a} jeszcze myśli. Rosół przez ten czas zdążył wystygnąć.",
+    "Uwaga, {a} analizuje. Proszę nie oddychać.",
+    "{a}, telefon sam się nie naciśnie!",
+    "Halo, {a}! Tu Ziemia. I stół.",
+    "{a} celebruje chwilę. Szkoda, że zegar nie.",
+    "Cały stół patrzy w jedną stronę. A tam {a}.",
+    "{a} i wielkie namysły. Filozofia czy brak zasięgu?",
+    "{a} prosi o koło ratunkowe? Jest krążek cebuli.",
+    "{a} buduje napięcie. Wystarczy, już nas nosi.",
+    "Spokojnie, {a}, bez pośpiechu. Żartowałem, szybciej!",
+    "Śpiesz się powoli? {a} bierze to do serca.",
+    "{a} konsultuje się z paprotką. Paprotka też nie wie.",
+    "Pobudka, {a}! Śledź już dawno gotowy, a tu nic.",
+    "Ślimak na sałacie pyta, czy {a} też tak ma na co dzień.",
+    "{a} gra na czas. Czas niestety wygrywa.",
+    "Zamówić pizzę, zanim {a} się zdecyduje?",
+    "{a} rozważa wszystkie za i przeciw. Alfabetycznie.",
+  ],
+  stragglers: [
+    "Jedni już po robocie, inni jeszcze szukają okularów.",
+    "Kilka osób wciąż myśli. Słychać aż tutaj.",
+    "Spóźnialscy, raz, dwa! Ciasto nie będzie czekać.",
+    "Część stołu gotowa, część w malinach.",
+    "Kto jeszcze się waha, niech przestanie. Najwyżej będzie wstyd.",
+    "Widzę, kto się ociąga. Nazwisk na razie nie podaję.",
+    "Pociąg odjeżdża, a połowa wycieczki w bufecie.",
+    "Szybsi już się nudzą. Proszę o litość dla szybszych.",
+    "Ostatni gasi światło, a chętnych na ostatniego widzę kilku.",
+    "Brakuje jeszcze paru odpowiedzi. Sprawdźcie pod serwetką.",
+    "Zegar nie ma hamulca. Maruderzy, do telefonów!",
+    "Namysł to piękna rzecz, ale nie do samego rana.",
   ],
   winner: [
     "{a} na pierwszym miejscu. Proszę o gromkie brawa!",
@@ -150,6 +250,9 @@ const LINES = {
     "{a} wygrywa i nie musi dziś zmywać.",
     "Złoto dla: {a}. Srebro zostaje w szufladzie na sztućce.",
     "Puchar wędruje prosto do: {a}. Puchar lodowy, oczywiście.",
+    "Proszę państwa, {a}! Taki wynik wisi potem w przedpokoju, w ramce.",
+    "Wygrywa {a}. Przemówienie proszę ograniczyć do trzech godzin.",
+    "Najlepszy wynik: {a}. Sprawdziłem dwa razy, z niedowierzaniem.",
   ],
   teamWinner: [
     "Wygrywają {a}. Przegrani zmywają!",
@@ -157,6 +260,8 @@ const LINES = {
     "{a} triumfują! Proszę się nie śmiać za głośno, przegrani mają uszy.",
     "Koniec walki, wygrywają {a}. Podajcie sobie ręce. Umyte.",
     "{a} najlepsze przy tym stole i w tej sałatce!",
+    "Zwyciężają {a}! Rywalom zostaje honor i zmywak.",
+    "{a} na szczycie! Tak smakuje zwycięstwo, z odrobiną koperku.",
   ],
   tie: [
     "Remis na szczycie! Będzie dogrywka albo kłótnia przy stole.",
@@ -173,6 +278,9 @@ const LINES = {
     "{a} trzyma tabelę od dołu. Bez tego wszystko by runęło.",
     "{a} oszczędza siły na następną grę. Na pewno.",
     "Tabelę zamyka {a}. Proszę nie gasić światła.",
+    "Od końca pierwsze miejsce zajmuje {a}. Też pierwsze!",
+    "{a} na dole tabeli. Tam jest najciszej i blisko do kuchni.",
+    "Ostatnie miejsce zajmuje {a}, żeby innym nie było przykro. Klasa!",
   ],
   evening: [
     "A w całym wieczorze prowadzi {a}!",
@@ -181,6 +289,8 @@ const LINES = {
     "Po podliczeniu wszystkiego na szczycie {a}. Liczyłem dwa razy.",
     "{a} prowadzi w całym wieczorze. Kto to zatrzyma?",
     "Klasyfikacja generalna: {a} w żółtej koszulce. Z plamą po barszczu.",
+    "Na czele wieczoru {a}. Reszta ma czas do północy.",
+    "{a} przewodzi całej imprezie. Kapelusze z głów, kto ma.",
   ],
   eveningTie: [
     "W całym wieczorze remis na górze. Musimy zagrać jeszcze raz!",
@@ -194,6 +304,8 @@ const LINES = {
     "Kto chce rewanż? Widzę po minach, że wszyscy.",
     "Noc jeszcze młoda. My trochę mniej. Następna gra?",
     "Dolewka i wracamy. Co teraz?",
+    "Stół stoi, sałatka też. To co następne?",
+    "Nogi rozprostowane? To siadamy i gramy dalej.",
   ],
 } as const;
 

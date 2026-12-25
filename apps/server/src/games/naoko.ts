@@ -99,6 +99,8 @@ export const naoko: GameModule<NaokoState> = {
     if (s.phase === "done") return null;
     return { deadline: s.deadline, duration: s.phase === "question" ? QUESTION_MS : REVEAL_MS };
   },
+  awaited: (s, ctx) =>
+    s.phase === "question" ? { who: ctx.players.map((p) => p.id), moved: [...s.guesses.keys()] } : null,
   isDone: (s) => s.phase === "done",
   scores: (s) => s.totals,
   screenView: (s) => ({

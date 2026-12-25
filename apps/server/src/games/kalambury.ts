@@ -118,6 +118,13 @@ export const kalambury: GameModule<KalamburyState> = {
     s.phase === "done"
       ? null
       : { deadline: s.deadline, duration: s.phase === "draw" ? DRAW_MS : REVEAL_MS },
+  awaited(s, ctx) {
+    // Po pierwszym strzale stół już żyje i nie ma kogo poganiać.
+    if (s.phase !== "draw" || s.misses.length) return null;
+    const drawer = s.order[s.round]!;
+    if (!s.strokes.length) return { who: [drawer], moved: [] };
+    return { who: ctx.players.map((p) => p.id).filter((id) => id !== drawer), moved: [] };
+  },
   isDone: (s) => s.phase === "done",
   scores: (s) => s.totals,
   screenView: (s) => ({

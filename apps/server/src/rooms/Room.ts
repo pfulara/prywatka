@@ -34,6 +34,9 @@ const PAUSABLE = new Set<RoomState["phase"]>(["intro", "game", "results", "ranki
 const WHILE_PAUSED = new Set<Control["type"]>(["resume", "lobby", "kick"]);
 /** W tych fazach gra pokazuje wynik rundy i Wodzirej może go skomentować. */
 const ROUND_END = new Set(["reveal", "recap", "result"]);
+/** Po takiej części czasu Wodzirej zaczepia tych, którzy zwlekają; drugi raz tylko w długich fazach. */
+const NUDGE_AT = [0.55, 0.8];
+const LONG_PHASE_MS = 45_000;
 
 interface Player {
   id: string;
@@ -76,8 +79,10 @@ export class Room {
   private line: NarratorLine | null = null;
   private lineCount = 0;
   private lastTeased: string | null = null;
+  private lastNudged: string | null = null;
   private used = new Map<GameId, Set<string>>();
   private timeout: NodeJS.Timeout | null = null;
+  private nudgeTimeout: NodeJS.Timeout | null = null;
   private readonly narrate: Narrator;
 
   constructor(
@@ -308,11 +313,33 @@ export class Room {
     if (this.timeout) clearTimeout(this.timeout);
     const t = this.pausedAt ? null : this.timer();
     this.timeout = t ? setTimeout(() => this.tick(), Math.max(0, t.deadline - Date.now())) : null;
+    this.scheduleNudge();
+  }
+
+  /** Chwile zaczepek wynikają z terminu fazy, więc pauza przesuwa je razem z nim. */
+  private scheduleNudge() {
+    if (this.nudgeTimeout) clearTimeout(this.nudgeTimeout);
+    this.nudgeTimeout = null;
+    if (this.phase !== "game" || this.pausedAt || !registry[this.gameId!].awaited) return;
+    const t = this.timer();
+    if (!t) return;
+    const now = Date.now();
+    const at = NUDGE_AT.slice(0, t.duration >= LONG_PHASE_MS ? 2 : 1)
+      .map((share) => t.deadline - t.duration * (1 - share))
+      // Zegar Node potrafi zadzwonić odrobinę za wcześnie; zapas chroni przed powtórką.
+      .find((time) => time > now + 50);
+    if (at === undefined) return;
+    this.nudgeTimeout = setTimeout(() => {
+      this.nudge();
+      this.scheduleNudge();
+    }, at - now);
   }
 
   dispose() {
     if (this.timeout) clearTimeout(this.timeout);
     this.timeout = null;
+    if (this.nudgeTimeout) clearTimeout(this.nudgeTimeout);
+    this.nudgeTimeout = null;
   }
 
   private ctx(): GameCtx {
@@ -381,6 +408,28 @@ export class Room {
     const best = lucky.filter((x) => x.gain === most);
     if (best.length === 1) return this.say("best", best[0]!.p);
     this.say(lucky.length === this.players.filter((p) => p.connected).length ? "everyone" : "some");
+  }
+
+  /** Zaczepia tych, na których czeka gra; po imieniu tylko wtedy, gdy została jedna osoba. */
+  private nudge() {
+    const awaited = registry[this.gameId!].awaited?.(this.game, this.ctx());
+    if (!awaited) return;
+    const here = this.players.filter((p) => p.connected && awaited.who.includes(p.id));
+    const idle = here.filter((p) => !awaited.moved.includes(p.id));
+    if (!idle.length) return;
+    if (idle.length > 1) this.say(idle.length === here.length ? "silence" : "stragglers");
+    else {
+      const [slow] = idle;
+      // Dwa razy z rzędu ta sama osoba to już nie żart, tylko dokuczanie.
+      if (slow!.id === this.lastNudged) {
+        this.lastNudged = null;
+        return;
+      }
+      this.lastNudged = slow!.id;
+      this.say("slow", slow);
+    }
+    // Kwestie pokazuje i czyta tylko telewizor.
+    this.onChange(this, true);
   }
 
   /** Jedyna osoba z najwyższym, dodatnim wynikiem; przy remisie nikt. */

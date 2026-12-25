@@ -15,7 +15,7 @@ Aplikacja nazywała się kiedyś „Imprezownia”. Paczki `@imprezownia/*` i kl
 ## Język
 
 - Teksty w grze, komentarze, nazwy testów i README są po polsku. Identyfikatory w kodzie są po angielsku, a id gier to polskie słowa bez znaków diakrytycznych i spacji (`slowozaslowo`).
-- Nie znamy płci graczy, więc teksty jej nie zakładają: „Punkty bierze {a}”, a nie „{a} zdobyła punkty”. Ksywka stoi zawsze w mianowniku. Żarty Wodzireja dotyczą wyłącznie wyniku.
+- Nie znamy płci graczy, więc teksty jej nie zakładają: „Punkty bierze {a}”, a nie „{a} zdobyła punkty”. Ksywka stoi zawsze w mianowniku. Żarty Wodzireja dotyczą wyłącznie wyniku i zwlekania z odpowiedzią.
 - Liczebniki odmienia `plural()` z `packages/shared/src/text.ts`.
 - Komentarz wyjaśnia powód, którego nie widać w kodzie.
 
@@ -27,6 +27,7 @@ Kontrakt gry to `GameModule` w `apps/server/src/games/types.ts`, a przebieg wiec
 - Logika gry jest odcięta od świata: czas bierze z `ctx.now`, losowość z `ctx.random`, a treści losuje przez `pickUnused` z `ctx.used`, żeby nie powtarzały się w pokoju.
 - Termin bieżącej fazy trzymaj w polu stanu o nazwie `deadline`. `Room` przesuwa je po pauzie; pod inną nazwą zegar po wznowieniu się rozjedzie.
 - Fazę z wynikiem rundy nazwij `reveal`, `recap` albo `result`, bo po tych nazwach Wodzirej poznaje, kiedy ją skomentować.
+- Gdy gra czeka na odpowiedzi, `awaited` mówi, na czyj ruch, a Wodzirej zaczepia spóźnialskich. Pomiń tę metodę, gdy jego głos by przeszkadzał: przy muzyce, grze na głos i fazach bez zegara.
 - Akcje z telefonu są niezaufane: sprawdza je schemat zod z `packages/shared`. Akcja niesie numer rundy lub kroku, a spóźniona zwraca `false`.
 - Gracze wychodzą, wracają i dochodzą w trakcie gry. `onPlayersChanged` musi ruszyć grę dalej, gdy czekała na kogoś, kto wyszedł.
 - Zanim napiszesz coś od nowa, sprawdź w `apps/server/src/games/`: `pick.ts` (losowanie), `match.ts` (porównywanie wpisanych odpowiedzi), `squads.ts` (drużyny) i `quizGame` w `quiz.ts` (pytania z czterema odpowiedziami).

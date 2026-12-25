@@ -141,6 +141,12 @@ export const dobranocka: GameModule<DobranockaState> = {
     judgeIfEveryonePlayed(s, ctx);
   },
   timer: (s) => (s.phase === "done" ? null : { deadline: s.deadline, duration: DURATION[s.phase] }),
+  awaited(s, ctx) {
+    const judge = judgeOf(s);
+    if (s.phase === "judge") return { who: [judge], moved: [] };
+    if (s.phase !== "pick") return null;
+    return { who: ctx.players.map((p) => p.id).filter((id) => id !== judge), moved: [...s.played.keys()] };
+  },
   isDone: (s) => s.phase === "done",
   scores: (s) => s.totals,
   screenView: (s) => ({

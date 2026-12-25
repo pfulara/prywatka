@@ -99,6 +99,11 @@ export const emotki: GameModule<EmotkiState> = {
     if (s.phase === "done") return null;
     return { deadline: s.deadline, duration: s.phase === "reveal" ? REVEAL_MS : HALF_MS };
   },
+  /** Dopiero przy podpowiedzi, bo wcześniej zagadka ma jeszcze pół czasu. Pudło to też próba. */
+  awaited: (s, ctx) =>
+    s.phase === "hint"
+      ? { who: ctx.players.map((p) => p.id), moved: [...s.solved.keys(), ...s.misses.keys()] }
+      : null,
   isDone: (s) => s.phase === "done",
   scores: (s) => s.totals,
   screenView: (s) => ({
